@@ -5,9 +5,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 
+from scripts.paper_engine import assess_outcome
+
 API = "https://gamma-api.polymarket.com/markets?active=true&closed=false&limit=500&order=volume24hr&ascending=false"
 OUT = Path("data/latest.json")
-USER_AGENT = "Polymarket-Paper-Dashboard/1.0"
+USER_AGENT = "Polymarket-Paper-Dashboard/1.1"
 
 
 def as_list(value):
@@ -44,14 +46,17 @@ def main():
         for outcome, price in zip(outcomes, price_values):
             if not 0.01 <= price <= 0.99:
                 continue
-            markets.append({
+            item = {
                 "question": str(row.get("question") or "Untitled market"),
                 "outcome": str(outcome),
-                "market_price": round(price, 4),
+                "market_price": price,
                 "volume_24h": round(volume, 2),
                 "liquidity": round(liquidity, 2),
-                "decision": "只读观察",
-            })
+                "spread": row.get("spread"),
+                "end_date": row.get("endDate"),
+                "market_id": str(row.get("id") or ""),
+            }
+            markets.append(assess_outcome(item))
 
     markets.sort(key=lambda item: (item["volume_24h"], item["liquidity"]), reverse=True)
     timestamp = datetime.now(timezone.utc).isoformat()
@@ -63,7 +68,8 @@ def main():
         "markets": markets[:50],
         "logs": [
             {"timestamp": timestamp, "message": f"公开市场扫描完成：获取 {len(rows)} 个市场，整理 {len(markets)} 个二元结果，展示成交量靠前的 50 项。"},
-            {"timestamp": timestamp, "message": "当前仅展示市场价格、24小时成交量与流动性；尚未启用预测模型或模拟成交。"},
+            {"timestamp": timestamp, "message": "已运行流动性与风险标记；独立概率模型尚未校准，因此所有市场均为观察，不产生自动买卖信号。"},
+            {"timestamp": timestamp, "message": "模拟风控引擎已加入：单笔上限为初始资金 6%，最多 5 个持仓，模拟手续费按 2% 保守估算；本轮未生成模拟成交。"},
             {"timestamp": timestamp, "message": "真实钱包连接、私钥访问和真实订单执行均关闭。"},
         ],
         "safety": {
@@ -75,7 +81,7 @@ def main():
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Saved {len(payload['markets'])} display rows from {len(rows)} Gamma markets.")
+    print(f"Saved {len(payload['markets'])} analyzed display rows from {len(rows)} Gamma markets.")
 
 
 if __name__ == "__main__":
