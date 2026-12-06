@@ -113,7 +113,7 @@ def main():
     ledger=json.loads(LEDGER.read_text(encoding="utf-8")) if LEDGER.exists() else new_ledger()
     result=run_cycle(snapshot,ledger)
     LEDGER.parent.mkdir(parents=True,exist_ok=True)
-    LEDGER.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    LEDGER.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"AUTO PAPER cycles={result['stats']['cycles']} positions={len(result['positions'])} buys={result['stats']['buys']} sells={result['stats']['sells']}")
 
 if __name__=="__main__":
