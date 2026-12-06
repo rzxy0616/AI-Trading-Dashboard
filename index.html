@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1220"><title>Polymarket AI · 模拟交易控制台</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--line:#263650;--muted:#91a2bb;--text:#edf4ff;--green:#32d399;--amber:#f5b942;--blue:#7ab7ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 0%,#172c48 0,transparent 40%),var(--bg);color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.wrap{max-width:1200px;margin:auto;padding:26px 18px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#3679db,#27c69a);display:grid;place-items:center;font-weight:900}
+h1{font-size:21px;margin:0} .sub{color:var(--muted);font-size:13px}.pill{border:1px solid #1e745b;color:var(--green);padding:6px 11px;border-radius:99px;font-size:12px}
+.notice{border:1px solid #6d5423;background:#332a17;color:#f6d58c;padding:12px 14px;border-radius:12px;margin-bottom:18px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:14px 0}.card{background:linear-gradient(145deg,#152238,#101a2b);border:1px solid var(--line);border-radius:15px;padding:17px;min-width:0}
+.k{font-size:12px;color:var(--muted)}.v{font-size:27px;font-weight:750;letter-spacing:-.6px;margin:5px 0}.hint{font-size:12px;color:var(--muted)}
+.section{margin-top:22px}.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.section h2{font-size:16px;margin:0}
+.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:600px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted);font-weight:500}td{color:#dce8f8}.empty{text-align:center;color:var(--muted);padding:27px 10px}
+.tag{font-size:11px;border-radius:6px;padding:3px 7px;background:#1b3048;color:var(--blue)}.green{color:var(--green)}.amber{color:var(--amber)}
+.log{display:grid;grid-template-columns:140px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}.log time{color:var(--muted)}
+button{background:#1d3555;color:#eaf3ff;border:1px solid #38577d;border-radius:9px;padding:8px 12px;font-size:12px}
+footer{color:var(--muted);font-size:12px;margin-top:28px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.v{font-size:23px}.wrap{padding:18px 13px 40px}}
+@media(max-width:390px){.grid{grid-template-columns:1fr 1fr}.log{grid-template-columns:1fr;gap:2px}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand"><div class="logo">P</div><div><h1>Polymarket AI · 模拟交易控制台</h1><div class="sub">公开市场监控 / PAPER ONLY</div></div></div><div><span class="pill">● 真实下单已关闭</span> <button id="refresh">刷新数据</button></div></header>
+<div class="notice">安全模式：当前网站只展示公开市场观察和模拟账户记录。没有连接钱包、没有真实订单。当前版本尚未执行模拟买卖，因此交易记录为空不代表系统故障。</div>
+<section class="grid">
+<div class="card"><div class="k">模拟账户初始资金</div><div class="v" id="starting">$50.00</div><div class="hint">USD · 仅为模拟资金</div></div>
+<div class="card"><div class="k">当前模拟现金</div><div class="v" id="cash">$50.00</div><div class="hint">未扣除任何模拟成交</div></div>
+<div class="card"><div class="k">累计模拟盈亏</div><div class="v" id="pnl">$0.00</div><div class="hint">未产生模拟成交</div></div>
+<div class="card"><div class="k">模拟成交笔数</div><div class="v" id="count">0</div><div class="hint">真实订单：0</div></div>
+</section>
+<section class="section card"><div class="section-head"><h2>市场扫描</h2><span class="sub" id="updated">等待数据</span></div><div class="tablewrap"><table><thead><tr><th>预测市场</th><th>结果</th><th>市场隐含概率</th><th>24小时成交量</th><th>流动性</th><th>分析状态</th></tr></thead><tbody id="markets"><tr><td colspan="6" class="empty">尚未载入持久化市场数据</td></tr></tbody></table></div></section>
+<section class="section card"><div class="section-head"><h2>模拟持仓</h2><span class="tag">PAPER POSITIONS</span></div><div class="tablewrap"><table><thead><tr><th>市场</th><th>方向</th><th>数量</th><th>入场价格</th><th>当前价格</th><th>未实现盈亏</th></tr></thead><tbody id="positions"><tr><td colspan="6" class="empty">暂无模拟持仓</td></tr></tbody></table></div></section>
+<section class="section card"><div class="section-head"><h2>交易记录</h2><span class="tag">SIMULATED FILLS ONLY</span></div><div class="tablewrap"><table><thead><tr><th>时间</th><th>市场</th><th>操作</th><th>成交价格</th><th>金额</th><th>费用</th><th>结果</th></tr></thead><tbody id="trades"><tr><td colspan="7" class="empty">暂无模拟成交记录；系统目前仍处于只读研究阶段</td></tr></tbody></table></div></section>
+<section class="section card"><div class="section-head"><h2>AI 团队运行日志</h2><span class="tag">AUDIT TRAIL</span></div><div id="logs"><div class="empty">等待首次数据同步</div></div></section>
+<footer>数据由 GitHub Actions 定时任务更新；计划频率不代表保证实时。价格、成交量和流动性为公开市场数据，不构成投资建议。此页面不提供钱包连接或真实下单功能。</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const money=v=>'$'+Number(v||0).toFixed(2);
+const fmt=v=>Number(v||0).toLocaleString('en-US',{maximumFractionDigits:2});
+function rowEmpty(id,cols,msg){$(id).innerHTML='<tr><td colspan="'+cols+'" class="empty">'+msg+'</td></tr>'}
+async function load(){
+ $('refresh').textContent='加载中…';
+ try{
+  const [a,b]=await Promise.all([fetch('./data/latest.json?ts='+Date.now(),{cache:'no-store'}),fetch('./data/ledger.json?ts='+Date.now(),{cache:'no-store'})]);
+  if(!a.ok||!b.ok)throw Error('数据文件尚未发布');
+  const scan=await a.json(),ledger=await b.json(),acct=ledger.account||scan.account||{};
+  $('starting').textContent=money(acct.starting_cash??50);$('cash').textContent=money(acct.cash??50);
+  const pnl=Number(acct.realized_pnl||0)+Number(acct.unrealized_pnl||0);$('pnl').textContent=money(pnl);$('pnl').className='v '+(pnl>=0?'green':'amber');
+  const trades=ledger.trades||[];$('count').textContent=trades.length;
+  $('updated').textContent=scan.timestamp?'更新 '+new Date(scan.timestamp).toLocaleString():'尚无扫描时间';
+  const markets=scan.markets||scan.top_markets||[];
+  if(markets.length){$('markets').innerHTML=markets.map(m=>'<tr><td>'+esc(m.question)+'</td><td>'+esc(m.outcome||'—')+'</td><td>'+((Number(m.market_price??m.price)*100).toFixed(1))+'%</td><td>$'+fmt(m.volume_24h)+'</td><td>$'+fmt(m.liquidity)+'</td><td><span class="tag">'+esc(m.decision||'观察中')+'</span></td></tr>').join('')}else rowEmpty('markets',6,'当前没有可展示的市场列表');
+  const positions=ledger.positions||[];if(positions.length){$('positions').innerHTML=positions.map(p=>'<tr><td>'+esc(p.question)+'</td><td>'+esc(p.outcome)+'</td><td>'+fmt(p.quantity)+'</td><td>'+Number(p.entry_price).toFixed(4)+'</td><td>'+Number(p.current_price).toFixed(4)+'</td><td>'+money(p.unrealized_pnl)+'</td></tr>').join('')}else rowEmpty('positions',6,'暂无模拟持仓');
+  if(trades.length){$('trades').innerHTML=trades.slice().reverse().map(t=>'<tr><td>'+esc(t.timestamp||'')+'</td><td>'+esc(t.question||'')+'</td><td>'+esc(t.side||'')+'</td><td>'+Number(t.price||0).toFixed(4)+'</td><td>'+money(t.notional)+'</td><td>'+money(t.fee)+'</td><td>'+esc(t.status||'SIMULATED')+'</td></tr>').join('')}else rowEmpty('trades',7,'暂无模拟成交记录；系统目前仍处于只读研究阶段');
+  const logs=scan.logs||[];$('logs').innerHTML=logs.length?logs.slice().reverse().map(l=>'<div class="log"><time>'+esc(l.timestamp||'')+'</time><span>'+esc(l.message||'')+'</span></div>').join(''):'<div class="empty">暂无运行日志</div>';
+ }catch(e){$('updated').textContent='数据尚未接通';$('logs').innerHTML='<div class="empty">'+esc(e.message)+'；合并并部署后将自动读取数据。</div>'}
+ $('refresh').textContent='刷新数据';
+}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('refresh').addEventListener('click',load);load();
+</script></body></html>
