@@ -86,7 +86,7 @@ def normalize_pool(pool, included):
 def fetch_payload():
     request = Request(
         API + "?include=base_token,quote_token,network&duration=1h&page=1",
-        headers={"User-Agent": USER_AGENT, "Accept": "application/json;version=20230302"},
+        headers={"User-Agent": USER_AGENT, "Accept": "application/json;version=20230203"},
     )
     with urlopen(request, timeout=35) as response:
         return json.loads(response.read().decode("utf-8"))
