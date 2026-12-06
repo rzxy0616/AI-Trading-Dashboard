@@ -1,21 +1,79 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-06T04:44:23.225682+00:00",
+  "updated_at": "2026-12-06T05:41:17.667074+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 50.0,
+    "cash": 43.88,
     "realized_pnl": 0.0,
     "peak_equity": 50.0,
-    "max_drawdown": 0.0,
-    "unrealized_pnl": 0,
-    "equity": 50.0
+    "max_drawdown": 0.12,
+    "unrealized_pnl": -0.12,
+    "equity": 49.88
   },
-  "positions": [],
-  "trades": [],
+  "positions": [
+    {
+      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+      "chain": "base",
+      "address": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+      "symbol": "xdp",
+      "question": "Doppler Finance",
+      "quantity": 260.040391597557,
+      "entry_price": 0.0115366692903726,
+      "current_price": 0.0115366692903726,
+      "cost_basis": 3.06,
+      "unrealized_pnl": -0.06,
+      "opened_at": "2026-12-06T05:41:17.667074+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "chain": "solana",
+      "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "question": "Claudia",
+      "quantity": 273.099213958622,
+      "entry_price": 0.010985018801462168,
+      "current_price": 0.010985018801462168,
+      "cost_basis": 3.06,
+      "unrealized_pnl": -0.06,
+      "opened_at": "2026-12-06T05:41:17.667074+00:00",
+      "paper_only": true
+    }
+  ],
+  "trades": [
+    {
+      "timestamp": "2026-12-06T05:41:17.667074+00:00",
+      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+      "symbol": "xdp",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 0.0115366692903726,
+      "quantity": 260.040391597557,
+      "notional": 3.0,
+      "fee": 0.06,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-06T05:41:17.667074+00:00",
+      "id": "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.010985018801462168,
+      "quantity": 273.099213958622,
+      "notional": 3.0,
+      "fee": 0.06,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    }
+  ],
   "stats": {
-    "cycles": 3,
-    "buys": 0,
+    "cycles": 4,
+    "buys": 2,
     "sells": 0,
     "skipped": 0
   },
@@ -28,11 +86,11 @@
     "min_liquidity_usd": 25000.0,
     "min_volume_1h_usd": 10000.0
   },
-  "source_timestamp": "2026-12-06T04:44:22.554309+00:00",
+  "source_timestamp": "2026-12-06T05:41:16.399051+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-06T04:44:23.225682+00:00",
-      "message": "自动模拟周期完成：持仓 0 个，累计买入 0 次、卖出 0 次。真实交易始终关闭。"
+      "timestamp": "2026-12-06T05:41:17.667074+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 2 次、卖出 0 次。真实交易始终关闭。"
     }
   ]
 }
