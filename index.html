@@ -1,64 +1,66 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1220"><title>Polymarket AI · 模拟交易控制台</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080d17"><title>ODDS//AGENT — Polymarket Research Desk</title>
 <style>
-:root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--line:#263650;--muted:#91a2bb;--text:#edf4ff;--green:#32d399;--amber:#f5b942;--blue:#7ab7ff}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 0%,#172c48 0,transparent 40%),var(--bg);color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-.wrap{max-width:1200px;margin:auto;padding:26px 18px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:24px}
-.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#3679db,#27c69a);display:grid;place-items:center;font-weight:900}
-h1{font-size:21px;margin:0} .sub{color:var(--muted);font-size:13px}.pill{border:1px solid #1e745b;color:var(--green);padding:6px 11px;border-radius:99px;font-size:12px}
-.notice{border:1px solid #6d5423;background:#332a17;color:#f6d58c;padding:12px 14px;border-radius:12px;margin-bottom:18px;font-size:13px}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:14px 0}.card{background:linear-gradient(145deg,#152238,#101a2b);border:1px solid var(--line);border-radius:15px;padding:17px;min-width:0}
-.k{font-size:12px;color:var(--muted)}.v{font-size:27px;font-weight:750;letter-spacing:-.6px;margin:5px 0}.hint{font-size:12px;color:var(--muted)}
-.section{margin-top:22px}.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.section h2{font-size:16px;margin:0}
-.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:600px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted);font-weight:500}td{color:#dce8f8}.empty{text-align:center;color:var(--muted);padding:27px 10px}
-.tag{font-size:11px;border-radius:6px;padding:3px 7px;background:#1b3048;color:var(--blue)}.green{color:var(--green)}.amber{color:var(--amber)}
-.log{display:grid;grid-template-columns:140px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}.log time{color:var(--muted)}
-button{background:#1d3555;color:#eaf3ff;border:1px solid #38577d;border-radius:9px;padding:8px 12px;font-size:12px}
-footer{color:var(--muted);font-size:12px;margin-top:28px}
-@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.v{font-size:23px}.wrap{padding:18px 13px 40px}}
-@media(max-width:390px){.grid{grid-template-columns:1fr 1fr}.log{grid-template-columns:1fr;gap:2px}}
+:root{color-scheme:dark;--bg:#080d17;--panel:#101827;--panel2:#0c1421;--line:#202d40;--muted:#8190a6;--text:#e8eef7;--cyan:#59d8e8;--green:#55d6a1;--yellow:#f1bd62;--red:#f07878;--violet:#a99bff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 45% -20%,#1b3449 0,transparent 44%),var(--bg);color:var(--text);font:14px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button{font:inherit;cursor:pointer}
+.shell{max-width:1500px;margin:auto;padding:18px 22px 42px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:4px 0 16px}.brand{display:flex;align-items:center;gap:12px}.mark{width:39px;height:39px;border-radius:11px;background:linear-gradient(145deg,#1d5263,#16313e);border:1px solid #367487;color:var(--cyan);display:grid;place-items:center;font-weight:900;letter-spacing:-2px}.brand h1{font-size:16px;letter-spacing:1.4px;margin:0}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.7px}.topright{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.status{display:flex;align-items:center;gap:7px;color:var(--green);font-size:11px;border:1px solid #245744;border-radius:20px;padding:6px 10px}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 9px var(--green)}.btn{border:1px solid #2d465c;background:#142438;color:#dceaf6;border-radius:8px;padding:8px 12px;font-size:12px}.btn:hover{border-color:var(--cyan)}.subnav{display:flex;gap:20px;padding:12px 0 18px;color:var(--muted);font-size:12px}.subnav span:first-child{color:var(--cyan)}
+.banner{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 14px;background:#211d18;border:1px solid #59462a;border-radius:10px;color:#e9c98e;font-size:12px;margin-bottom:15px}.banner strong{color:#ffe0a4}.layout{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(275px,.85fr);gap:14px}.maincol,.sidecol{min-width:0}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.panel,.metric{background:linear-gradient(145deg,#121e2e,#0e1725);border:1px solid var(--line);border-radius:12px}.metric{padding:13px 14px;min-width:0}.label{font-size:10px;color:var(--muted);letter-spacing:1px;text-transform:uppercase}.num{font-size:24px;font-weight:700;letter-spacing:-.8px;margin:5px 0 1px;white-space:nowrap}.hint{font-size:10px;color:var(--muted)}.cyan{color:var(--cyan)}.green{color:var(--green)}.yellow{color:var(--yellow)}.panel{padding:15px;margin-top:12px}.panelhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.panelhead h2{font-size:13px;margin:0;letter-spacing:.5px}.eyebrow{font-size:9px;color:var(--muted);letter-spacing:1.3px}.agents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.agent{background:#0b1421;border:1px solid #223449;border-radius:9px;padding:12px;min-width:0}.agenttop{display:flex;justify-content:space-between;gap:6px;align-items:center}.agentname{font-size:12px;font-weight:700}.agentrole{font-size:10px;color:var(--muted);margin-top:2px}.agentdesc{font-size:10px;color:#a7b5c7;margin-top:9px;min-height:30px}.agentstate{font-size:9px;color:var(--cyan);border:1px solid #285264;border-radius:20px;padding:3px 6px;white-space:nowrap}
+.scanline{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:10px;margin:12px 0 4px}.track{height:4px;background:#1d2b3b;border-radius:9px;flex:1;overflow:hidden}.track i{display:block;width:100%;height:100%;background:linear-gradient(90deg,#2d8193,#55d6a1)}
+.tablebox{overflow:auto}table{width:100%;border-collapse:collapse;min-width:600px}th,td{padding:10px 8px;text-align:left;border-bottom:1px solid #1e2a3b;font-size:11px}th{font-size:9px;color:var(--muted);font-weight:500;letter-spacing:.8px}td{color:#d4dfeb}.marketname{font-weight:600;max-width:320px}.outcome{color:var(--muted);font-size:10px}.price{font-weight:700;color:var(--cyan)}.tag{font-size:9px;padding:3px 6px;border:1px solid #30435a;border-radius:5px;color:#a8b9cc;white-space:nowrap}.empty{text-align:center;color:var(--muted);padding:24px}.rightstats{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#0b1421;border:1px solid #1f3044;border-radius:9px;padding:11px}.mini b{display:block;font-size:17px;margin-top:3px}.mini small{font-size:9px;color:var(--muted)}.riskbox{border:1px solid #3c3540;background:#171722;border-radius:9px;padding:12px;margin-top:10px}.riskbox h3{margin:0 0 8px;font-size:11px}.riskrow{display:flex;justify-content:space-between;color:var(--muted);font-size:10px;padding:4px 0}.riskrow b{color:#dce6f1;font-weight:600}.log{display:grid;grid-template-columns:75px 1fr;gap:9px;border-bottom:1px solid #1d2a3b;padding:8px 0;font-size:10px}.log time{color:var(--muted)}.log span{color:#b8c6d6}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#64748a;font-size:10px;padding:17px 2px}.pill{font-size:9px;border-radius:20px;padding:4px 8px;background:#102b2b;color:var(--green);border:1px solid #28574d}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.sidecol{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.sidecol .panel{align-self:start}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.shell{padding:12px 11px 30px}.top{align-items:flex-start}.brand h1{font-size:13px}.topright{justify-content:flex-end}.subnav{gap:14px;overflow:auto;white-space:nowrap}.banner{align-items:flex-start;flex-direction:column}.agents{grid-template-columns:1fr}.agentdesc{min-height:0}.sidecol{display:block}.num{font-size:22px}.panel{padding:12px}.metrics{gap:7px}.metric{padding:11px}.foot{display:block}.foot span{display:block;margin:4px 0}}
 </style></head>
-<body><main class="wrap">
-<header class="top"><div class="brand"><div class="logo">P</div><div><h1>Polymarket AI · 模拟交易控制台</h1><div class="sub">公开市场监控 / PAPER ONLY</div></div></div><div><span class="pill">● 真实下单已关闭</span> <button id="refresh">刷新数据</button></div></header>
-<div class="notice">安全模式：当前网站只展示公开市场观察和模拟账户记录。没有连接钱包、没有真实订单。当前版本尚未执行模拟买卖，因此交易记录为空不代表系统故障。</div>
-<section class="grid">
-<div class="card"><div class="k">模拟账户初始资金</div><div class="v" id="starting">$50.00</div><div class="hint">USD · 仅为模拟资金</div></div>
-<div class="card"><div class="k">当前模拟现金</div><div class="v" id="cash">$50.00</div><div class="hint">未扣除任何模拟成交</div></div>
-<div class="card"><div class="k">累计模拟盈亏</div><div class="v" id="pnl">$0.00</div><div class="hint">未产生模拟成交</div></div>
-<div class="card"><div class="k">模拟成交笔数</div><div class="v" id="count">0</div><div class="hint">真实订单：0</div></div>
+<body><main class="shell">
+<header class="top"><div class="brand"><div class="mark">O/</div><div><h1>ODDS<span class="cyan">//</span>AGENT</h1><small>POLYMARKET AUTONOMOUS RESEARCH DESK</small></div></div><div class="topright"><div class="status"><i class="dot"></i><span>READ-ONLY SCANNER</span></div><button class="btn" id="refresh">↻ 刷新数据</button></div></header>
+<nav class="subnav"><span>总览 / OVERVIEW</span><span>市场扫描 / MARKETS</span><span>AI 团队 / AGENTS</span><span>模拟账本 / PAPER LEDGER</span><span>审计日志 / LOGS</span></nav>
+<div class="banner"><div><strong>安全隔离已启用</strong>　当前为公开数据研究 + 纸面模拟。钱包未连接，私钥未读取，真实订单执行永久关闭。</div><span class="pill">PAPER MODE</span></div>
+<div class="layout"><section class="maincol">
+<div class="metrics">
+<div class="metric"><div class="label">PAPER BANKROLL</div><div class="num" id="bankroll">$50.00</div><div class="hint">模拟初始资金</div></div>
+<div class="metric"><div class="label">AVAILABLE CASH</div><div class="num" id="cash">$50.00</div><div class="hint">模拟可用现金</div></div>
+<div class="metric"><div class="label">TOTAL P&L</div><div class="num green" id="pnl">$0.00</div><div class="hint">已实现 + 未实现模拟盈亏</div></div>
+<div class="metric"><div class="label">PAPER FILLS</div><div class="num" id="fills">0</div><div class="hint">真实成交：0</div></div>
+</div>
+<section class="panel"><div class="panelhead"><div><div class="eyebrow">AUTONOMOUS TEAM</div><h2>AI 代理团队</h2></div><span class="tag">3 SPECIALISTS</span></div>
+<div class="agents">
+<div class="agent"><div class="agenttop"><div><div class="agentname cyan">01 / SCOUT</div><div class="agentrole">市场扫描员</div></div><span class="agentstate">只读运行</span></div><div class="agentdesc">发现公开市场，读取赔率、成交量、流动性与结算规则。</div></div>
+<div class="agent"><div class="agenttop"><div><div class="agentname" style="color:var(--violet)">02 / ODDS</div><div class="agentrole">独立概率分析师</div></div><span class="agentstate">待接入</span></div><div class="agentdesc">建立独立概率估计，引用证据并计算与市场赔率的差值。</div></div>
+<div class="agent"><div class="agenttop"><div><div class="agentname green">03 / LEDGER</div><div class="agentrole">模拟账本管理员</div></div><span class="agentstate">账本待启用</span></div><div class="agentdesc">记录用户确认的纸面交易、手续费、持仓、回撤与结算结果。</div></div>
+</div><div class="scanline"><span id="scanstatus">等待扫描数据</span><div class="track"><i></i></div><span id="scancount">0 markets</span></div></section>
+<section class="panel"><div class="panelhead"><div><div class="eyebrow">LIVE PUBLIC FEED</div><h2>市场机会雷达</h2></div><span class="tag">公开赔率 · 非预测信号</span></div>
+<div class="tablebox"><table><thead><tr><th>MARKET / 市场</th><th>OUTCOME</th><th>ODDS</th><th>24H VOL</th><th>LIQUIDITY</th><th>STATUS</th></tr></thead><tbody id="markets"><tr><td colspan="6" class="empty">正在载入公开市场数据…</td></tr></tbody></table></div></section>
+<section class="panel"><div class="panelhead"><div><div class="eyebrow">PAPER EXECUTION</div><h2>模拟持仓与成交</h2></div><span class="tag">NO REAL ORDERS</span></div>
+<div class="tablebox"><table><thead><tr><th>MARKET</th><th>SIDE</th><th>SIZE</th><th>ENTRY</th><th>MARK</th><th>UNREALIZED P&L</th></tr></thead><tbody id="positions"><tr><td colspan="6" class="empty">模拟引擎尚未启用 · 当前没有持仓</td></tr></tbody></table></div>
+<div class="tablebox" style="margin-top:12px"><table><thead><tr><th>TIME</th><th>MARKET</th><th>ACTION</th><th>PRICE</th><th>NOTIONAL</th><th>FEE</th><th>STATUS</th></tr></thead><tbody id="trades"><tr><td colspan="7" class="empty">尚无模拟成交记录</td></tr></tbody></table></div></section>
 </section>
-<section class="section card"><div class="section-head"><h2>市场扫描</h2><span class="sub" id="updated">等待数据</span></div><div class="tablewrap"><table><thead><tr><th>预测市场</th><th>结果</th><th>市场隐含概率</th><th>24小时成交量</th><th>流动性</th><th>分析状态</th></tr></thead><tbody id="markets"><tr><td colspan="6" class="empty">尚未载入持久化市场数据</td></tr></tbody></table></div></section>
-<section class="section card"><div class="section-head"><h2>模拟持仓</h2><span class="tag">PAPER POSITIONS</span></div><div class="tablewrap"><table><thead><tr><th>市场</th><th>方向</th><th>数量</th><th>入场价格</th><th>当前价格</th><th>未实现盈亏</th></tr></thead><tbody id="positions"><tr><td colspan="6" class="empty">暂无模拟持仓</td></tr></tbody></table></div></section>
-<section class="section card"><div class="section-head"><h2>交易记录</h2><span class="tag">SIMULATED FILLS ONLY</span></div><div class="tablewrap"><table><thead><tr><th>时间</th><th>市场</th><th>操作</th><th>成交价格</th><th>金额</th><th>费用</th><th>结果</th></tr></thead><tbody id="trades"><tr><td colspan="7" class="empty">暂无模拟成交记录；系统目前仍处于只读研究阶段</td></tr></tbody></table></div></section>
-<section class="section card"><div class="section-head"><h2>AI 团队运行日志</h2><span class="tag">AUDIT TRAIL</span></div><div id="logs"><div class="empty">等待首次数据同步</div></div></section>
-<footer>数据由 GitHub Actions 定时任务更新；计划频率不代表保证实时。价格、成交量和流动性为公开市场数据，不构成投资建议。此页面不提供钱包连接或真实下单功能。</footer>
+<aside class="sidecol">
+<section class="panel"><div class="panelhead"><div><div class="eyebrow">SCANNER TELEMETRY</div><h2>扫描遥测</h2></div><span class="pill">PUBLIC API</span></div>
+<div class="rightstats"><div class="mini"><small>MARKETS RECEIVED</small><b id="received">—</b></div><div class="mini"><small>BINARY OUTCOMES</small><b id="outcomes">—</b></div><div class="mini"><small>DISPLAYED ROWS</small><b id="shown">—</b></div><div class="mini"><small>SCAN INTERVAL</small><b>10 MIN*</b></div></div>
+<div class="riskbox"><h3>RISK MANAGER / 风险闸门</h3><div class="riskrow"><span>真实交易权限</span><b class="green">DISABLED</b></div><div class="riskrow"><span>钱包连接</span><b>未连接</b></div><div class="riskrow"><span>自动下单</span><b>已关闭</b></div><div class="riskrow"><span>模拟单笔上限</span><b>待确认配置</b></div><div class="riskrow"><span>策略状态</span><b>未启用</b></div></div></section>
+<section class="panel"><div class="panelhead"><div><div class="eyebrow">PORTFOLIO STATUS</div><h2>生存预算 / 模拟账户</h2></div></div><div class="rightstats"><div class="mini"><small>OPEN POSITIONS</small><b id="openpos">0</b></div><div class="mini"><small>REALIZED P&L</small><b id="realized">$0.00</b></div><div class="mini"><small>UNREALIZED P&L</small><b id="unrealized">$0.00</b></div><div class="mini"><small>MAX DRAWDOWN</small><b id="drawdown">—</b></div></div></section>
+<section class="panel"><div class="panelhead"><div><div class="eyebrow">SYSTEM AUDIT</div><h2>运行事件流</h2></div></div><div id="logs"><div class="empty">等待首次同步</div></div></section>
+</aside></div>
+<footer class="foot"><span>ODDS//AGENT · PAPER RESEARCH TERMINAL</span><span id="updated">数据更新时间：尚未同步</span><span>* GitHub Actions 定时任务为尽力运行，并非全天候实时保证。市场赔率是公开报价，不代表独立预测。</span></footer>
 </main>
 <script>
-const $=id=>document.getElementById(id);
-const money=v=>'$'+Number(v||0).toFixed(2);
-const fmt=v=>Number(v||0).toLocaleString('en-US',{maximumFractionDigits:2});
-function rowEmpty(id,cols,msg){$(id).innerHTML='<tr><td colspan="'+cols+'" class="empty">'+msg+'</td></tr>'}
-async function load(){
- $('refresh').textContent='加载中…';
- try{
-  const [a,b]=await Promise.all([fetch('./data/latest.json?ts='+Date.now(),{cache:'no-store'}),fetch('./data/ledger.json?ts='+Date.now(),{cache:'no-store'})]);
-  if(!a.ok||!b.ok)throw Error('数据文件尚未发布');
-  const scan=await a.json(),ledger=await b.json(),acct=ledger.account||scan.account||{};
-  $('starting').textContent=money(acct.starting_cash??50);$('cash').textContent=money(acct.cash??50);
-  const pnl=Number(acct.realized_pnl||0)+Number(acct.unrealized_pnl||0);$('pnl').textContent=money(pnl);$('pnl').className='v '+(pnl>=0?'green':'amber');
-  const trades=ledger.trades||[];$('count').textContent=trades.length;
-  $('updated').textContent=scan.timestamp?'更新 '+new Date(scan.timestamp).toLocaleString():'尚无扫描时间';
-  const markets=scan.markets||scan.top_markets||[];
-  if(markets.length){$('markets').innerHTML=markets.map(m=>'<tr><td>'+esc(m.question)+'</td><td>'+esc(m.outcome||'—')+'</td><td>'+((Number(m.market_price??m.price)*100).toFixed(1))+'%</td><td>$'+fmt(m.volume_24h)+'</td><td>$'+fmt(m.liquidity)+'</td><td><span class="tag">'+esc(m.decision||'观察中')+'</span></td></tr>').join('')}else rowEmpty('markets',6,'当前没有可展示的市场列表');
-  const positions=ledger.positions||[];if(positions.length){$('positions').innerHTML=positions.map(p=>'<tr><td>'+esc(p.question)+'</td><td>'+esc(p.outcome)+'</td><td>'+fmt(p.quantity)+'</td><td>'+Number(p.entry_price).toFixed(4)+'</td><td>'+Number(p.current_price).toFixed(4)+'</td><td>'+money(p.unrealized_pnl)+'</td></tr>').join('')}else rowEmpty('positions',6,'暂无模拟持仓');
-  if(trades.length){$('trades').innerHTML=trades.slice().reverse().map(t=>'<tr><td>'+esc(t.timestamp||'')+'</td><td>'+esc(t.question||'')+'</td><td>'+esc(t.side||'')+'</td><td>'+Number(t.price||0).toFixed(4)+'</td><td>'+money(t.notional)+'</td><td>'+money(t.fee)+'</td><td>'+esc(t.status||'SIMULATED')+'</td></tr>').join('')}else rowEmpty('trades',7,'暂无模拟成交记录；系统目前仍处于只读研究阶段');
-  const logs=scan.logs||[];$('logs').innerHTML=logs.length?logs.slice().reverse().map(l=>'<div class="log"><time>'+esc(l.timestamp||'')+'</time><span>'+esc(l.message||'')+'</span></div>').join(''):'<div class="empty">暂无运行日志</div>';
- }catch(e){$('updated').textContent='数据尚未接通';$('logs').innerHTML='<div class="empty">'+esc(e.message)+'；合并并部署后将自动读取数据。</div>'}
- $('refresh').textContent='刷新数据';
-}
-function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const $=id=>document.getElementById(id),money=v=>'$'+Number(v||0).toFixed(2),fmt=v=>Number(v||0).toLocaleString('en-US',{maximumFractionDigits:2}),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function empty(id,n,msg){$(id).innerHTML='<tr><td colspan="'+n+'" class="empty">'+msg+'</td></tr>'}
+async function load(){ $('refresh').textContent='同步中…';try{
+const [a,b]=await Promise.all([fetch('./data/latest.json?ts='+Date.now(),{cache:'no-store'}),fetch('./data/ledger.json?ts='+Date.now(),{cache:'no-store'})]);if(!a.ok||!b.ok)throw Error('数据文件暂不可用');
+const scan=await a.json(),ledger=await b.json(),acct=ledger.account||scan.account||{},markets=scan.markets||scan.top_markets||[],positions=ledger.positions||[],trades=ledger.trades||[];
+const realized=Number(acct.realized_pnl||0),unrealized=Number(acct.unrealized_pnl||0),pnl=realized+unrealized;
+$('bankroll').textContent=money(acct.starting_cash??50);$('cash').textContent=money(acct.cash??50);$('pnl').textContent=money(pnl);$('pnl').className='num '+(pnl>=0?'green':'yellow');$('fills').textContent=trades.length;
+$('received').textContent=fmt(scan.markets_received??0);$('outcomes').textContent=fmt(scan.binary_outcomes_normalized??0);$('shown').textContent=fmt(markets.length);$('scancount').textContent=(scan.markets_received??0)+' markets';$('scanstatus').textContent=scan.timestamp?'Last scan completed':'Waiting for scan';
+$('openpos').textContent=positions.length;$('realized').textContent=money(realized);$('unrealized').textContent=money(unrealized);$('drawdown').textContent=acct.max_drawdown==null?'—':money(acct.max_drawdown);
+$('updated').textContent='数据更新时间：'+(scan.timestamp?new Date(scan.timestamp).toLocaleString():'尚未同步');
+if(markets.length){$('markets').innerHTML=markets.map(m=>'<tr><td class="marketname">'+esc(m.question)+'</td><td class="outcome">'+esc(m.outcome||'—')+'</td><td class="price">'+(Number(m.market_price??m.price)*100).toFixed(1)+'¢</td><td>$'+fmt(m.volume_24h)+'</td><td>$'+fmt(m.liquidity)+'</td><td><span class="tag">'+esc(m.decision||'观察中')+'</span></td></tr>').join('')}else empty('markets',6,'暂无可展示的市场');
+if(positions.length){$('positions').innerHTML=positions.map(p=>'<tr><td>'+esc(p.question)+'</td><td>'+esc(p.outcome)+'</td><td>'+fmt(p.quantity)+'</td><td>'+Number(p.entry_price||0).toFixed(4)+'</td><td>'+Number(p.current_price||0).toFixed(4)+'</td><td>'+money(p.unrealized_pnl)+'</td></tr>').join('')}else empty('positions',6,'模拟引擎尚未启用 · 当前没有持仓');
+if(trades.length){$('trades').innerHTML=trades.slice().reverse().map(t=>'<tr><td>'+esc(t.timestamp||'')+'</td><td>'+esc(t.question||'')+'</td><td>'+esc(t.side||'')+'</td><td>'+Number(t.price||0).toFixed(4)+'</td><td>'+money(t.notional)+'</td><td>'+money(t.fee)+'</td><td>'+esc(t.status||'SIMULATED')+'</td></tr>').join('')}else empty('trades',7,'尚无模拟成交记录');
+const logs=scan.logs||[];$('logs').innerHTML=logs.length?logs.slice().reverse().map(l=>'<div class="log"><time>'+esc(l.timestamp?new Date(l.timestamp).toLocaleTimeString():'')+'</time><span>'+esc(l.message||'')+'</span></div>').join(''):'<div class="empty">暂无系统事件</div>';
+}catch(e){$('scanstatus').textContent='Data unavailable';$('logs').innerHTML='<div class="empty">'+esc(e.message)+'</div>'}
+$('refresh').textContent='↻ 刷新数据'}
 $('refresh').addEventListener('click',load);load();
 </script></body></html>
