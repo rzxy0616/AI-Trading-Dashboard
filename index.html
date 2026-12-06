@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#080d17"><title>ODDS//AGENT — Polymarket Research Desk</title>
+<meta name="theme-color" content="#080d17"><title>ODDS//AGENT — Multi-chain Research Desk</title>
 <style>
 :root{color-scheme:dark;--bg:#080d17;--panel:#101827;--panel2:#0c1421;--line:#202d40;--muted:#8190a6;--text:#e8eef7;--cyan:#59d8e8;--green:#55d6a1;--yellow:#f1bd62;--red:#f07878;--violet:#a99bff}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 45% -20%,#1b3449 0,transparent 44%),var(--bg);color:var(--text);font:14px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button{font:inherit;cursor:pointer}
@@ -14,8 +14,8 @@
 @media(max-width:560px){.shell{padding:12px 11px 30px}.top{align-items:flex-start}.brand h1{font-size:13px}.topright{justify-content:flex-end}.subnav{gap:14px;overflow:auto;white-space:nowrap}.banner{align-items:flex-start;flex-direction:column}.agents{grid-template-columns:1fr}.agentdesc{min-height:0}.sidecol{display:block}.num{font-size:22px}.panel{padding:12px}.metrics{gap:7px}.metric{padding:11px}.foot{display:block}.foot span{display:block;margin:4px 0}}
 </style></head>
 <body><main class="shell">
-<header class="top"><div class="brand"><div class="mark">O/</div><div><h1>ODDS<span class="cyan">//</span>AGENT</h1><small>POLYMARKET AUTONOMOUS RESEARCH DESK</small></div></div><div class="topright"><div class="status"><i class="dot"></i><span>READ-ONLY SCANNER</span></div><button class="btn" id="refresh">↻ 刷新数据</button></div></header>
-<nav class="subnav"><span>总览 / OVERVIEW</span><span>市场扫描 / MARKETS</span><span>AI 团队 / AGENTS</span><span>模拟账本 / PAPER LEDGER</span><span>审计日志 / LOGS</span></nav>
+<header class="top"><div class="brand"><div class="mark">O/</div><div><h1>ODDS<span class="cyan">//</span>AGENT</h1><small>MULTI-CHAIN AI RESEARCH TERMINAL</small></div></div><div class="topright"><div class="status"><i class="dot"></i><span>READ-ONLY SCANNER</span></div><button class="btn" id="refresh">↻ 刷新数据</button></div></header>
+<nav class="subnav"><span>总览 / OVERVIEW</span><span>市场扫描 / MARKETS</span><span>GMGN 多链 / GMGN</span><span>AI 团队 / AGENTS</span><span>模拟账本 / PAPER LEDGER</span><span>审计日志 / LOGS</span></nav>
 <div class="banner"><div><strong>安全隔离已启用</strong>　当前为公开数据研究 + 纸面模拟。钱包未连接，私钥未读取，真实订单执行永久关闭。</div><span class="pill">PAPER MODE</span></div>
 <div class="layout"><section class="maincol">
 <div class="metrics">
@@ -32,6 +32,7 @@
 </div><div class="scanline"><span id="scanstatus">等待扫描数据</span><div class="track"><i></i></div><span id="scancount">0 markets</span></div></section>
 <section class="panel"><div class="panelhead"><div><div class="eyebrow">LIVE PUBLIC FEED</div><h2>市场机会雷达</h2></div><span class="tag">公开赔率 · 非预测信号</span></div>
 <div class="tablebox"><table><thead><tr><th>MARKET / 市场</th><th>OUTCOME</th><th>ODDS</th><th>24H VOL</th><th>LIQUIDITY</th><th>STATUS</th></tr></thead><tbody id="markets"><tr><td colspan="6" class="empty">正在载入公开市场数据…</td></tr></tbody></table></div></section>
+<section class="panel"><div class="panelhead"><div><div class="eyebrow">GMGN MULTI-CHAIN FEED</div><h2>链上 Meme 币雷达</h2></div><span class="tag" id="gmgnstatus">API KEY 待配置</span></div><div class="hint" style="margin-bottom:10px">Solana · BSC · Base · Ethereum ｜ 1 小时成交量排行 ｜ 公开数据只读</div><div class="tablebox"><table><thead><tr><th>CHAIN / TOKEN</th><th>PRICE</th><th>1H VOL</th><th>LIQUIDITY</th><th>1H CHANGE</th><th>RISK FLAGS</th><th>PAPER</th></tr></thead><tbody id="gmgnmarkets"><tr><td colspan="7" class="empty">等待 GMGN API Key 配置后开始扫描</td></tr></tbody></table></div><div class="hint" id="gmgnnote" style="margin-top:10px">未连接钱包 · 未读取私钥 · 不会发送 Swap</div></section>
 <section class="panel"><div class="panelhead"><div><div class="eyebrow">PAPER EXECUTION</div><h2>模拟持仓与成交</h2></div><span class="tag">NO REAL ORDERS</span></div>
 <div class="tablebox"><table><thead><tr><th>MARKET</th><th>SIDE</th><th>SIZE</th><th>ENTRY</th><th>MARK</th><th>UNREALIZED P&L</th></tr></thead><tbody id="positions"><tr><td colspan="6" class="empty">模拟引擎尚未启用 · 当前没有持仓</td></tr></tbody></table></div>
 <div class="tablebox" style="margin-top:12px"><table><thead><tr><th>TIME</th><th>MARKET</th><th>ACTION</th><th>PRICE</th><th>NOTIONAL</th><th>FEE</th><th>STATUS</th></tr></thead><tbody id="trades"><tr><td colspan="7" class="empty">尚无模拟成交记录</td></tr></tbody></table></div></section>
