@@ -50,11 +50,13 @@ jobs:
         run: python -m scripts.public_market_scan
       - name: Fetch free multi-chain public DEX data
         run: python -m scripts.multichain_public_scan
+      - name: Run automatic paper trading cycle
+        run: python -m scripts.auto_paper_trader
       - name: Persist latest public snapshot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/latest.json data/multichain_latest.json
+          git add data/latest.json data/multichain_latest.json data/auto_paper_ledger.json
           if git diff --cached --quiet; then
             echo "No data changes to publish."
           else
