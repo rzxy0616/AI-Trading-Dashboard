@@ -7,7 +7,8 @@ on:
   push:
     branches: [main]
     paths:
-      - "scripts/public_market_scan.py"
+      - "scripts/**"
+      - "tests/**"
       - ".github/workflows/public-market-scan.yml"
 
 permissions:
@@ -20,7 +21,7 @@ concurrency:
 jobs:
   scan-and-publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - name: Checkout dashboard
         uses: actions/checkout@v4
@@ -30,6 +31,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Run paper engine safety tests
+        run: python -m unittest discover -s tests -v
       - name: Fetch public market observations
         run: python scripts/public_market_scan.py
       - name: Persist latest public snapshot
@@ -40,6 +43,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No data changes to publish."
           else
-            git commit -m "Update public Polymarket market snapshot"
+            git commit -m "Update analyzed Polymarket paper snapshot"
             git push
           fi
