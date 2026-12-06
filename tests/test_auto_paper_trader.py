@@ -16,7 +16,7 @@ class AutoPaperTraderTests(unittest.TestCase):
         self.assertEqual(ledger["trades"][0]["side"],"PAPER_BUY")
         self.assertTrue(ledger["trades"][0]["paper_only"])
         self.assertFalse(ledger.get("live_trading_enabled",False))
-        self.assertAlmostEqual(ledger["account"]["cash"],46.94)
+        self.assertAlmostEqual(ledger["account"]["cash"],49.8997)
 
     def test_low_liquidity_and_new_pool_are_rejected(self):
         bad=[self.token(address="low",liquidity_usd=1000),
@@ -27,11 +27,16 @@ class AutoPaperTraderTests(unittest.TestCase):
 
     def test_take_profit_closes_position(self):
         ledger=run_cycle({"status":"success","tokens":[self.token()]},new_ledger(),"t1")
-        token=self.token(price_usd=1.10)
+        token=self.token(price_usd=1.01)
         ledger=run_cycle({"status":"success","tokens":[token]},ledger,"t2")
         self.assertEqual(len(ledger["positions"]),0)
         self.assertEqual(ledger["trades"][-1]["side"],"PAPER_SELL")
-        self.assertIn("止盈",ledger["trades"][-1]["reason"])
+        self.assertIn("净利润为正",ledger["trades"][-1]["reason"])
+
+    def test_minimum_order_is_ten_cents_and_filters_are_relaxed(self):
+        ledger=run_cycle({"status":"success","tokens":[self.token(liquidity_usd=5000,volume_1h_usd=1000,price_change_1h_pct=0.2)]},new_ledger(),"t1")
+        self.assertEqual(ledger["trades"][0]["notional"],0.10)
+        self.assertEqual(ledger["rules"]["order_usd"],0.10)
 
     def test_live_execution_is_not_enabled(self):
         ledger=run_cycle({"status":"success","tokens":[self.token()]},new_ledger(),"t1")
