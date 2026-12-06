@@ -53,6 +53,7 @@ def run_cycle(snapshot, ledger=None, now=None):
     tokens=snapshot.get("tokens",[]) if snapshot.get("status")=="success" else []
     by_id={f'{t.get("chain")}:{t.get("address")}':t for t in tokens}
     # Mark positions and apply exits before considering new entries.
+    sold_this_cycle=set()
     for p in list(positions):
         t=by_id.get(p["id"])
         if t and num(t.get("price_usd"))>0:
@@ -69,9 +70,9 @@ def run_cycle(snapshot, ledger=None, now=None):
             trades.append({"timestamp":now,"id":p["id"],"symbol":p["symbol"],"chain":p["chain"],
               "side":"PAPER_SELL","price":price,"quantity":p["quantity"],"notional":round(gross,6),
               "fee":fee,"realized_pnl":pnl,"reason":reason,"status":"SIMULATED","paper_only":True})
-            positions.remove(p); stats["sells"]+=1
+            positions.remove(p); sold_this_cycle.add(p["id"]); stats["sells"]+=1
     held={p["id"] for p in positions}
-    candidates=sorted((t for t in tokens if eligible(t) and f'{t.get("chain")}:{t.get("address")}' not in held),
+    candidates=sorted((t for t in tokens if eligible(t) and f'{t.get("chain")}:{t.get("address")}' not in held and f'{t.get("chain")}:{t.get("address")}' not in sold_this_cycle),
                       key=lambda t:(num(t.get("volume_1h_usd")),num(t.get("liquidity_usd"))),reverse=True)
     for t in candidates:
         if len(positions)>=MAX_POSITIONS: break
