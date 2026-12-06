@@ -1,7 +1,7 @@
 {
   "provider": "GMGN",
   "mode": "READ_ONLY_PAPER_ONLY",
-  "timestamp": null,
+  "timestamp": "2026-12-06T03:41:43.228922+00:00",
   "status": "not_configured",
   "chains_requested": [
     "sol",
@@ -21,8 +21,12 @@
   },
   "logs": [
     {
-      "timestamp": null,
-      "message": "GMGN API Key 尚未配置；模块待用户配置 GitHub Secret：GMGN_API_KEY。"
+      "timestamp": "2026-12-06T03:41:43.228922+00:00",
+      "message": "GMGN API Key 尚未配置；只读扫描模块已部署，等待用户在 GitHub Secrets 添加 GMGN_API_KEY。"
+    },
+    {
+      "timestamp": "2026-12-06T03:41:43.228922+00:00",
+      "message": "只读取公开行情与风险字段；不连接钱包、不读取私钥、不调用任何 Swap 或订单命令。"
     }
   ]
 }
