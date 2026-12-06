@@ -34,7 +34,7 @@ jobs:
       - name: Run paper engine safety tests
         run: python -m unittest discover -s tests -v
       - name: Fetch public market observations
-        run: python scripts/public_market_scan.py
+        run: python -m scripts.public_market_scan
       - name: Fetch GMGN multi-chain read-only market data
         env:
           GMGN_API_KEY: ${{ secrets.GMGN_API_KEY }}
@@ -42,7 +42,7 @@ jobs:
           if [ -n "$GMGN_API_KEY" ]; then
             npm install --global gmgn-cli
           fi
-          python scripts/gmgn_readonly_scan.py
+          python -m scripts.gmgn_readonly_scan
       - name: Persist latest public snapshot
         run: |
           git config user.name "github-actions[bot]"
