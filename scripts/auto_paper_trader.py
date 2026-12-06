@@ -14,8 +14,9 @@ MIN_LIQUIDITY = 25000.0
 MIN_VOLUME_1H = 10000.0
 MIN_CHANGE_1H = 1.0
 MAX_CHANGE_1H = 12.0
-TAKE_PROFIT = 0.08
-STOP_LOSS = -0.05
+TAKE_PROFIT = 0.06
+STOP_LOSS = -0.03
+MAX_HOLD_MINUTES = 30
 
 def num(v, default=0.0):
     try:
@@ -30,7 +31,7 @@ def new_ledger():
                  "peak_equity":STARTING_CASH,"max_drawdown":0.0},
       "positions":[],"trades":[],"stats":{"cycles":0,"buys":0,"sells":0,"skipped":0},
       "rules":{"order_usd":ORDER_USD,"fee_rate_each_side":FEE_RATE,"take_profit_pct":TAKE_PROFIT*100,
-               "stop_loss_pct":STOP_LOSS*100,"max_positions":MAX_POSITIONS,
+               "stop_loss_pct":STOP_LOSS*100,"max_positions":MAX_POSITIONS,"max_hold_minutes":MAX_HOLD_MINUTES,
                "min_liquidity_usd":MIN_LIQUIDITY,"min_volume_1h_usd":MIN_VOLUME_1H}}
 
 def eligible(t):
@@ -60,7 +61,18 @@ def run_cycle(snapshot, ledger=None, now=None):
             p["current_price"]=num(t["price_usd"])
         price=num(p.get("current_price"),num(p.get("entry_price")))
         change=price/num(p.get("entry_price"),1)-1
-        reason="止盈 +8%" if change>=TAKE_PROFIT else "止损 -5%" if change<=STOP_LOSS else None
+        opened = p.get("opened_at")
+        age_minutes = 0.0
+        if opened:
+            try:
+                opened_dt = datetime.fromisoformat(opened.replace("Z", "+00:00"))
+                now_dt = datetime.fromisoformat(now.replace("Z", "+00:00"))
+                age_minutes = max(0.0, (now_dt - opened_dt).total_seconds() / 60)
+            except (TypeError, ValueError):
+                age_minutes = 0.0
+        reason = ("止盈 +6%" if change >= TAKE_PROFIT else
+                  "止损 -3%" if change <= STOP_LOSS else
+                  f"持仓超时 {MAX_HOLD_MINUTES} 分钟" if age_minutes >= MAX_HOLD_MINUTES else None)
         p["unrealized_pnl"]=round(num(p["quantity"])*price-num(p["cost_basis"]),6)
         if reason:
             gross=num(p["quantity"])*price; fee=round(gross*FEE_RATE,6); net=gross-fee
