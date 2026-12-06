@@ -1,57 +1,43 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-06T14:13:33.730939+00:00",
+  "updated_at": "2026-12-06T15:00:10.988744+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.499221,
-    "realized_pnl": -0.199879,
+    "cash": 49.589761,
+    "realized_pnl": -0.209639,
     "peak_equity": 50.0,
     "max_drawdown": 0.248764,
-    "unrealized_pnl": -0.0009,
-    "equity": 49.799221
+    "unrealized_pnl": -0.0006,
+    "equity": 49.789761
   },
   "positions": [
     {
-      "id": "eth:0x99194c790dd6de7d959b98c919b884e995dbfd6f",
-      "chain": "eth",
-      "address": "0x99194c790dd6de7d959b98c919b884e995dbfd6f",
-      "symbol": "Jesus",
-      "question": "So Did Jesus",
-      "quantity": 12.62847679589,
-      "entry_price": 0.00791861137461516,
-      "current_price": 0.00791861137461516,
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
+      "chain": "base",
+      "address": "0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "question": "NVIDIA Corporation",
+      "quantity": 0.000711364923,
+      "entry_price": 140.574825623654,
+      "current_price": 140.574825623654,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-06T14:13:33.730939+00:00",
+      "opened_at": "2026-12-06T15:00:10.988744+00:00",
       "paper_only": true
     },
     {
-      "id": "robinhood:0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
-      "chain": "robinhood",
-      "address": "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
-      "symbol": "MRV",
-      "question": "Minerva",
-      "quantity": 254.28963576962,
-      "entry_price": 0.000393252362399062,
-      "current_price": 0.000393252362399062,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-06T14:13:33.730939+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "solana:ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump",
+      "id": "solana:E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
       "chain": "solana",
-      "address": "ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump",
-      "symbol": "Slingoor",
-      "question": "The White Bull",
-      "quantity": 365.456822957795,
-      "entry_price": 0.0002736301355401113,
-      "current_price": 0.0002736301355401113,
+      "address": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
+      "symbol": "FOLD",
+      "question": "The Fold",
+      "quantity": 451.126667984439,
+      "entry_price": 0.0002216672325020903,
+      "current_price": 0.0002216672325020903,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-06T14:13:33.730939+00:00",
+      "opened_at": "2026-12-06T15:00:10.988744+00:00",
       "paper_only": true
     }
   ],
@@ -1170,12 +1156,85 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-06T15:00:10.988744+00:00",
+      "id": "eth:0x99194c790dd6de7d959b98c919b884e995dbfd6f",
+      "symbol": "Jesus",
+      "chain": "eth",
+      "side": "PAPER_SELL",
+      "price": 0.00728639542949058,
+      "quantity": 12.62847679589,
+      "notional": 0.092016,
+      "fee": 0.000276,
+      "realized_pnl": -0.00856,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-06T15:00:10.988744+00:00",
+      "id": "robinhood:0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
+      "symbol": "MRV",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.000393252362399062,
+      "quantity": 254.28963576962,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-06T15:00:10.988744+00:00",
+      "id": "solana:ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump",
+      "symbol": "Slingoor",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.0002736301355401113,
+      "quantity": 365.456822957795,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-06T15:00:10.988744+00:00",
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 140.574825623654,
+      "quantity": 0.000711364923,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-06T15:00:10.988744+00:00",
+      "id": "solana:E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
+      "symbol": "FOLD",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.0002216672325020903,
+      "quantity": 451.126667984439,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 14,
-    "buys": 40,
-    "sells": 37,
+    "cycles": 15,
+    "buys": 42,
+    "sells": 40,
     "skipped": 0
   },
   "rules": {
@@ -1188,11 +1247,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-06T14:13:32.283971+00:00",
+  "source_timestamp": "2026-12-06T15:00:09.825094+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-06T14:13:33.730939+00:00",
-      "message": "自动模拟周期完成：持仓 3 个，累计买入 40 次、卖出 37 次。真实交易始终关闭。"
+      "timestamp": "2026-12-06T15:00:10.988744+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 42 次、卖出 40 次。真实交易始终关闭。"
     }
   ]
 }
