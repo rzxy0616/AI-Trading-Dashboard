@@ -1,0 +1,38 @@
+{
+  "mode": "AUTO_PAPER_ONLY",
+  "enabled": true,
+  "updated_at": "2026-12-06T04:39:28.136819+00:00",
+  "account": {
+    "starting_cash": 50.0,
+    "cash": 50.0,
+    "realized_pnl": 0.0,
+    "peak_equity": 50.0,
+    "max_drawdown": 0.0,
+    "unrealized_pnl": 0,
+    "equity": 50.0
+  },
+  "positions": [],
+  "trades": [],
+  "stats": {
+    "cycles": 1,
+    "buys": 0,
+    "sells": 0,
+    "skipped": 0
+  },
+  "rules": {
+    "order_usd": 3.0,
+    "fee_rate_each_side": 0.02,
+    "take_profit_pct": 8.0,
+    "stop_loss_pct": -5.0,
+    "max_positions": 5,
+    "min_liquidity_usd": 25000.0,
+    "min_volume_1h_usd": 10000.0
+  },
+  "source_timestamp": "2026-12-06T04:39:27.881106+00:00",
+  "logs": [
+    {
+      "timestamp": "2026-12-06T04:39:28.136819+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 0 次、卖出 0 次。真实交易始终关闭。"
+    }
+  ]
+}\n
