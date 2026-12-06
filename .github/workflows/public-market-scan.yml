@@ -33,6 +33,18 @@ jobs:
           python-version: "3.12"
       - name: Run paper engine safety tests
         run: python -m unittest discover -s tests -v
+      - name: Validate dashboard JavaScript syntax
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          html = Path('index.html').read_text(encoding='utf-8')
+          start = html.rfind('<script>')
+          end = html.find('</script>', start)
+          if start < 0 or end < 0:
+              raise SystemExit('Inline dashboard script not found')
+          Path('/tmp/dashboard-inline.js').write_text(html[start + 8:end], encoding='utf-8')
+          PY
+          node --check /tmp/dashboard-inline.js
       - name: Fetch public market observations
         run: python -m scripts.public_market_scan
       - name: Fetch GMGN multi-chain read-only market data
