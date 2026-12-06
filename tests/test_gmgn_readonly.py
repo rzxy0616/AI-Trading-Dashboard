@@ -8,7 +8,7 @@ class GMGNReadOnlyTests(unittest.TestCase):
         self.assertEqual(extract_rank({"data": {"rank": [{"symbol": "ABC"}]}})[0]["symbol"], "ABC")
 
     def test_parses_json_after_cli_notice(self):
-        self.assertEqual(parse_cli_json("notice\\n{\\"data\\": {\\"rank\\": []}}"), {"data": {"rank": []}})
+        self.assertEqual(parse_cli_json("notice\n{\"data\": {\"rank\": []}}"), {"data": {"rank": []}})
 
     def test_normalizes_token_and_flags_risk(self):
         token = normalize_token({
