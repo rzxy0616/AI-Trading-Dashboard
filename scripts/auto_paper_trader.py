@@ -7,13 +7,13 @@ from pathlib import Path
 SNAPSHOT = Path("data/multichain_latest.json")
 LEDGER = Path("data/auto_paper_ledger.json")
 STARTING_CASH = 50.0
-ORDER_USD = 3.0
-FEE_RATE = 0.02
-MAX_POSITIONS = 5
-MIN_LIQUIDITY = 25000.0
-MIN_VOLUME_1H = 10000.0
-MIN_CHANGE_1H = 1.0
-MAX_CHANGE_1H = 12.0
+ORDER_USD = 0.10
+FEE_RATE = 0.003
+MAX_POSITIONS = 10
+MIN_LIQUIDITY = 5000.0
+MIN_VOLUME_1H = 1000.0
+MIN_CHANGE_1H = 0.2
+MAX_CHANGE_1H = 20.0
 TAKE_PROFIT = 0.06
 STOP_LOSS = -0.03
 MAX_HOLD_MINUTES = 30
@@ -41,7 +41,7 @@ def eligible(t):
     buys=num(t.get("buys_1h")); sells=num(t.get("sells_1h"))
     return (price>0 and num(t.get("liquidity_usd"))>=MIN_LIQUIDITY
       and num(t.get("volume_1h_usd"))>=MIN_VOLUME_1H
-      and MIN_CHANGE_1H<=change<=MAX_CHANGE_1H and buys>sells
+      and MIN_CHANGE_1H<=change<=MAX_CHANGE_1H and buys>=sells
       and "新池" not in flags and "低于" not in flags)
 
 def run_cycle(snapshot, ledger=None, now=None):
@@ -51,6 +51,7 @@ def run_cycle(snapshot, ledger=None, now=None):
     now=now or datetime.now(timezone.utc).isoformat()
     acct=ledger["account"]; positions=ledger.setdefault("positions",[])
     trades=ledger.setdefault("trades",[]); stats=ledger.setdefault("stats",new_ledger()["stats"])
+    ledger["rules"]=new_ledger()["rules"]
     tokens=snapshot.get("tokens",[]) if snapshot.get("status")=="success" else []
     by_id={f'{t.get("chain")}:{t.get("address")}':t for t in tokens}
     # Mark positions and apply exits before considering new entries.
@@ -70,10 +71,13 @@ def run_cycle(snapshot, ledger=None, now=None):
                 age_minutes = max(0.0, (now_dt - opened_dt).total_seconds() / 60)
             except (TypeError, ValueError):
                 age_minutes = 0.0
-        reason = ("止盈 +6%" if change >= TAKE_PROFIT else
-                  "止损 -3%" if change <= STOP_LOSS else
+        gross_estimate=num(p["quantity"])*price
+        exit_fee_estimate=round(gross_estimate*FEE_RATE,6)
+        estimated_net_pnl=gross_estimate-exit_fee_estimate-num(p["cost_basis"])
+        reason = ("止损 -3%" if change <= STOP_LOSS else
+                  "净利润为正，自动止盈" if estimated_net_pnl > 0 else
                   f"持仓超时 {MAX_HOLD_MINUTES} 分钟" if age_minutes >= MAX_HOLD_MINUTES else None)
-        p["unrealized_pnl"]=round(num(p["quantity"])*price-num(p["cost_basis"]),6)
+        p["unrealized_pnl"]=round(gross_estimate-num(p["cost_basis"]),6)
         if reason:
             gross=num(p["quantity"])*price; fee=round(gross*FEE_RATE,6); net=gross-fee
             pnl=round(net-num(p["cost_basis"]),6)
