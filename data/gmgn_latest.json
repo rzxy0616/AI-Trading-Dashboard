@@ -1,0 +1,28 @@
+{
+  "provider": "GMGN",
+  "mode": "READ_ONLY_PAPER_ONLY",
+  "timestamp": null,
+  "status": "not_configured",
+  "chains_requested": [
+    "sol",
+    "bsc",
+    "base",
+    "eth"
+  ],
+  "chains_scanned": [],
+  "tokens": [],
+  "errors": [],
+  "safety": {
+    "live_trading_enabled": false,
+    "wallet_connected": false,
+    "private_key_loaded": false,
+    "swap_commands_enabled": false,
+    "paper_trading_only": true
+  },
+  "logs": [
+    {
+      "timestamp": null,
+      "message": "GMGN API Key 尚未配置；模块待用户配置 GitHub Secret：GMGN_API_KEY。"
+    }
+  ]
+}
