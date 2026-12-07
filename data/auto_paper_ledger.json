@@ -1,29 +1,29 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-06T23:46:42.953264+00:00",
+  "updated_at": "2026-12-07T00:30:59.300819+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.730532,
-    "realized_pnl": -0.169168,
+    "cash": 49.730899,
+    "realized_pnl": -0.168801,
     "peak_equity": 50.0,
     "max_drawdown": 0.248764,
     "unrealized_pnl": -0.0003,
-    "equity": 49.830532
+    "equity": 49.830899
   },
   "positions": [
     {
-      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "chain": "robinhood",
-      "address": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "symbol": "CASHCAT",
-      "question": "Cash Cat",
-      "quantity": 2.131100375187,
-      "entry_price": 0.046924115430854,
-      "current_price": 0.046924115430854,
+      "id": "base:0x29cc30f9d113b356ce408667aa6433589cecbdca",
+      "chain": "base",
+      "address": "0x29cc30f9d113b356ce408667aa6433589cecbdca",
+      "symbol": "ELSA",
+      "question": "Elsa",
+      "quantity": 1.073460576151,
+      "entry_price": 0.0931566582152468,
+      "current_price": 0.0931566582152468,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-06T23:46:42.953264+00:00",
+      "opened_at": "2026-12-07T00:30:59.300819+00:00",
       "paper_only": true
     }
   ],
@@ -2303,12 +2303,41 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-07T00:30:59.300819+00:00",
+      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "symbol": "CASHCAT",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.0473794507338602,
+      "quantity": 2.131100375187,
+      "notional": 0.10097,
+      "fee": 0.000303,
+      "realized_pnl": 0.000367,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-07T00:30:59.300819+00:00",
+      "id": "base:0x29cc30f9d113b356ce408667aa6433589cecbdca",
+      "symbol": "ELSA",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 0.0931566582152468,
+      "quantity": 1.073460576151,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 26,
-    "buys": 79,
-    "sells": 78,
+    "cycles": 27,
+    "buys": 80,
+    "sells": 79,
     "skipped": 0
   },
   "rules": {
@@ -2321,11 +2350,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-06T23:46:41.750638+00:00",
+  "source_timestamp": "2026-12-07T00:30:58.363328+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-06T23:46:42.953264+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 79 次、卖出 78 次。真实交易始终关闭。"
+      "timestamp": "2026-12-07T00:30:59.300819+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 80 次、卖出 79 次。真实交易始终关闭。"
     }
   ]
 }
