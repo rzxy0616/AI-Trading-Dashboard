@@ -1,88 +1,17 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-07T16:14:04.530583+00:00",
+  "updated_at": "2026-12-07T17:17:17.990928+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.342398,
-    "realized_pnl": -0.156102,
+    "cash": 49.842095,
+    "realized_pnl": -0.157905,
     "peak_equity": 50.0,
     "max_drawdown": 0.248764,
-    "unrealized_pnl": -0.0015,
-    "equity": 49.842398
+    "unrealized_pnl": 0,
+    "equity": 49.842095
   },
-  "positions": [
-    {
-      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
-      "chain": "base",
-      "address": "0xb20000000000000000000078ee7ce2fe4908108c",
-      "symbol": "NVDAc",
-      "question": "NVIDIA Corporation",
-      "quantity": 0.000754943768,
-      "entry_price": 132.46019677343,
-      "current_price": 132.46019677343,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-07T16:14:04.530583+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "robinhood:0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
-      "chain": "robinhood",
-      "address": "0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
-      "symbol": "MOW",
-      "question": "MowCat",
-      "quantity": 0.356861302098,
-      "entry_price": 0.280220913313393,
-      "current_price": 0.280220913313393,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-07T16:14:04.530583+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "base:0x29cc30f9d113b356ce408667aa6433589cecbdca",
-      "chain": "base",
-      "address": "0x29cc30f9d113b356ce408667aa6433589cecbdca",
-      "symbol": "ELSA",
-      "question": "Elsa",
-      "quantity": 0.875425495748,
-      "entry_price": 0.114230166342732,
-      "current_price": 0.114230166342732,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-07T16:14:04.530583+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-      "chain": "base",
-      "address": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-      "symbol": "xdp",
-      "question": "Doppler Finance",
-      "quantity": 6.813724694583,
-      "entry_price": 0.0146762607064971,
-      "current_price": 0.0146762607064971,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-07T16:14:04.530583+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "base:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-      "chain": "base",
-      "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-      "symbol": "AERO",
-      "question": "Aero",
-      "quantity": 0.310656162705,
-      "entry_price": 0.321899295765261,
-      "current_price": 0.321899295765261,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-07T16:14:04.530583+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
     {
       "timestamp": "2026-12-06T05:41:17.667074+00:00",
@@ -3343,12 +3272,87 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-07T17:17:17.990928+00:00",
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 132.46019677343,
+      "quantity": 0.000754943768,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-07T17:17:17.990928+00:00",
+      "id": "robinhood:0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
+      "symbol": "MOW",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.280220913313393,
+      "quantity": 0.356861302098,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-07T17:17:17.990928+00:00",
+      "id": "base:0x29cc30f9d113b356ce408667aa6433589cecbdca",
+      "symbol": "ELSA",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.116455302430208,
+      "quantity": 0.875425495748,
+      "notional": 0.101948,
+      "fee": 0.000306,
+      "realized_pnl": 0.001342,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-07T17:17:17.990928+00:00",
+      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+      "symbol": "xdp",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.0145666793940191,
+      "quantity": 6.813724694583,
+      "notional": 0.099253,
+      "fee": 0.000298,
+      "realized_pnl": -0.001345,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-07T17:17:17.990928+00:00",
+      "id": "base:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+      "symbol": "AERO",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.321899295765261,
+      "quantity": 0.310656162705,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 40,
+    "cycles": 41,
     "buys": 115,
-    "sells": 110,
+    "sells": 115,
     "skipped": 0
   },
   "rules": {
@@ -3361,11 +3365,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-07T16:14:04.417801+00:00",
+  "source_timestamp": "2026-12-07T17:17:16.793008+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-07T16:14:04.530583+00:00",
-      "message": "自动模拟周期完成：持仓 5 个，累计买入 115 次、卖出 110 次。真实交易始终关闭。"
+      "timestamp": "2026-12-07T17:17:17.990928+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 115 次、卖出 115 次。真实交易始终关闭。"
     }
   ]
 }
