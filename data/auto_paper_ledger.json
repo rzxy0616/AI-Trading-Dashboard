@@ -1,29 +1,29 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-07T22:44:38.439078+00:00",
+  "updated_at": "2026-12-07T23:40:23.428134+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.739569,
-    "realized_pnl": -0.160131,
+    "cash": 49.737618,
+    "realized_pnl": -0.162082,
     "peak_equity": 50.0,
     "max_drawdown": 0.248764,
     "unrealized_pnl": -0.0003,
-    "equity": 49.839569
+    "equity": 49.837618
   },
   "positions": [
     {
-      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+      "id": "robinhood:0x5d9144d2d017386519a7134fcc7f1e4ba22f920c",
       "chain": "robinhood",
-      "address": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-      "symbol": "ANT",
-      "question": "Anthropic, PBC Class A Common Stock • Robinhood Token",
-      "quantity": 0.000875370223,
-      "entry_price": 114.237379122391,
-      "current_price": 114.237379122391,
+      "address": "0x5d9144d2d017386519a7134fcc7f1e4ba22f920c",
+      "symbol": "SHRUB",
+      "question": "Lil' Shrub",
+      "quantity": 188.392291320656,
+      "entry_price": 0.000530807281439097,
+      "current_price": 0.000530807281439097,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-07T22:44:38.439078+00:00",
+      "opened_at": "2026-12-07T23:40:23.428134+00:00",
       "paper_only": true
     }
   ],
@@ -3724,12 +3724,41 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-07T23:40:23.428134+00:00",
+      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+      "symbol": "ANT",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 112.688985221728,
+      "quantity": 0.000875370223,
+      "notional": 0.098645,
+      "fee": 0.000296,
+      "realized_pnl": -0.001951,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-07T23:40:23.428134+00:00",
+      "id": "robinhood:0x5d9144d2d017386519a7134fcc7f1e4ba22f920c",
+      "symbol": "SHRUB",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 0.000530807281439097,
+      "quantity": 188.392291320656,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 46,
-    "buys": 128,
-    "sells": 127,
+    "cycles": 47,
+    "buys": 129,
+    "sells": 128,
     "skipped": 0
   },
   "rules": {
@@ -3742,11 +3771,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-07T22:44:37.325841+00:00",
+  "source_timestamp": "2026-12-07T23:40:22.501574+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-07T22:44:38.439078+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 128 次、卖出 127 次。真实交易始终关闭。"
+      "timestamp": "2026-12-07T23:40:23.428134+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 129 次、卖出 128 次。真实交易始终关闭。"
     }
   ]
 }
