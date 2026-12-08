@@ -1,19 +1,59 @@
 {
   "mode": "PAPER_ONLY_NO_ORDER_EXECUTION",
-  "timestamp": "2026-12-08T00:33:57.556416+00:00",
+  "timestamp": "2026-12-08T01:57:28.803725+00:00",
   "markets_received": 100,
-  "binary_outcomes_normalized": 160,
+  "binary_outcomes_normalized": 154,
   "markets": [
     {
+      "question": "Cowboys vs. Seahawks",
+      "outcome": "Cowboys",
+      "market_price": 0.235,
+      "volume_24h": 2609834.22,
+      "liquidity": 529890.88,
+      "spread": 0.01,
+      "end_date": "2026-12-08T01:15:00Z",
+      "market_id": "7280558",
+      "implied_probability_pct": 23.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Cowboys vs. Seahawks",
+      "outcome": "Seahawks",
+      "market_price": 0.765,
+      "volume_24h": 2609834.22,
+      "liquidity": 529890.88,
+      "spread": 0.01,
+      "end_date": "2026-12-08T01:15:00Z",
+      "market_id": "7280558",
+      "implied_probability_pct": 76.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
       "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
       "outcome": "Yes",
-      "market_price": 0.0155,
-      "volume_24h": 2214622.61,
-      "liquidity": 833518.09,
+      "market_price": 0.0145,
+      "volume_24h": 2332478.66,
+      "liquidity": 876958.98,
       "spread": 0.001,
       "end_date": "2026-12-09T23:59:00Z",
       "market_id": "3215007",
-      "implied_probability_pct": 1.55,
+      "implied_probability_pct": 1.45,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -27,13 +67,13 @@
     {
       "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
       "outcome": "No",
-      "market_price": 0.9845,
-      "volume_24h": 2214622.61,
-      "liquidity": 833518.09,
+      "market_price": 0.9855,
+      "volume_24h": 2332478.66,
+      "liquidity": 876958.98,
       "spread": 0.001,
       "end_date": "2026-12-09T23:59:00Z",
       "market_id": "3215007",
-      "implied_probability_pct": 98.45,
+      "implied_probability_pct": 98.55,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -47,13 +87,13 @@
     {
       "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
       "outcome": "Yes",
-      "market_price": 0.974,
-      "volume_24h": 1526239.46,
-      "liquidity": 1372761.94,
-      "spread": 0.002,
+      "market_price": 0.9735,
+      "volume_24h": 1746436.1,
+      "liquidity": 1361122.3,
+      "spread": 0.001,
       "end_date": "2026-12-09T23:59:00Z",
       "market_id": "3215008",
-      "implied_probability_pct": 97.4,
+      "implied_probability_pct": 97.35,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -67,13 +107,13 @@
     {
       "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
       "outcome": "No",
-      "market_price": 0.026,
-      "volume_24h": 1526239.46,
-      "liquidity": 1372761.94,
-      "spread": 0.002,
+      "market_price": 0.0265,
+      "volume_24h": 1746436.1,
+      "liquidity": 1361122.3,
+      "spread": 0.001,
       "end_date": "2026-12-09T23:59:00Z",
       "market_id": "3215008",
-      "implied_probability_pct": 2.6,
+      "implied_probability_pct": 2.65,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -87,13 +127,13 @@
     {
       "question": "Heat vs. Pacers",
       "outcome": "Heat",
-      "market_price": 0.435,
-      "volume_24h": 1023383.45,
-      "liquidity": 167177.0,
+      "market_price": 0.105,
+      "volume_24h": 1407202.46,
+      "liquidity": 269832.6,
       "spread": 0.01,
       "end_date": "2026-12-08T00:00:00Z",
       "market_id": "7415547",
-      "implied_probability_pct": 43.5,
+      "implied_probability_pct": 10.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -107,13 +147,13 @@
     {
       "question": "Heat vs. Pacers",
       "outcome": "Pacers",
-      "market_price": 0.565,
-      "volume_24h": 1023383.45,
-      "liquidity": 167177.0,
+      "market_price": 0.895,
+      "volume_24h": 1407202.46,
+      "liquidity": 269832.6,
       "spread": 0.01,
       "end_date": "2026-12-08T00:00:00Z",
       "market_id": "7415547",
-      "implied_probability_pct": 56.5,
+      "implied_probability_pct": 89.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -128,8 +168,8 @@
       "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
       "outcome": "Yes",
       "market_price": 0.0105,
-      "volume_24h": 992151.11,
-      "liquidity": 1492282.05,
+      "volume_24h": 1391762.13,
+      "liquidity": 1467891.06,
       "spread": 0.001,
       "end_date": "2026-12-09T23:59:00Z",
       "market_id": "3215009",
@@ -148,8 +188,8 @@
       "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
       "outcome": "No",
       "market_price": 0.9895,
-      "volume_24h": 992151.11,
-      "liquidity": 1492282.05,
+      "volume_24h": 1391762.13,
+      "liquidity": 1467891.06,
       "spread": 0.001,
       "end_date": "2026-12-09T23:59:00Z",
       "market_id": "3215009",
@@ -165,295 +205,15 @@
       "order_authorized": false
     },
     {
-      "question": "Cowboys vs. Seahawks",
-      "outcome": "Cowboys",
-      "market_price": 0.305,
-      "volume_24h": 533505.59,
-      "liquidity": 4368284.25,
-      "spread": 0.01,
-      "end_date": "2026-12-08T01:15:00Z",
-      "market_id": "7280558",
-      "implied_probability_pct": 30.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Cowboys vs. Seahawks",
-      "outcome": "Seahawks",
-      "market_price": 0.695,
-      "volume_24h": 533505.59,
-      "liquidity": 4368284.25,
-      "spread": 0.01,
-      "end_date": "2026-12-08T01:15:00Z",
-      "market_id": "7280558",
-      "implied_probability_pct": 69.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "outcome": "Yes",
-      "market_price": 0.4235,
-      "volume_24h": 511437.94,
-      "liquidity": 130490.95,
-      "spread": 0.007,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "1339768",
-      "implied_probability_pct": 42.35,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "outcome": "No",
-      "market_price": 0.5765,
-      "volume_24h": 511437.94,
-      "liquidity": 130490.95,
-      "spread": 0.007,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "1339768",
-      "implied_probability_pct": 57.65,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Russia military action against an EU country by December 31, 2026?",
-      "outcome": "Yes",
-      "market_price": 0.1055,
-      "volume_24h": 442560.11,
-      "liquidity": 77989.79,
-      "spread": 0.007,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "4713962",
-      "implied_probability_pct": 10.55,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Russia military action against an EU country by December 31, 2026?",
-      "outcome": "No",
-      "market_price": 0.8945,
-      "volume_24h": 442560.11,
-      "liquidity": 77989.79,
-      "spread": 0.007,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "4713962",
-      "implied_probability_pct": 89.45,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "US announces end of Iranian blockade by December 31, 2026?",
-      "outcome": "Yes",
-      "market_price": 0.0905,
-      "volume_24h": 395307.39,
-      "liquidity": 84820.54,
-      "spread": 0.001,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "3128886",
-      "implied_probability_pct": 9.05,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "US announces end of Iranian blockade by December 31, 2026?",
-      "outcome": "No",
-      "market_price": 0.9095,
-      "volume_24h": 395307.39,
-      "liquidity": 84820.54,
-      "spread": 0.001,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "3128886",
-      "implied_probability_pct": 90.95,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Satoshi move any Bitcoin in 2026?",
-      "outcome": "Yes",
-      "market_price": 0.0345,
-      "volume_24h": 378115.23,
-      "liquidity": 392730.02,
-      "spread": 0.001,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "1144471",
-      "implied_probability_pct": 3.45,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Satoshi move any Bitcoin in 2026?",
-      "outcome": "No",
-      "market_price": 0.9655,
-      "volume_24h": 378115.23,
-      "liquidity": 392730.02,
-      "spread": 0.001,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "1144471",
-      "implied_probability_pct": 96.55,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Spread: Seahawks (-6.5)",
-      "outcome": "Seahawks",
-      "market_price": 0.485,
-      "volume_24h": 370874.92,
-      "liquidity": 1343143.41,
-      "spread": 0.01,
-      "end_date": "2026-12-08T01:15:00Z",
-      "market_id": "7318305",
-      "implied_probability_pct": 48.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Spread: Seahawks (-6.5)",
-      "outcome": "Cowboys",
-      "market_price": 0.515,
-      "volume_24h": 370874.92,
-      "liquidity": 1343143.41,
-      "spread": 0.01,
-      "end_date": "2026-12-08T01:15:00Z",
-      "market_id": "7318305",
-      "implied_probability_pct": 51.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Another Fed rate hike in 2026?",
-      "outcome": "Yes",
-      "market_price": 0.984,
-      "volume_24h": 352910.08,
-      "liquidity": 504097.32,
-      "spread": 0.002,
-      "end_date": "2026-12-10T04:59:00Z",
-      "market_id": "4620900",
-      "implied_probability_pct": 98.4,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Another Fed rate hike in 2026?",
-      "outcome": "No",
-      "market_price": 0.016,
-      "volume_24h": 352910.08,
-      "liquidity": 504097.32,
-      "spread": 0.002,
-      "end_date": "2026-12-10T04:59:00Z",
-      "market_id": "4620900",
-      "implied_probability_pct": 1.6,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
       "question": "Warriors vs. Pelicans",
       "outcome": "Warriors",
-      "market_price": 0.565,
-      "volume_24h": 350076.53,
-      "liquidity": 340733.96,
+      "market_price": 0.625,
+      "volume_24h": 851745.14,
+      "liquidity": 149369.23,
       "spread": 0.01,
       "end_date": "2026-12-08T01:00:00Z",
       "market_id": "7415551",
-      "implied_probability_pct": 56.5,
+      "implied_probability_pct": 62.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -467,13 +227,13 @@
     {
       "question": "Warriors vs. Pelicans",
       "outcome": "Pelicans",
-      "market_price": 0.435,
-      "volume_24h": 350076.53,
-      "liquidity": 340733.96,
+      "market_price": 0.375,
+      "volume_24h": 851745.14,
+      "liquidity": 149369.23,
       "spread": 0.01,
       "end_date": "2026-12-08T01:00:00Z",
       "market_id": "7415551",
-      "implied_probability_pct": 43.5,
+      "implied_probability_pct": 37.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -485,15 +245,95 @@
       "order_authorized": false
     },
     {
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "question": "Spread: Warriors (-2.5)",
+      "outcome": "Warriors",
+      "market_price": 0.57,
+      "volume_24h": 665134.75,
+      "liquidity": 40549.36,
+      "spread": 0.02,
+      "end_date": "2026-12-08T01:00:00Z",
+      "market_id": "7641958",
+      "implied_probability_pct": 57.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Warriors (-2.5)",
+      "outcome": "Pelicans",
+      "market_price": 0.43,
+      "volume_24h": 665134.75,
+      "liquidity": 40549.36,
+      "spread": 0.02,
+      "end_date": "2026-12-08T01:00:00Z",
+      "market_id": "7641958",
+      "implied_probability_pct": 43.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Seahawks (-6.5)",
+      "outcome": "Seahawks",
+      "market_price": 0.525,
+      "volume_24h": 574199.02,
+      "liquidity": 145001.6,
+      "spread": 0.01,
+      "end_date": "2026-12-08T01:15:00Z",
+      "market_id": "7318305",
+      "implied_probability_pct": 52.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Seahawks (-6.5)",
+      "outcome": "Cowboys",
+      "market_price": 0.475,
+      "volume_24h": 574199.02,
+      "liquidity": 145001.6,
+      "spread": 0.01,
+      "end_date": "2026-12-08T01:15:00Z",
+      "market_id": "7318305",
+      "implied_probability_pct": 47.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.1935,
-      "volume_24h": 330518.49,
-      "liquidity": 111677.2,
-      "spread": 0.001,
+      "market_price": 0.4225,
+      "volume_24h": 509094.73,
+      "liquidity": 130867.13,
+      "spread": 0.011,
       "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "701503",
-      "implied_probability_pct": 19.35,
+      "market_id": "1339768",
+      "implied_probability_pct": 42.25,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -505,16 +345,136 @@
       "order_authorized": false
     },
     {
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.8065,
-      "volume_24h": 330518.49,
-      "liquidity": 111677.2,
-      "spread": 0.001,
+      "market_price": 0.5775,
+      "volume_24h": 509094.73,
+      "liquidity": 130867.13,
+      "spread": 0.011,
       "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "701503",
-      "implied_probability_pct": 80.65,
+      "market_id": "1339768",
+      "implied_probability_pct": 57.75,
       "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Russia military action against an EU country by December 31, 2026?",
+      "outcome": "Yes",
+      "market_price": 0.092,
+      "volume_24h": 469824.96,
+      "liquidity": 176210.2,
+      "spread": 0.01,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "4713962",
+      "implied_probability_pct": 9.2,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Russia military action against an EU country by December 31, 2026?",
+      "outcome": "No",
+      "market_price": 0.908,
+      "volume_24h": 469824.96,
+      "liquidity": 176210.2,
+      "spread": 0.01,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "4713962",
+      "implied_probability_pct": 90.8,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "outcome": "Yes",
+      "market_price": 0.0315,
+      "volume_24h": 400280.44,
+      "liquidity": 381946.0,
+      "spread": 0.001,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "1144471",
+      "implied_probability_pct": 3.15,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "outcome": "No",
+      "market_price": 0.9685,
+      "volume_24h": 400280.44,
+      "liquidity": 381946.0,
+      "spread": 0.001,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "1144471",
+      "implied_probability_pct": 96.85,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "US announces end of Iranian blockade by December 31, 2026?",
+      "outcome": "Yes",
+      "market_price": 0.089,
+      "volume_24h": 398573.51,
+      "liquidity": 87267.3,
+      "spread": 0.002,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "3128886",
+      "implied_probability_pct": 8.9,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "US announces end of Iranian blockade by December 31, 2026?",
+      "outcome": "No",
+      "market_price": 0.911,
+      "volume_24h": 398573.51,
+      "liquidity": 87267.3,
+      "spread": 0.002,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "3128886",
+      "implied_probability_pct": 91.1,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -527,14 +487,14 @@
     {
       "question": "Spread: Warriors (-3.5)",
       "outcome": "Warriors",
-      "market_price": 0.455,
-      "volume_24h": 259384.63,
-      "liquidity": 150800.71,
-      "spread": 0.01,
+      "market_price": 0.53,
+      "volume_24h": 344931.9,
+      "liquidity": 41397.2,
+      "spread": 0.04,
       "end_date": "2026-12-08T01:00:00Z",
       "market_id": "7641942",
-      "implied_probability_pct": 45.5,
-      "liquidity_tier": "高",
+      "implied_probability_pct": 53.0,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -547,14 +507,14 @@
     {
       "question": "Spread: Warriors (-3.5)",
       "outcome": "Pelicans",
-      "market_price": 0.545,
-      "volume_24h": 259384.63,
-      "liquidity": 150800.71,
-      "spread": 0.01,
+      "market_price": 0.47,
+      "volume_24h": 344931.9,
+      "liquidity": 41397.2,
+      "spread": 0.04,
       "end_date": "2026-12-08T01:00:00Z",
       "market_id": "7641942",
-      "implied_probability_pct": 54.5,
-      "liquidity_tier": "高",
+      "implied_probability_pct": 47.0,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -565,15 +525,15 @@
       "order_authorized": false
     },
     {
-      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.1,
-      "volume_24h": 237420.51,
-      "liquidity": 188967.47,
+      "market_price": 0.198,
+      "volume_24h": 335646.32,
+      "liquidity": 116743.98,
       "spread": 0.002,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "7287077",
-      "implied_probability_pct": 10.0,
+      "end_date": "2027-01-01T05:00:00Z",
+      "market_id": "701503",
+      "implied_probability_pct": 19.8,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -585,256 +545,16 @@
       "order_authorized": false
     },
     {
-      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.9,
-      "volume_24h": 237420.51,
-      "liquidity": 188967.47,
+      "market_price": 0.802,
+      "volume_24h": 335646.32,
+      "liquidity": 116743.98,
       "spread": 0.002,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "7287077",
-      "implied_probability_pct": 90.0,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Levski Sofia finish first in UEL league phase?",
-      "outcome": "Yes",
-      "market_price": 0.01,
-      "volume_24h": 179414.81,
-      "liquidity": 3173.09,
-      "spread": 0.014,
-      "end_date": "2027-02-28T23:59:00Z",
-      "market_id": "4370965",
-      "implied_probability_pct": 1.0,
-      "liquidity_tier": "低",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Levski Sofia finish first in UEL league phase?",
-      "outcome": "No",
-      "market_price": 0.99,
-      "volume_24h": 179414.81,
-      "liquidity": 3173.09,
-      "spread": 0.014,
-      "end_date": "2027-02-28T23:59:00Z",
-      "market_id": "4370965",
-      "implied_probability_pct": 99.0,
-      "liquidity_tier": "低",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Tesla and SpaceX merger officially announced by December 31?",
-      "outcome": "Yes",
-      "market_price": 0.045,
-      "volume_24h": 178777.09,
-      "liquidity": 27832.28,
-      "spread": 0.008,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "2252540",
-      "implied_probability_pct": 4.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Tesla and SpaceX merger officially announced by December 31?",
-      "outcome": "No",
-      "market_price": 0.955,
-      "volume_24h": 178777.09,
-      "liquidity": 27832.28,
-      "spread": 0.008,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "2252540",
-      "implied_probability_pct": 95.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Hornets vs. Raptors: O/U 207.5",
-      "outcome": "Over",
-      "market_price": 0.505,
-      "volume_24h": 165957.46,
-      "liquidity": 73011.44,
-      "spread": 0.01,
-      "end_date": "2026-12-08T00:30:00Z",
-      "market_id": "7661750",
-      "implied_probability_pct": 50.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Hornets vs. Raptors: O/U 207.5",
-      "outcome": "Under",
-      "market_price": 0.495,
-      "volume_24h": 165957.46,
-      "liquidity": 73011.44,
-      "spread": 0.01,
-      "end_date": "2026-12-08T00:30:00Z",
-      "market_id": "7661750",
-      "implied_probability_pct": 49.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will David Lisnard win the 2027 French presidential election?",
-      "outcome": "Yes",
-      "market_price": 0.3625,
-      "volume_24h": 164144.81,
-      "liquidity": 452355.62,
-      "spread": 0.001,
-      "end_date": "2027-04-19T03:59:00Z",
-      "market_id": "679022",
-      "implied_probability_pct": 36.25,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will David Lisnard win the 2027 French presidential election?",
-      "outcome": "No",
-      "market_price": 0.6375,
-      "volume_24h": 164144.81,
-      "liquidity": 452355.62,
-      "spread": 0.001,
-      "end_date": "2027-04-19T03:59:00Z",
-      "market_id": "679022",
-      "implied_probability_pct": 63.75,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-      "outcome": "Yes",
-      "market_price": 0.0985,
-      "volume_24h": 160856.27,
-      "liquidity": 112476.02,
-      "spread": 0.005,
       "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "1339769",
-      "implied_probability_pct": 9.85,
+      "market_id": "701503",
+      "implied_probability_pct": 80.2,
       "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-      "outcome": "No",
-      "market_price": 0.9015,
-      "volume_24h": 160856.27,
-      "liquidity": 112476.02,
-      "spread": 0.005,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "1339769",
-      "implied_probability_pct": 90.15,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-      "outcome": "Yes",
-      "market_price": 0.9235,
-      "volume_24h": 154354.78,
-      "liquidity": 78766.84,
-      "spread": 0.003,
-      "end_date": "2026-10-28T03:59:00Z",
-      "market_id": "682708",
-      "implied_probability_pct": 92.35,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-      "outcome": "No",
-      "market_price": 0.0765,
-      "volume_24h": 154354.78,
-      "liquidity": 78766.84,
-      "spread": 0.003,
-      "end_date": "2026-10-28T03:59:00Z",
-      "market_id": "682708",
-      "implied_probability_pct": 7.65,
-      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -847,13 +567,13 @@
     {
       "question": "Nets vs. Bulls",
       "outcome": "Nets",
-      "market_price": 0.475,
-      "volume_24h": 153296.92,
-      "liquidity": 462172.73,
+      "market_price": 0.835,
+      "volume_24h": 292892.0,
+      "liquidity": 184438.56,
       "spread": 0.01,
       "end_date": "2026-12-08T01:00:00Z",
       "market_id": "7415549",
-      "implied_probability_pct": 47.5,
+      "implied_probability_pct": 83.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -867,54 +587,14 @@
     {
       "question": "Nets vs. Bulls",
       "outcome": "Bulls",
-      "market_price": 0.525,
-      "volume_24h": 153296.92,
-      "liquidity": 462172.73,
+      "market_price": 0.165,
+      "volume_24h": 292892.0,
+      "liquidity": 184438.56,
       "spread": 0.01,
       "end_date": "2026-12-08T01:00:00Z",
       "market_id": "7415549",
-      "implied_probability_pct": 52.5,
+      "implied_probability_pct": 16.5,
       "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Blue Jackets vs. Lightning",
-      "outcome": "Blue Jackets",
-      "market_price": 0.605,
-      "volume_24h": 148684.77,
-      "liquidity": 99654.0,
-      "spread": 0.01,
-      "end_date": "2026-12-08T00:00:00Z",
-      "market_id": "6935162",
-      "implied_probability_pct": 60.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Blue Jackets vs. Lightning",
-      "outcome": "Lightning",
-      "market_price": 0.395,
-      "volume_24h": 148684.77,
-      "liquidity": 99654.0,
-      "spread": 0.01,
-      "end_date": "2026-12-08T00:00:00Z",
-      "market_id": "6935162",
-      "implied_probability_pct": 39.5,
-      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -927,13 +607,13 @@
     {
       "question": "Hornets vs. Raptors",
       "outcome": "Hornets",
-      "market_price": 0.335,
-      "volume_24h": 146327.08,
-      "liquidity": 188174.02,
+      "market_price": 0.185,
+      "volume_24h": 287605.12,
+      "liquidity": 396794.83,
       "spread": 0.01,
       "end_date": "2026-12-08T00:30:00Z",
       "market_id": "7415548",
-      "implied_probability_pct": 33.5,
+      "implied_probability_pct": 18.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -947,13 +627,13 @@
     {
       "question": "Hornets vs. Raptors",
       "outcome": "Raptors",
-      "market_price": 0.665,
-      "volume_24h": 146327.08,
-      "liquidity": 188174.02,
+      "market_price": 0.815,
+      "volume_24h": 287605.12,
+      "liquidity": 396794.83,
       "spread": 0.01,
       "end_date": "2026-12-08T00:30:00Z",
       "market_id": "7415548",
-      "implied_probability_pct": 66.5,
+      "implied_probability_pct": 81.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -965,15 +645,15 @@
       "order_authorized": false
     },
     {
-      "question": "Spread: Warriors (-2.5)",
-      "outcome": "Warriors",
-      "market_price": 0.515,
-      "volume_24h": 145994.86,
-      "liquidity": 217972.85,
-      "spread": 0.01,
-      "end_date": "2026-12-08T01:00:00Z",
-      "market_id": "7641958",
-      "implied_probability_pct": 51.5,
+      "question": "Another Fed rate hike in 2026?",
+      "outcome": "Yes",
+      "market_price": 0.985,
+      "volume_24h": 278238.99,
+      "liquidity": 497552.84,
+      "spread": 0.002,
+      "end_date": "2026-12-10T04:59:00Z",
+      "market_id": "4620900",
+      "implied_probability_pct": 98.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -985,16 +665,336 @@
       "order_authorized": false
     },
     {
-      "question": "Spread: Warriors (-2.5)",
-      "outcome": "Pelicans",
-      "market_price": 0.485,
-      "volume_24h": 145994.86,
-      "liquidity": 217972.85,
-      "spread": 0.01,
-      "end_date": "2026-12-08T01:00:00Z",
-      "market_id": "7641958",
-      "implied_probability_pct": 48.5,
+      "question": "Another Fed rate hike in 2026?",
+      "outcome": "No",
+      "market_price": 0.015,
+      "volume_24h": 278238.99,
+      "liquidity": 497552.84,
+      "spread": 0.002,
+      "end_date": "2026-12-10T04:59:00Z",
+      "market_id": "4620900",
+      "implied_probability_pct": 1.5,
       "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Cowboys vs. Seahawks: O/U 50.5",
+      "outcome": "Over",
+      "market_price": 0.885,
+      "volume_24h": 270150.68,
+      "liquidity": 73006.01,
+      "spread": 0.01,
+      "end_date": "2026-12-08T01:15:00Z",
+      "market_id": "7318512",
+      "implied_probability_pct": 88.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Cowboys vs. Seahawks: O/U 50.5",
+      "outcome": "Under",
+      "market_price": 0.115,
+      "volume_24h": 270150.68,
+      "liquidity": 73006.01,
+      "spread": 0.01,
+      "end_date": "2026-12-08T01:15:00Z",
+      "market_id": "7318512",
+      "implied_probability_pct": 11.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Hornets vs. Raptors: O/U 207.5",
+      "outcome": "Over",
+      "market_price": 0.755,
+      "volume_24h": 266494.15,
+      "liquidity": 41145.32,
+      "spread": 0.01,
+      "end_date": "2026-12-08T00:30:00Z",
+      "market_id": "7661750",
+      "implied_probability_pct": 75.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Hornets vs. Raptors: O/U 207.5",
+      "outcome": "Under",
+      "market_price": 0.245,
+      "volume_24h": 266494.15,
+      "liquidity": 41145.32,
+      "spread": 0.01,
+      "end_date": "2026-12-08T00:30:00Z",
+      "market_id": "7661750",
+      "implied_probability_pct": 24.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Seahawks (-4.5)",
+      "outcome": "Seahawks",
+      "market_price": 0.595,
+      "volume_24h": 240592.33,
+      "liquidity": 120981.72,
+      "spread": 0.01,
+      "end_date": "2026-12-08T01:15:00Z",
+      "market_id": "7318303",
+      "implied_probability_pct": 59.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Seahawks (-4.5)",
+      "outcome": "Cowboys",
+      "market_price": 0.405,
+      "volume_24h": 240592.33,
+      "liquidity": 120981.72,
+      "spread": 0.01,
+      "end_date": "2026-12-08T01:15:00Z",
+      "market_id": "7318303",
+      "implied_probability_pct": 40.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "outcome": "Yes",
+      "market_price": 0.0995,
+      "volume_24h": 238470.25,
+      "liquidity": 209751.49,
+      "spread": 0.001,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "7287077",
+      "implied_probability_pct": 9.95,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "outcome": "No",
+      "market_price": 0.9005,
+      "volume_24h": 238470.25,
+      "liquidity": 209751.49,
+      "spread": 0.001,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "7287077",
+      "implied_probability_pct": 90.05,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Hornets vs. Raptors: O/U 204.5",
+      "outcome": "Over",
+      "market_price": 0.83,
+      "volume_24h": 233363.8,
+      "liquidity": 31963.65,
+      "spread": 0.02,
+      "end_date": "2026-12-08T00:30:00Z",
+      "market_id": "7641989",
+      "implied_probability_pct": 83.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Hornets vs. Raptors: O/U 204.5",
+      "outcome": "Under",
+      "market_price": 0.17,
+      "volume_24h": 233363.8,
+      "liquidity": 31963.65,
+      "spread": 0.02,
+      "end_date": "2026-12-08T00:30:00Z",
+      "market_id": "7641989",
+      "implied_probability_pct": 17.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Seahawks (-5.5)",
+      "outcome": "Seahawks",
+      "market_price": 0.565,
+      "volume_24h": 214132.62,
+      "liquidity": 124695.76,
+      "spread": 0.01,
+      "end_date": "2026-12-08T01:15:00Z",
+      "market_id": "7318304",
+      "implied_probability_pct": 56.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Seahawks (-5.5)",
+      "outcome": "Cowboys",
+      "market_price": 0.435,
+      "volume_24h": 214132.62,
+      "liquidity": 124695.76,
+      "spread": 0.01,
+      "end_date": "2026-12-08T01:15:00Z",
+      "market_id": "7318304",
+      "implied_probability_pct": 43.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Capitals vs. Canucks",
+      "outcome": "Capitals",
+      "market_price": 0.725,
+      "volume_24h": 210280.37,
+      "liquidity": 340739.21,
+      "spread": 0.01,
+      "end_date": "2026-12-08T02:00:00Z",
+      "market_id": "6935172",
+      "implied_probability_pct": 72.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Capitals vs. Canucks",
+      "outcome": "Canucks",
+      "market_price": 0.275,
+      "volume_24h": 210280.37,
+      "liquidity": 340739.21,
+      "spread": 0.01,
+      "end_date": "2026-12-08T02:00:00Z",
+      "market_id": "6935172",
+      "implied_probability_pct": 27.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Tesla and SpaceX merger officially announced by December 31?",
+      "outcome": "Yes",
+      "market_price": 0.0635,
+      "volume_24h": 190610.98,
+      "liquidity": 29706.4,
+      "spread": 0.017,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "2252540",
+      "implied_probability_pct": 6.35,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Tesla and SpaceX merger officially announced by December 31?",
+      "outcome": "No",
+      "market_price": 0.9365,
+      "volume_24h": 190610.98,
+      "liquidity": 29706.4,
+      "spread": 0.017,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "2252540",
+      "implied_probability_pct": 93.65,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -1007,19 +1007,19 @@
   ],
   "logs": [
     {
-      "timestamp": "2026-12-08T00:33:57.556416+00:00",
-      "message": "公开市场扫描完成：获取 100 个市场，整理 160 个二元结果，展示成交量靠前的 50 项。"
+      "timestamp": "2026-12-08T01:57:28.803725+00:00",
+      "message": "公开市场扫描完成：获取 100 个市场，整理 154 个二元结果，展示成交量靠前的 50 项。"
     },
     {
-      "timestamp": "2026-12-08T00:33:57.556416+00:00",
+      "timestamp": "2026-12-08T01:57:28.803725+00:00",
       "message": "已运行流动性与风险标记；独立概率模型尚未校准，因此所有市场均为观察，不产生自动买卖信号。"
     },
     {
-      "timestamp": "2026-12-08T00:33:57.556416+00:00",
+      "timestamp": "2026-12-08T01:57:28.803725+00:00",
       "message": "模拟风控引擎已加入：单笔上限为初始资金 6%，最多 5 个持仓，模拟手续费按 2% 保守估算；本轮未生成模拟成交。"
     },
     {
-      "timestamp": "2026-12-08T00:33:57.556416+00:00",
+      "timestamp": "2026-12-08T01:57:28.803725+00:00",
       "message": "真实钱包连接、私钥访问和真实订单执行均关闭。"
     }
   ],
