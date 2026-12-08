@@ -1,29 +1,85 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-08T17:48:22.068396+00:00",
+  "updated_at": "2026-12-08T18:40:19.337497+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.684355,
-    "realized_pnl": -0.215345,
+    "cash": 49.282555,
+    "realized_pnl": -0.215945,
     "peak_equity": 50.0,
     "max_drawdown": 0.248764,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.784355
+    "unrealized_pnl": -0.0015,
+    "equity": 49.782555
   },
   "positions": [
     {
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "chain": "robinhood",
-      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "question": "Pons",
-      "quantity": 0.921876828529,
-      "entry_price": 0.108474361113508,
-      "current_price": 0.108474361113508,
+      "id": "bsc:0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
+      "chain": "bsc",
+      "address": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
+      "symbol": "AGT",
+      "question": "Alaya Governance Token",
+      "quantity": 2.743540463521,
+      "entry_price": 0.0364492528284625,
+      "current_price": 0.0364492528284625,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-08T17:48:22.068396+00:00",
+      "opened_at": "2026-12-08T18:40:19.337497+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "base:0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
+      "chain": "base",
+      "address": "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
+      "symbol": "SOL",
+      "question": "Solana",
+      "quantity": 0.001645138454,
+      "entry_price": 60.7851574720538,
+      "current_price": 60.7851574720538,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-08T18:40:19.337497+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "bsc:0x8fce7206e3043dd360f115afa956ee31b90b787c",
+      "chain": "bsc",
+      "address": "0x8fce7206e3043dd360f115afa956ee31b90b787c",
+      "symbol": "STAR",
+      "question": "Starpower Network",
+      "quantity": 2.797664469175,
+      "entry_price": 0.0357441005173507,
+      "current_price": 0.0357441005173507,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-08T18:40:19.337497+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "robinhood:0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
+      "chain": "robinhood",
+      "address": "0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
+      "symbol": "cbBTC",
+      "question": "Coinbase Wrapped BTC",
+      "quantity": 2.106467e-06,
+      "entry_price": 47472.8460199131,
+      "current_price": 47472.8460199131,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-08T18:40:19.337497+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "robinhood:0x5d9144d2d017386519a7134fcc7f1e4ba22f920c",
+      "chain": "robinhood",
+      "address": "0x5d9144d2d017386519a7134fcc7f1e4ba22f920c",
+      "symbol": "SHRUB",
+      "question": "Lil' Shrub",
+      "quantity": 27.404919267784,
+      "entry_price": 0.00364897991571735,
+      "current_price": 0.00364897991571735,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-08T18:40:19.337497+00:00",
       "paper_only": true
     }
   ],
@@ -4768,12 +4824,97 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-08T18:40:19.337497+00:00",
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.108474361113508,
+      "quantity": 0.921876828529,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-08T18:40:19.337497+00:00",
+      "id": "bsc:0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
+      "symbol": "AGT",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.0364492528284625,
+      "quantity": 2.743540463521,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-08T18:40:19.337497+00:00",
+      "id": "base:0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
+      "symbol": "SOL",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 60.7851574720538,
+      "quantity": 0.001645138454,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-08T18:40:19.337497+00:00",
+      "id": "bsc:0x8fce7206e3043dd360f115afa956ee31b90b787c",
+      "symbol": "STAR",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.0357441005173507,
+      "quantity": 2.797664469175,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-08T18:40:19.337497+00:00",
+      "id": "robinhood:0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
+      "symbol": "cbBTC",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 47472.8460199131,
+      "quantity": 2.106467e-06,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-08T18:40:19.337497+00:00",
+      "id": "robinhood:0x5d9144d2d017386519a7134fcc7f1e4ba22f920c",
+      "symbol": "SHRUB",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 0.00364897991571735,
+      "quantity": 27.404919267784,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 64,
-    "buys": 164,
-    "sells": 163,
+    "cycles": 65,
+    "buys": 169,
+    "sells": 164,
     "skipped": 0
   },
   "rules": {
@@ -4786,11 +4927,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-08T17:48:21.144800+00:00",
+  "source_timestamp": "2026-12-08T18:40:18.079582+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-08T17:48:22.068396+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 164 次、卖出 163 次。真实交易始终关闭。"
+      "timestamp": "2026-12-08T18:40:19.337497+00:00",
+      "message": "自动模拟周期完成：持仓 5 个，累计买入 169 次、卖出 164 次。真实交易始终关闭。"
     }
   ]
 }
