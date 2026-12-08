@@ -1,15 +1,15 @@
 {
   "mode": "PAPER_ONLY_NO_ORDER_EXECUTION",
-  "timestamp": "2026-12-08T09:30:37.615595+00:00",
+  "timestamp": "2026-12-08T10:33:52.293776+00:00",
   "markets_received": 100,
-  "binary_outcomes_normalized": 162,
+  "binary_outcomes_normalized": 166,
   "markets": [
     {
       "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
       "outcome": "Yes",
       "market_price": 0.0115,
-      "volume_24h": 2164692.93,
-      "liquidity": 1282407.44,
+      "volume_24h": 2178998.86,
+      "liquidity": 1269769.23,
       "spread": 0.001,
       "end_date": "2026-12-09T23:59:00Z",
       "market_id": "3215007",
@@ -28,8 +28,8 @@
       "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
       "outcome": "No",
       "market_price": 0.9885,
-      "volume_24h": 2164692.93,
-      "liquidity": 1282407.44,
+      "volume_24h": 2178998.86,
+      "liquidity": 1269769.23,
       "spread": 0.001,
       "end_date": "2026-12-09T23:59:00Z",
       "market_id": "3215007",
@@ -47,13 +47,13 @@
     {
       "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
       "outcome": "Yes",
-      "market_price": 0.9785,
-      "volume_24h": 1722843.4,
-      "liquidity": 1923438.05,
-      "spread": 0.001,
+      "market_price": 0.978,
+      "volume_24h": 1747992.9,
+      "liquidity": 1538078.14,
+      "spread": 0.002,
       "end_date": "2026-12-09T23:59:00Z",
       "market_id": "3215008",
-      "implied_probability_pct": 97.85,
+      "implied_probability_pct": 97.8,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -67,13 +67,13 @@
     {
       "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
       "outcome": "No",
-      "market_price": 0.0215,
-      "volume_24h": 1722843.4,
-      "liquidity": 1923438.05,
-      "spread": 0.001,
+      "market_price": 0.022,
+      "volume_24h": 1747992.9,
+      "liquidity": 1538078.14,
+      "spread": 0.002,
       "end_date": "2026-12-09T23:59:00Z",
       "market_id": "3215008",
-      "implied_probability_pct": 2.15,
+      "implied_probability_pct": 2.2,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -87,13 +87,13 @@
     {
       "question": "Will Satoshi move any Bitcoin in 2026?",
       "outcome": "Yes",
-      "market_price": 0.0285,
-      "volume_24h": 466812.7,
-      "liquidity": 385495.13,
-      "spread": 0.001,
+      "market_price": 0.028,
+      "volume_24h": 463594.93,
+      "liquidity": 380028.93,
+      "spread": 0.002,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "1144471",
-      "implied_probability_pct": 2.85,
+      "implied_probability_pct": 2.8,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -107,13 +107,13 @@
     {
       "question": "Will Satoshi move any Bitcoin in 2026?",
       "outcome": "No",
-      "market_price": 0.9715,
-      "volume_24h": 466812.7,
-      "liquidity": 385495.13,
-      "spread": 0.001,
+      "market_price": 0.972,
+      "volume_24h": 463594.93,
+      "liquidity": 380028.93,
+      "spread": 0.002,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "1144471",
-      "implied_probability_pct": 97.15,
+      "implied_probability_pct": 97.2,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -127,14 +127,14 @@
     {
       "question": "US announces end of Iranian blockade by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.0835,
-      "volume_24h": 403898.11,
-      "liquidity": 97684.76,
+      "market_price": 0.0825,
+      "volume_24h": 405161.3,
+      "liquidity": 100432.64,
       "spread": 0.001,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "3128886",
-      "implied_probability_pct": 8.35,
-      "liquidity_tier": "中",
+      "implied_probability_pct": 8.25,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -147,53 +147,13 @@
     {
       "question": "US announces end of Iranian blockade by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.9165,
-      "volume_24h": 403898.11,
-      "liquidity": 97684.76,
+      "market_price": 0.9175,
+      "volume_24h": 405161.3,
+      "liquidity": 100432.64,
       "spread": 0.001,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "3128886",
-      "implied_probability_pct": 91.65,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Russia military action against an EU country by December 31, 2026?",
-      "outcome": "Yes",
-      "market_price": 0.079,
-      "volume_24h": 351433.21,
-      "liquidity": 193840.5,
-      "spread": 0.004,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "4713962",
-      "implied_probability_pct": 7.9,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Russia military action against an EU country by December 31, 2026?",
-      "outcome": "No",
-      "market_price": 0.921,
-      "volume_24h": 351433.21,
-      "liquidity": 193840.5,
-      "spread": 0.004,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "4713962",
-      "implied_probability_pct": 92.1,
+      "implied_probability_pct": 91.75,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -208,8 +168,8 @@
       "question": "Will Paris Saint-Germain FC win on 2026-12-08?",
       "outcome": "Yes",
       "market_price": 0.475,
-      "volume_24h": 339832.78,
-      "liquidity": 331565.28,
+      "volume_24h": 340638.08,
+      "liquidity": 304099.52,
       "spread": 0.01,
       "end_date": "2026-12-08T20:00:00Z",
       "market_id": "7431440",
@@ -228,8 +188,8 @@
       "question": "Will Paris Saint-Germain FC win on 2026-12-08?",
       "outcome": "No",
       "market_price": 0.525,
-      "volume_24h": 339832.78,
-      "liquidity": 331565.28,
+      "volume_24h": 340638.08,
+      "liquidity": 304099.52,
       "spread": 0.01,
       "end_date": "2026-12-08T20:00:00Z",
       "market_id": "7431440",
@@ -245,15 +205,55 @@
       "order_authorized": false
     },
     {
+      "question": "Russia military action against an EU country by December 31, 2026?",
+      "outcome": "Yes",
+      "market_price": 0.0795,
+      "volume_24h": 338506.07,
+      "liquidity": 187005.34,
+      "spread": 0.003,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "4713962",
+      "implied_probability_pct": 7.95,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Russia military action against an EU country by December 31, 2026?",
+      "outcome": "No",
+      "market_price": 0.9205,
+      "volume_24h": 338506.07,
+      "liquidity": 187005.34,
+      "spread": 0.003,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "4713962",
+      "implied_probability_pct": 92.05,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
       "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
       "outcome": "Yes",
-      "market_price": 0.0555,
-      "volume_24h": 282034.66,
-      "liquidity": 302161.11,
-      "spread": 0.005,
+      "market_price": 0.055,
+      "volume_24h": 290937.42,
+      "liquidity": 315881.53,
+      "spread": 0.004,
       "end_date": "2026-10-28T03:59:00Z",
       "market_id": "682705",
-      "implied_probability_pct": 5.55,
+      "implied_probability_pct": 5.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -267,133 +267,13 @@
     {
       "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
       "outcome": "No",
-      "market_price": 0.9445,
-      "volume_24h": 282034.66,
-      "liquidity": 302161.11,
-      "spread": 0.005,
+      "market_price": 0.945,
+      "volume_24h": 290937.42,
+      "liquidity": 315881.53,
+      "spread": 0.004,
       "end_date": "2026-10-28T03:59:00Z",
       "market_id": "682705",
-      "implied_probability_pct": 94.45,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Nonthaburi 3: S D Prajwal Dev vs Jie Cui",
-      "outcome": "S D Prajwal Dev",
-      "market_price": 0.0905,
-      "volume_24h": 273402.73,
-      "liquidity": 74734.08,
-      "spread": 0.007,
-      "end_date": "2026-12-15T06:00:00Z",
-      "market_id": "7653227",
-      "implied_probability_pct": 9.05,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Nonthaburi 3: S D Prajwal Dev vs Jie Cui",
-      "outcome": "Jie Cui",
-      "market_price": 0.9095,
-      "volume_24h": 273402.73,
-      "liquidity": 74734.08,
-      "spread": 0.007,
-      "end_date": "2026-12-15T06:00:00Z",
-      "market_id": "7653227",
-      "implied_probability_pct": 90.95,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Tesla and SpaceX merger officially announced by December 31?",
-      "outcome": "Yes",
-      "market_price": 0.0895,
-      "volume_24h": 248133.42,
-      "liquidity": 34610.05,
-      "spread": 0.001,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "2252540",
-      "implied_probability_pct": 8.95,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Tesla and SpaceX merger officially announced by December 31?",
-      "outcome": "No",
-      "market_price": 0.9105,
-      "volume_24h": 248133.42,
-      "liquidity": 34610.05,
-      "spread": 0.001,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "2252540",
-      "implied_probability_pct": 91.05,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Another Fed rate hike in 2026?",
-      "outcome": "Yes",
-      "market_price": 0.9855,
-      "volume_24h": 241253.0,
-      "liquidity": 552270.68,
-      "spread": 0.001,
-      "end_date": "2026-12-10T04:59:00Z",
-      "market_id": "4620900",
-      "implied_probability_pct": 98.55,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Another Fed rate hike in 2026?",
-      "outcome": "No",
-      "market_price": 0.0145,
-      "volume_24h": 241253.0,
-      "liquidity": 552270.68,
-      "spread": 0.001,
-      "end_date": "2026-12-10T04:59:00Z",
-      "market_id": "4620900",
-      "implied_probability_pct": 1.45,
+      "implied_probability_pct": 94.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -407,13 +287,13 @@
     {
       "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.1645,
-      "volume_24h": 229149.48,
-      "liquidity": 115699.52,
-      "spread": 0.003,
+      "market_price": 0.145,
+      "volume_24h": 249894.44,
+      "liquidity": 125597.08,
+      "spread": 0.004,
       "end_date": "2027-01-01T05:00:00Z",
       "market_id": "701503",
-      "implied_probability_pct": 16.45,
+      "implied_probability_pct": 14.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -427,13 +307,93 @@
     {
       "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.8355,
-      "volume_24h": 229149.48,
-      "liquidity": 115699.52,
-      "spread": 0.003,
+      "market_price": 0.855,
+      "volume_24h": 249894.44,
+      "liquidity": 125597.08,
+      "spread": 0.004,
       "end_date": "2027-01-01T05:00:00Z",
       "market_id": "701503",
-      "implied_probability_pct": 83.55,
+      "implied_probability_pct": 85.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Tesla and SpaceX merger officially announced by December 31?",
+      "outcome": "Yes",
+      "market_price": 0.0835,
+      "volume_24h": 249649.37,
+      "liquidity": 39002.33,
+      "spread": 0.007,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "2252540",
+      "implied_probability_pct": 8.35,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Tesla and SpaceX merger officially announced by December 31?",
+      "outcome": "No",
+      "market_price": 0.9165,
+      "volume_24h": 249649.37,
+      "liquidity": 39002.33,
+      "spread": 0.007,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "2252540",
+      "implied_probability_pct": 91.65,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Another Fed rate hike in 2026?",
+      "outcome": "Yes",
+      "market_price": 0.985,
+      "volume_24h": 236305.09,
+      "liquidity": 560519.95,
+      "spread": 0.002,
+      "end_date": "2026-12-10T04:59:00Z",
+      "market_id": "4620900",
+      "implied_probability_pct": 98.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Another Fed rate hike in 2026?",
+      "outcome": "No",
+      "market_price": 0.015,
+      "volume_24h": 236305.09,
+      "liquidity": 560519.95,
+      "spread": 0.002,
+      "end_date": "2026-12-10T04:59:00Z",
+      "market_id": "4620900",
+      "implied_probability_pct": 1.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -447,13 +407,13 @@
     {
       "question": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
       "outcome": "Yes",
-      "market_price": 0.1485,
-      "volume_24h": 210719.2,
-      "liquidity": 122832.62,
+      "market_price": 0.1375,
+      "volume_24h": 227369.1,
+      "liquidity": 124761.76,
       "spread": 0.003,
       "end_date": "2028-01-01T04:59:00Z",
       "market_id": "7404200",
-      "implied_probability_pct": 14.85,
+      "implied_probability_pct": 13.75,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -467,53 +427,13 @@
     {
       "question": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
       "outcome": "No",
-      "market_price": 0.8515,
-      "volume_24h": 210719.2,
-      "liquidity": 122832.62,
+      "market_price": 0.8625,
+      "volume_24h": 227369.1,
+      "liquidity": 124761.76,
       "spread": 0.003,
       "end_date": "2028-01-01T04:59:00Z",
       "market_id": "7404200",
-      "implied_probability_pct": 85.15,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "outcome": "Yes",
-      "market_price": 0.371,
-      "volume_24h": 198386.31,
-      "liquidity": 128201.57,
-      "spread": 0.01,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "1339768",
-      "implied_probability_pct": 37.1,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "outcome": "No",
-      "market_price": 0.629,
-      "volume_24h": 198386.31,
-      "liquidity": 128201.57,
-      "spread": 0.01,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "1339768",
-      "implied_probability_pct": 62.9,
+      "implied_probability_pct": 86.25,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -527,13 +447,13 @@
     {
       "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.1125,
-      "volume_24h": 190423.7,
-      "liquidity": 247364.72,
+      "market_price": 0.1095,
+      "volume_24h": 189162.84,
+      "liquidity": 236423.75,
       "spread": 0.001,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "7287077",
-      "implied_probability_pct": 11.25,
+      "implied_probability_pct": 10.95,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -547,13 +467,13 @@
     {
       "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.8875,
-      "volume_24h": 190423.7,
-      "liquidity": 247364.72,
+      "market_price": 0.8905,
+      "volume_24h": 189162.84,
+      "liquidity": 236423.75,
       "spread": 0.001,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "7287077",
-      "implied_probability_pct": 88.75,
+      "implied_probability_pct": 89.05,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -565,15 +485,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.9325,
-      "volume_24h": 152052.37,
-      "liquidity": 104358.35,
-      "spread": 0.005,
-      "end_date": "2026-10-28T03:59:00Z",
-      "market_id": "682708",
-      "implied_probability_pct": 93.25,
+      "market_price": 0.3805,
+      "volume_24h": 178317.84,
+      "liquidity": 130693.08,
+      "spread": 0.003,
+      "end_date": "2027-01-01T05:00:00Z",
+      "market_id": "1339768",
+      "implied_probability_pct": 38.05,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -585,15 +505,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.0675,
-      "volume_24h": 152052.37,
-      "liquidity": 104358.35,
-      "spread": 0.005,
-      "end_date": "2026-10-28T03:59:00Z",
-      "market_id": "682708",
-      "implied_probability_pct": 6.75,
+      "market_price": 0.6195,
+      "volume_24h": 178317.84,
+      "liquidity": 130693.08,
+      "spread": 0.003,
+      "end_date": "2027-01-01T05:00:00Z",
+      "market_id": "1339768",
+      "implied_probability_pct": 61.95,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -607,13 +527,13 @@
     {
       "question": "Will David Lisnard win the 2027 French presidential election?",
       "outcome": "Yes",
-      "market_price": 0.378,
-      "volume_24h": 150608.56,
-      "liquidity": 530733.58,
-      "spread": 0.002,
+      "market_price": 0.3775,
+      "volume_24h": 151510.0,
+      "liquidity": 545295.18,
+      "spread": 0.001,
       "end_date": "2027-04-19T03:59:00Z",
       "market_id": "679022",
-      "implied_probability_pct": 37.8,
+      "implied_probability_pct": 37.75,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -627,13 +547,93 @@
     {
       "question": "Will David Lisnard win the 2027 French presidential election?",
       "outcome": "No",
-      "market_price": 0.622,
-      "volume_24h": 150608.56,
-      "liquidity": 530733.58,
-      "spread": 0.002,
+      "market_price": 0.6225,
+      "volume_24h": 151510.0,
+      "liquidity": 545295.18,
+      "spread": 0.001,
       "end_date": "2027-04-19T03:59:00Z",
       "market_id": "679022",
-      "implied_probability_pct": 62.2,
+      "implied_probability_pct": 62.25,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
+      "outcome": "Yes",
+      "market_price": 0.845,
+      "volume_24h": 151362.02,
+      "liquidity": 91793.26,
+      "spread": 0.012,
+      "end_date": "2028-01-01T04:59:00Z",
+      "market_id": "7404199",
+      "implied_probability_pct": 84.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
+      "outcome": "No",
+      "market_price": 0.155,
+      "volume_24h": 151362.02,
+      "liquidity": 91793.26,
+      "spread": 0.012,
+      "end_date": "2028-01-01T04:59:00Z",
+      "market_id": "7404199",
+      "implied_probability_pct": 15.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+      "outcome": "Yes",
+      "market_price": 0.9335,
+      "volume_24h": 150945.66,
+      "liquidity": 112757.33,
+      "spread": 0.003,
+      "end_date": "2026-10-28T03:59:00Z",
+      "market_id": "682708",
+      "implied_probability_pct": 93.35,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+      "outcome": "No",
+      "market_price": 0.0665,
+      "volume_24h": 150945.66,
+      "liquidity": 112757.33,
+      "spread": 0.003,
+      "end_date": "2026-10-28T03:59:00Z",
+      "market_id": "682708",
+      "implied_probability_pct": 6.65,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -647,13 +647,13 @@
     {
       "question": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
       "outcome": "Yes",
-      "market_price": 0.585,
-      "volume_24h": 146344.06,
-      "liquidity": 24992.78,
+      "market_price": 0.595,
+      "volume_24h": 146326.07,
+      "liquidity": 28475.84,
       "spread": 0.01,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "7276618",
-      "implied_probability_pct": 58.5,
+      "implied_probability_pct": 59.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -667,53 +667,13 @@
     {
       "question": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
       "outcome": "No",
-      "market_price": 0.415,
-      "volume_24h": 146344.06,
-      "liquidity": 24992.78,
+      "market_price": 0.405,
+      "volume_24h": 146326.07,
+      "liquidity": 28475.84,
       "spread": 0.01,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "7276618",
-      "implied_probability_pct": 41.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-      "outcome": "Yes",
-      "market_price": 0.836,
-      "volume_24h": 139393.22,
-      "liquidity": 91015.79,
-      "spread": 0.01,
-      "end_date": "2028-01-01T04:59:00Z",
-      "market_id": "7404199",
-      "implied_probability_pct": 83.6,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-      "outcome": "No",
-      "market_price": 0.164,
-      "volume_24h": 139393.22,
-      "liquidity": 91015.79,
-      "spread": 0.01,
-      "end_date": "2028-01-01T04:59:00Z",
-      "market_id": "7404199",
-      "implied_probability_pct": 16.4,
+      "implied_probability_pct": 40.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -728,8 +688,8 @@
       "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
       "outcome": "Yes",
       "market_price": 0.3395,
-      "volume_24h": 138379.12,
-      "liquidity": 342463.36,
+      "volume_24h": 138122.14,
+      "liquidity": 364285.77,
       "spread": 0.001,
       "end_date": "2028-11-08T04:59:00Z",
       "market_id": "561974",
@@ -748,8 +708,8 @@
       "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
       "outcome": "No",
       "market_price": 0.6605,
-      "volume_24h": 138379.12,
-      "liquidity": 342463.36,
+      "volume_24h": 138122.14,
+      "liquidity": 364285.77,
       "spread": 0.001,
       "end_date": "2028-11-08T04:59:00Z",
       "market_id": "561974",
@@ -765,11 +725,51 @@
       "order_authorized": false
     },
     {
+      "question": "Will Elon Musk post 420-439 tweets from December 1 to December 8, 2026?",
+      "outcome": "Yes",
+      "market_price": 0.0195,
+      "volume_24h": 136842.83,
+      "liquidity": 15013.83,
+      "spread": 0.003,
+      "end_date": "2026-12-08T17:00:00Z",
+      "market_id": "7411783",
+      "implied_probability_pct": 1.95,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Elon Musk post 420-439 tweets from December 1 to December 8, 2026?",
+      "outcome": "No",
+      "market_price": 0.9805,
+      "volume_24h": 136842.83,
+      "liquidity": 15013.83,
+      "spread": 0.003,
+      "end_date": "2026-12-08T17:00:00Z",
+      "market_id": "7411783",
+      "implied_probability_pct": 98.05,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
       "question": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-08?",
       "outcome": "Yes",
       "market_price": 0.595,
-      "volume_24h": 132876.78,
-      "liquidity": 148155.33,
+      "volume_24h": 131835.41,
+      "liquidity": 152624.75,
       "spread": 0.01,
       "end_date": "2026-12-15T14:00:00Z",
       "market_id": "7324450",
@@ -788,8 +788,8 @@
       "question": "Will Gukesh Dommaraju vs. Javokhir Sindarov end in a draw on 2026-12-08?",
       "outcome": "No",
       "market_price": 0.405,
-      "volume_24h": 132876.78,
-      "liquidity": 148155.33,
+      "volume_24h": 131835.41,
+      "liquidity": 152624.75,
       "spread": 0.01,
       "end_date": "2026-12-15T14:00:00Z",
       "market_id": "7324450",
@@ -805,16 +805,16 @@
       "order_authorized": false
     },
     {
-      "question": "Will Elon Musk post 420-439 tweets from December 1 to December 8, 2026?",
+      "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.022,
-      "volume_24h": 127285.1,
-      "liquidity": 14108.84,
-      "spread": 0.002,
-      "end_date": "2026-12-08T17:00:00Z",
-      "market_id": "7411783",
-      "implied_probability_pct": 2.2,
-      "liquidity_tier": "中",
+      "market_price": 0.0155,
+      "volume_24h": 125094.25,
+      "liquidity": 148071.36,
+      "spread": 0.001,
+      "end_date": "2027-01-01T05:00:00Z",
+      "market_id": "1345531",
+      "implied_probability_pct": 1.55,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -825,16 +825,16 @@
       "order_authorized": false
     },
     {
-      "question": "Will Elon Musk post 420-439 tweets from December 1 to December 8, 2026?",
+      "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.978,
-      "volume_24h": 127285.1,
-      "liquidity": 14108.84,
-      "spread": 0.002,
-      "end_date": "2026-12-08T17:00:00Z",
-      "market_id": "7411783",
-      "implied_probability_pct": 97.8,
-      "liquidity_tier": "中",
+      "market_price": 0.9845,
+      "volume_24h": 125094.25,
+      "liquidity": 148071.36,
+      "spread": 0.001,
+      "end_date": "2027-01-01T05:00:00Z",
+      "market_id": "1345531",
+      "implied_probability_pct": 98.45,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -848,8 +848,8 @@
       "question": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
       "outcome": "Yes",
       "market_price": 0.185,
-      "volume_24h": 122597.17,
-      "liquidity": 23603.43,
+      "volume_24h": 122990.32,
+      "liquidity": 22349.62,
       "spread": 0.01,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "7276616",
@@ -868,8 +868,8 @@
       "question": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
       "outcome": "No",
       "market_price": 0.815,
-      "volume_24h": 122597.17,
-      "liquidity": 23603.43,
+      "volume_24h": 122990.32,
+      "liquidity": 22349.62,
       "spread": 0.01,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "7276616",
@@ -885,55 +885,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
-      "outcome": "Yes",
-      "market_price": 0.016,
-      "volume_24h": 119011.63,
-      "liquidity": 151639.3,
-      "spread": 0.004,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "1345531",
-      "implied_probability_pct": 1.6,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
-      "outcome": "No",
-      "market_price": 0.984,
-      "volume_24h": 119011.63,
-      "liquidity": 151639.3,
-      "spread": 0.004,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "1345531",
-      "implied_probability_pct": 98.4,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
       "question": "Will Bitcoin dip to $34,000 December 7-13?",
       "outcome": "Yes",
-      "market_price": 0.042,
-      "volume_24h": 118866.9,
-      "liquidity": 52167.5,
-      "spread": 0.014,
+      "market_price": 0.041,
+      "volume_24h": 117850.67,
+      "liquidity": 49881.97,
+      "spread": 0.008,
       "end_date": "2026-12-14T05:00:00Z",
       "market_id": "7650791",
-      "implied_probability_pct": 4.2,
+      "implied_probability_pct": 4.1,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -947,13 +907,13 @@
     {
       "question": "Will Bitcoin dip to $34,000 December 7-13?",
       "outcome": "No",
-      "market_price": 0.958,
-      "volume_24h": 118866.9,
-      "liquidity": 52167.5,
-      "spread": 0.014,
+      "market_price": 0.959,
+      "volume_24h": 117850.67,
+      "liquidity": 49881.97,
+      "spread": 0.008,
       "end_date": "2026-12-14T05:00:00Z",
       "market_id": "7650791",
-      "implied_probability_pct": 95.8,
+      "implied_probability_pct": 95.9,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -967,13 +927,13 @@
     {
       "question": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
       "outcome": "Yes",
-      "market_price": 0.085,
-      "volume_24h": 110940.55,
-      "liquidity": 30603.52,
-      "spread": 0.01,
+      "market_price": 0.0845,
+      "volume_24h": 110734.55,
+      "liquidity": 31945.86,
+      "spread": 0.009,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "7276615",
-      "implied_probability_pct": 8.5,
+      "implied_probability_pct": 8.45,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -987,14 +947,54 @@
     {
       "question": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
       "outcome": "No",
-      "market_price": 0.915,
-      "volume_24h": 110940.55,
-      "liquidity": 30603.52,
-      "spread": 0.01,
+      "market_price": 0.9155,
+      "volume_24h": 110734.55,
+      "liquidity": 31945.86,
+      "spread": 0.009,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "7276615",
-      "implied_probability_pct": 91.5,
+      "implied_probability_pct": 91.55,
       "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Elon Musk post 400-419 tweets from December 1 to December 8, 2026?",
+      "outcome": "Yes",
+      "market_price": 0.138,
+      "volume_24h": 108080.53,
+      "liquidity": 8699.6,
+      "spread": 0.004,
+      "end_date": "2026-12-08T17:00:00Z",
+      "market_id": "7411782",
+      "implied_probability_pct": 13.8,
+      "liquidity_tier": "低",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Elon Musk post 400-419 tweets from December 1 to December 8, 2026?",
+      "outcome": "No",
+      "market_price": 0.862,
+      "volume_24h": 108080.53,
+      "liquidity": 8699.6,
+      "spread": 0.004,
+      "end_date": "2026-12-08T17:00:00Z",
+      "market_id": "7411782",
+      "implied_probability_pct": 86.2,
+      "liquidity_tier": "低",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -1007,19 +1007,19 @@
   ],
   "logs": [
     {
-      "timestamp": "2026-12-08T09:30:37.615595+00:00",
-      "message": "公开市场扫描完成：获取 100 个市场，整理 162 个二元结果，展示成交量靠前的 50 项。"
+      "timestamp": "2026-12-08T10:33:52.293776+00:00",
+      "message": "公开市场扫描完成：获取 100 个市场，整理 166 个二元结果，展示成交量靠前的 50 项。"
     },
     {
-      "timestamp": "2026-12-08T09:30:37.615595+00:00",
+      "timestamp": "2026-12-08T10:33:52.293776+00:00",
       "message": "已运行流动性与风险标记；独立概率模型尚未校准，因此所有市场均为观察，不产生自动买卖信号。"
     },
     {
-      "timestamp": "2026-12-08T09:30:37.615595+00:00",
+      "timestamp": "2026-12-08T10:33:52.293776+00:00",
       "message": "模拟风控引擎已加入：单笔上限为初始资金 6%，最多 5 个持仓，模拟手续费按 2% 保守估算；本轮未生成模拟成交。"
     },
     {
-      "timestamp": "2026-12-08T09:30:37.615595+00:00",
+      "timestamp": "2026-12-08T10:33:52.293776+00:00",
       "message": "真实钱包连接、私钥访问和真实订单执行均关闭。"
     }
   ],
