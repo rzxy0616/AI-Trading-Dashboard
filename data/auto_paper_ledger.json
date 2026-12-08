@@ -1,29 +1,57 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-07T23:40:23.428134+00:00",
+  "updated_at": "2026-12-08T00:33:58.520544+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.737618,
-    "realized_pnl": -0.162082,
+    "cash": 49.552161,
+    "realized_pnl": -0.146939,
     "peak_equity": 50.0,
     "max_drawdown": 0.248764,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.837618
+    "unrealized_pnl": -0.0009,
+    "equity": 49.852161
   },
   "positions": [
     {
-      "id": "robinhood:0x5d9144d2d017386519a7134fcc7f1e4ba22f920c",
-      "chain": "robinhood",
-      "address": "0x5d9144d2d017386519a7134fcc7f1e4ba22f920c",
-      "symbol": "SHRUB",
-      "question": "Lil' Shrub",
-      "quantity": 188.392291320656,
-      "entry_price": 0.000530807281439097,
-      "current_price": 0.000530807281439097,
+      "id": "base:0xb200000000000000000000397293cb8cda9a10c5",
+      "chain": "base",
+      "address": "0xb200000000000000000000397293cb8cda9a10c5",
+      "symbol": "SNDKc",
+      "question": "Sandisk Corporation",
+      "quantity": 0.000138422357,
+      "entry_price": 722.426654493367,
+      "current_price": 722.426654493367,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-07T23:40:23.428134+00:00",
+      "opened_at": "2026-12-08T00:33:58.520544+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+      "chain": "robinhood",
+      "address": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+      "symbol": "ANT",
+      "question": "Anthropic, PBC Class A Common Stock • Robinhood Token",
+      "quantity": 0.000882764089,
+      "entry_price": 113.280548286209,
+      "current_price": 113.280548286209,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-08T00:33:58.520544+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+      "chain": "base",
+      "address": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+      "symbol": "xdp",
+      "question": "Doppler Finance",
+      "quantity": 6.787299861699,
+      "entry_price": 0.0147333994427295,
+      "current_price": 0.0147333994427295,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-08T00:33:58.520544+00:00",
       "paper_only": true
     }
   ],
@@ -3753,12 +3781,69 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-08T00:33:58.520544+00:00",
+      "id": "robinhood:0x5d9144d2d017386519a7134fcc7f1e4ba22f920c",
+      "symbol": "SHRUB",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.000614620784711246,
+      "quantity": 188.392291320656,
+      "notional": 0.11579,
+      "fee": 0.000347,
+      "realized_pnl": 0.015143,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-08T00:33:58.520544+00:00",
+      "id": "base:0xb200000000000000000000397293cb8cda9a10c5",
+      "symbol": "SNDKc",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 722.426654493367,
+      "quantity": 0.000138422357,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-08T00:33:58.520544+00:00",
+      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+      "symbol": "ANT",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 113.280548286209,
+      "quantity": 0.000882764089,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-08T00:33:58.520544+00:00",
+      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+      "symbol": "xdp",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 0.0147333994427295,
+      "quantity": 6.787299861699,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 47,
-    "buys": 129,
-    "sells": 128,
+    "cycles": 48,
+    "buys": 132,
+    "sells": 129,
     "skipped": 0
   },
   "rules": {
@@ -3771,11 +3856,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-07T23:40:22.501574+00:00",
+  "source_timestamp": "2026-12-08T00:33:57.632011+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-07T23:40:23.428134+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 129 次、卖出 128 次。真实交易始终关闭。"
+      "timestamp": "2026-12-08T00:33:58.520544+00:00",
+      "message": "自动模拟周期完成：持仓 3 个，累计买入 132 次、卖出 129 次。真实交易始终关闭。"
     }
   ]
 }
