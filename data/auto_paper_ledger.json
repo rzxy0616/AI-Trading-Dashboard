@@ -1,88 +1,17 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-10T04:14:45.307630+00:00",
+  "updated_at": "2026-12-10T05:59:36.828925+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.320827,
-    "realized_pnl": -0.177673,
+    "cash": 49.810115,
+    "realized_pnl": -0.189885,
     "peak_equity": 50.0,
     "max_drawdown": 0.251598,
-    "unrealized_pnl": -0.0015,
-    "equity": 49.820827
+    "unrealized_pnl": 0,
+    "equity": 49.810115
   },
-  "positions": [
-    {
-      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
-      "chain": "base",
-      "address": "0xb20000000000000000000078ee7ce2fe4908108c",
-      "symbol": "NVDAc",
-      "question": "NVIDIA Corporation",
-      "quantity": 0.0007550189,
-      "entry_price": 132.447015642235,
-      "current_price": 132.447015642235,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-10T04:14:45.307630+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-      "chain": "base",
-      "address": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-      "symbol": "xdp",
-      "question": "Doppler Finance",
-      "quantity": 7.666353637874,
-      "entry_price": 0.0130440108457783,
-      "current_price": 0.0130440108457783,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-10T04:14:45.307630+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-      "chain": "robinhood",
-      "address": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-      "symbol": "ANT",
-      "question": "Anthropic, PBC Class A Common Stock • Robinhood Token",
-      "quantity": 0.000843357178,
-      "entry_price": 118.57372251701,
-      "current_price": 118.57372251701,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-10T04:14:45.307630+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
-      "chain": "bsc",
-      "address": "0x69c98386f337109d5e3afc734a8c07c4251f6666",
-      "symbol": "RATS",
-      "question": "RATS",
-      "quantity": 63960040.175818294,
-      "entry_price": 1.56347619115173e-09,
-      "current_price": 1.56347619115173e-09,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-10T04:14:45.307630+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "robinhood:0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
-      "chain": "robinhood",
-      "address": "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
-      "symbol": "CLAWDE",
-      "question": "CLAWDE",
-      "quantity": 48.336764137454,
-      "entry_price": 0.00206881866803564,
-      "current_price": 0.00206881866803564,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-10T04:14:45.307630+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
     {
       "timestamp": "2026-12-06T05:41:17.667074+00:00",
@@ -6678,12 +6607,87 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T05:59:36.828925+00:00",
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 132.481513499659,
+      "quantity": 0.0007550189,
+      "notional": 0.100026,
+      "fee": 0.0003,
+      "realized_pnl": -0.000574,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T05:59:36.828925+00:00",
+      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+      "symbol": "xdp",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.0135414395942241,
+      "quantity": 7.666353637874,
+      "notional": 0.103813,
+      "fee": 0.000311,
+      "realized_pnl": 0.003202,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T05:59:36.828925+00:00",
+      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+      "symbol": "ANT",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 118.1717686216,
+      "quantity": 0.000843357178,
+      "notional": 0.099661,
+      "fee": 0.000299,
+      "realized_pnl": -0.000938,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T05:59:36.828925+00:00",
+      "id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
+      "symbol": "RATS",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 1.36428888150911e-09,
+      "quantity": 63960040.175818294,
+      "notional": 0.08726,
+      "fee": 0.000262,
+      "realized_pnl": -0.013302,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T05:59:36.828925+00:00",
+      "id": "robinhood:0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
+      "symbol": "CLAWDE",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.00206881866803564,
+      "quantity": 48.336764137454,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 90,
+    "cycles": 91,
     "buys": 230,
-    "sells": 225,
+    "sells": 230,
     "skipped": 0
   },
   "rules": {
@@ -6696,11 +6700,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-10T04:14:44.389044+00:00",
+  "source_timestamp": "2026-12-10T05:59:35.988721+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-10T04:14:45.307630+00:00",
-      "message": "自动模拟周期完成：持仓 5 个，累计买入 230 次、卖出 225 次。真实交易始终关闭。"
+      "timestamp": "2026-12-10T05:59:36.828925+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 230 次、卖出 230 次。真实交易始终关闭。"
     }
   ]
 }
