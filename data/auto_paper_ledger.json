@@ -1,17 +1,74 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-10T05:59:36.828925+00:00",
+  "updated_at": "2026-12-10T07:53:21.472966+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.810115,
+    "cash": 49.408915,
     "realized_pnl": -0.189885,
     "peak_equity": 50.0,
     "max_drawdown": 0.251598,
-    "unrealized_pnl": 0,
-    "equity": 49.810115
+    "unrealized_pnl": -0.0012,
+    "equity": 49.808915
   },
-  "positions": [],
+  "positions": [
+    {
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "chain": "robinhood",
+      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "question": "Pons",
+      "quantity": 0.705017155755,
+      "entry_price": 0.141840520026693,
+      "current_price": 0.141840520026693,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-10T07:53:21.472966+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "chain": "robinhood",
+      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "question": "Pons",
+      "quantity": 0.708023376861,
+      "entry_price": 0.141238274424347,
+      "current_price": 0.141238274424347,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-10T07:53:21.472966+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "chain": "robinhood",
+      "address": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "symbol": "CASHCAT",
+      "question": "Cash Cat",
+      "quantity": 1.914107923458,
+      "entry_price": 0.0522436581419961,
+      "current_price": 0.0522436581419961,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-10T07:53:21.472966+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
+      "chain": "bsc",
+      "address": "0x69c98386f337109d5e3afc734a8c07c4251f6666",
+      "symbol": "RATS",
+      "question": "RATS",
+      "quantity": 65413211.930284664,
+      "entry_price": 1.52874315522951e-09,
+      "current_price": 1.52874315522951e-09,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-10T07:53:21.472966+00:00",
+      "paper_only": true
+    }
+  ],
   "trades": [
     {
       "timestamp": "2026-12-06T05:41:17.667074+00:00",
@@ -6682,11 +6739,67 @@
       "reason": "持仓超时 30 分钟",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T07:53:21.472966+00:00",
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 0.141840520026693,
+      "quantity": 0.705017155755,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T07:53:21.472966+00:00",
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 0.141238274424347,
+      "quantity": 0.708023376861,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T07:53:21.472966+00:00",
+      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "symbol": "CASHCAT",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 0.0522436581419961,
+      "quantity": 1.914107923458,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T07:53:21.472966+00:00",
+      "id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
+      "symbol": "RATS",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 1.52874315522951e-09,
+      "quantity": 65413211.930284664,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 91,
-    "buys": 230,
+    "cycles": 92,
+    "buys": 234,
     "sells": 230,
     "skipped": 0
   },
@@ -6700,11 +6813,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-10T05:59:35.988721+00:00",
+  "source_timestamp": "2026-12-10T07:53:20.666625+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-10T05:59:36.828925+00:00",
-      "message": "自动模拟周期完成：持仓 0 个，累计买入 230 次、卖出 230 次。真实交易始终关闭。"
+      "timestamp": "2026-12-10T07:53:21.472966+00:00",
+      "message": "自动模拟周期完成：持仓 4 个，累计买入 234 次、卖出 230 次。真实交易始终关闭。"
     }
   ]
 }
