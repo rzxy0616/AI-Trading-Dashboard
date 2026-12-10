@@ -1,76 +1,75 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-10T20:48:33.549587+00:00",
+  "updated_at": "2026-12-10T22:00:26.170849+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.718035,
+    "cash": 49.316835,
     "realized_pnl": -0.281965,
     "peak_equity": 50.0,
-    "max_drawdown": 0.281965,
-    "unrealized_pnl": 0,
-    "equity": 49.718035
+    "max_drawdown": 0.283165,
+    "unrealized_pnl": -0.0012,
+    "equity": 49.716835
   },
-  "positions": [],
+  "positions": [
+    {
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
+      "chain": "base",
+      "address": "0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "question": "NVIDIA Corporation",
+      "quantity": 0.000792892299,
+      "entry_price": 126.120533821666,
+      "current_price": 126.120533821666,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-10T22:00:26.170849+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "eth:0x2400dea52e191e000b1ed3ba1e33ad9d5b28fed5",
+      "chain": "eth",
+      "address": "0x2400dea52e191e000b1ed3ba1e33ad9d5b28fed5",
+      "symbol": "VEPE",
+      "question": "Vitalik Pepe",
+      "quantity": 10.412937485116,
+      "entry_price": 0.00960343804454159,
+      "current_price": 0.00960343804454159,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-10T22:00:26.170849+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "robinhood:0x7dbf38976f6d3b9c529e7d9484a71898b409ee6a",
+      "chain": "robinhood",
+      "address": "0x7dbf38976f6d3b9c529e7d9484a71898b409ee6a",
+      "symbol": "ZZZ",
+      "question": "ZZZ",
+      "quantity": 30.875146019252,
+      "entry_price": 0.00323885107904093,
+      "current_price": 0.00323885107904093,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-10T22:00:26.170849+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "base:0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2",
+      "chain": "base",
+      "address": "0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2",
+      "symbol": "DRB",
+      "question": "DebtReliefBot",
+      "quantity": 1382.3766409267,
+      "entry_price": 7.23391853127403e-05,
+      "current_price": 7.23391853127403e-05,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-10T22:00:26.170849+00:00",
+      "paper_only": true
+    }
+  ],
   "trades": [
-    {
-      "timestamp": "2026-12-06T07:53:24.619471+00:00",
-      "id": "solana:HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
-      "symbol": "STRK",
-      "chain": "solana",
-      "side": "PAPER_BUY",
-      "price": 0.06429980719454495,
-      "quantity": 1.555214616701,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-06T07:53:24.619471+00:00",
-      "id": "base:0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083",
-      "symbol": "DRV",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.350536565614554,
-      "quantity": 0.285276943433,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-06T08:39:57.056746+00:00",
-      "id": "base:0x29cc30f9d113b356ce408667aa6433589cecbdca",
-      "symbol": "ELSA",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 0.0865562258956741,
-      "quantity": 1.166850696551,
-      "notional": 0.100998,
-      "fee": 0.000303,
-      "realized_pnl": 0.000395,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-06T08:39:57.056746+00:00",
-      "id": "base:0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd",
-      "symbol": "KNTQ",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 0.200835794026806,
-      "quantity": 0.498460358628,
-      "notional": 0.100109,
-      "fee": 0.0003,
-      "realized_pnl": -0.000491,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-06T08:39:57.056746+00:00",
       "id": "solana:HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
@@ -7263,11 +7262,67 @@
       "reason": "止损 -3%",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T22:00:26.170849+00:00",
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 126.120533821666,
+      "quantity": 0.000792892299,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T22:00:26.170849+00:00",
+      "id": "eth:0x2400dea52e191e000b1ed3ba1e33ad9d5b28fed5",
+      "symbol": "VEPE",
+      "chain": "eth",
+      "side": "PAPER_BUY",
+      "price": 0.00960343804454159,
+      "quantity": 10.412937485116,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T22:00:26.170849+00:00",
+      "id": "robinhood:0x7dbf38976f6d3b9c529e7d9484a71898b409ee6a",
+      "symbol": "ZZZ",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 0.00323885107904093,
+      "quantity": 30.875146019252,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T22:00:26.170849+00:00",
+      "id": "base:0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2",
+      "symbol": "DRB",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 7.23391853127403e-05,
+      "quantity": 1382.3766409267,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 100,
-    "buys": 256,
+    "cycles": 101,
+    "buys": 260,
     "sells": 256,
     "skipped": 0
   },
@@ -7281,11 +7336,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-10T20:48:32.339897+00:00",
+  "source_timestamp": "2026-12-10T22:00:25.022984+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-10T20:48:33.549587+00:00",
-      "message": "自动模拟周期完成：持仓 0 个，累计买入 256 次、卖出 256 次。真实交易始终关闭。"
+      "timestamp": "2026-12-10T22:00:26.170849+00:00",
+      "message": "自动模拟周期完成：持仓 4 个，累计买入 260 次、卖出 256 次。真实交易始终关闭。"
     }
   ]
 }
