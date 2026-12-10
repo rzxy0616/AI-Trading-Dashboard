@@ -1,75 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-10T14:53:38.821912+00:00",
+  "updated_at": "2026-12-10T16:29:03.940520+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.545082,
-    "realized_pnl": -0.254318,
+    "cash": 49.730372,
+    "realized_pnl": -0.269628,
     "peak_equity": 50.0,
-    "max_drawdown": 0.254918,
-    "unrealized_pnl": -0.0006,
-    "equity": 49.745082
+    "max_drawdown": 0.269628,
+    "unrealized_pnl": 0,
+    "equity": 49.730372
   },
-  "positions": [
-    {
-      "id": "base:0xb2000000000000000000008bc8786b856e61707c",
-      "chain": "base",
-      "address": "0xb2000000000000000000008bc8786b856e61707c",
-      "symbol": "METAc",
-      "question": "Meta Platforms Inc.",
-      "quantity": 0.000149864936,
-      "entry_price": 667.267492918994,
-      "current_price": 667.267492918994,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-10T14:53:38.821912+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "solana:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "chain": "solana",
-      "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "symbol": "TWO",
-      "question": "TwoStrangers",
-      "quantity": 46.850364529252,
-      "entry_price": 0.002134455110537377,
-      "current_price": 0.002134455110537377,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-10T14:53:38.821912+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-06T05:41:17.667074+00:00",
-      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-      "symbol": "xdp",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.0115366692903726,
-      "quantity": 260.040391597557,
-      "notional": 3.0,
-      "fee": 0.06,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-06T05:41:17.667074+00:00",
-      "id": "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-      "symbol": "CLAUDIA",
-      "chain": "solana",
-      "side": "PAPER_BUY",
-      "price": 0.010985018801462168,
-      "quantity": 273.099213958622,
-      "notional": 3.0,
-      "fee": 0.06,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-06T06:19:35.841400+00:00",
       "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
@@ -7290,12 +7233,42 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.940520+00:00",
+      "id": "base:0xb2000000000000000000008bc8786b856e61707c",
+      "symbol": "METAc",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 667.267492918994,
+      "quantity": 0.000149864936,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T16:29:03.940520+00:00",
+      "id": "solana:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "symbol": "TWO",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.0018323771196727572,
+      "quantity": 46.850364529252,
+      "notional": 0.085848,
+      "fee": 0.000258,
+      "realized_pnl": -0.01471,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 96,
+    "cycles": 97,
     "buys": 251,
-    "sells": 249,
+    "sells": 251,
     "skipped": 0
   },
   "rules": {
@@ -7308,11 +7281,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-10T14:53:37.744065+00:00",
+  "source_timestamp": "2026-12-10T16:29:02.843460+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-10T14:53:38.821912+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 251 次、卖出 249 次。真实交易始终关闭。"
+      "timestamp": "2026-12-10T16:29:03.940520+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 251 次、卖出 251 次。真实交易始终关闭。"
     }
   ]
 }
