@@ -1,47 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-10T19:24:59.557444+00:00",
+  "updated_at": "2026-12-10T20:48:33.549587+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.62676,
-    "realized_pnl": -0.27294,
+    "cash": 49.718035,
+    "realized_pnl": -0.281965,
     "peak_equity": 50.0,
-    "max_drawdown": 0.27324,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.72676
+    "max_drawdown": 0.281965,
+    "unrealized_pnl": 0,
+    "equity": 49.718035
   },
-  "positions": [
-    {
-      "id": "solana:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "chain": "solana",
-      "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "symbol": "TWO",
-      "question": "TwoStrangers",
-      "quantity": 65.352180633705,
-      "entry_price": 0.0015301708226156151,
-      "current_price": 0.0015301708226156151,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-10T19:24:59.557444+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-06T07:53:24.619471+00:00",
-      "id": "base:0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd",
-      "symbol": "KNTQ",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.200617758803003,
-      "quantity": 0.498460358628,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-06T07:53:24.619471+00:00",
       "id": "solana:HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
@@ -7277,12 +7248,27 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T20:48:33.549587+00:00",
+      "id": "solana:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "symbol": "TWO",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.0014008656991791053,
+      "quantity": 65.352180633705,
+      "notional": 0.09155,
+      "fee": 0.000275,
+      "realized_pnl": -0.009025,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 99,
+    "cycles": 100,
     "buys": 256,
-    "sells": 255,
+    "sells": 256,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7281,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-10T19:24:59.395493+00:00",
+  "source_timestamp": "2026-12-10T20:48:32.339897+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-10T19:24:59.557444+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 256 次、卖出 255 次。真实交易始终关闭。"
+      "timestamp": "2026-12-10T20:48:33.549587+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 256 次、卖出 256 次。真实交易始终关闭。"
     }
   ]
 }
