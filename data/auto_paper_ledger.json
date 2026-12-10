@@ -1,46 +1,17 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-10T00:36:33.966355+00:00",
+  "updated_at": "2026-12-10T02:32:33.967351+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.631394,
-    "realized_pnl": -0.168006,
+    "cash": 49.822327,
+    "realized_pnl": -0.177673,
     "peak_equity": 50.0,
     "max_drawdown": 0.251598,
-    "unrealized_pnl": -0.0006,
-    "equity": 49.831394
+    "unrealized_pnl": 0,
+    "equity": 49.822327
   },
-  "positions": [
-    {
-      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "chain": "robinhood",
-      "address": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "symbol": "CASHCAT",
-      "question": "Cash Cat",
-      "quantity": 1.766182204545,
-      "entry_price": 0.0566192999468798,
-      "current_price": 0.0566192999468798,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-10T00:36:33.966355+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "solana:J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
-      "chain": "solana",
-      "address": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
-      "symbol": "TripleT",
-      "question": "Tung Tung Tung Sahur",
-      "quantity": 34.57224169919,
-      "entry_price": 0.002892493951363936,
-      "current_price": 0.002892493951363936,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-10T00:36:33.966355+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
     {
       "timestamp": "2026-12-06T05:41:17.667074+00:00",
@@ -6536,12 +6507,42 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T02:32:33.967351+00:00",
+      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "symbol": "CASHCAT",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.0524729044593757,
+      "quantity": 1.766182204545,
+      "notional": 0.092677,
+      "fee": 0.000278,
+      "realized_pnl": -0.007901,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-10T02:32:33.967351+00:00",
+      "id": "solana:J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+      "symbol": "TripleT",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.002858662665325482,
+      "quantity": 34.57224169919,
+      "notional": 0.09883,
+      "fee": 0.000296,
+      "realized_pnl": -0.001766,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 88,
+    "cycles": 89,
     "buys": 225,
-    "sells": 223,
+    "sells": 225,
     "skipped": 0
   },
   "rules": {
@@ -6554,11 +6555,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-10T00:36:33.843330+00:00",
+  "source_timestamp": "2026-12-10T02:32:33.162505+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-10T00:36:33.966355+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 225 次、卖出 223 次。真实交易始终关闭。"
+      "timestamp": "2026-12-10T02:32:33.967351+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 225 次、卖出 225 次。真实交易始终关闭。"
     }
   ]
 }
