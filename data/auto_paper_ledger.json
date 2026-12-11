@@ -1,76 +1,47 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-10T23:18:43.245386+00:00",
+  "updated_at": "2026-12-11T00:28:04.031187+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.61533,
-    "realized_pnl": -0.28437,
+    "cash": 49.537708,
+    "realized_pnl": -0.261692,
     "peak_equity": 50.0,
     "max_drawdown": 0.28467,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.71533
+    "unrealized_pnl": -0.0006,
+    "equity": 49.737708
   },
   "positions": [
     {
-      "id": "solana:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "chain": "solana",
-      "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "symbol": "TWO",
-      "question": "TwoStrangers",
-      "quantity": 75.387185075364,
-      "entry_price": 0.00132648539536302,
-      "current_price": 0.00132648539536302,
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "chain": "robinhood",
+      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "question": "Pons",
+      "quantity": 0.93479592091,
+      "entry_price": 0.106975220754758,
+      "current_price": 0.106975220754758,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-10T23:18:43.245386+00:00",
+      "opened_at": "2026-12-11T00:28:04.031187+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "chain": "robinhood",
+      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "question": "Pons",
+      "quantity": 0.935623634442,
+      "entry_price": 0.106880583515408,
+      "current_price": 0.106880583515408,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-11T00:28:04.031187+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-06T08:39:57.056746+00:00",
-      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "symbol": "CASHCAT",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.0465925734245585,
-      "quantity": 2.146264793936,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-06T08:39:57.056746+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.0878917357381908,
-      "quantity": 1.137763399029,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-06T09:33:34.249165+00:00",
-      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-      "symbol": "xdp",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 0.0125074385389846,
-      "quantity": 8.051057266928,
-      "notional": 0.100698,
-      "fee": 0.000302,
-      "realized_pnl": 9.6e-05,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-06T09:33:34.249165+00:00",
       "id": "eth:0x99194c790dd6de7d959b98c919b884e995dbfd6f",
@@ -7278,12 +7249,55 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-11T00:28:04.031187+00:00",
+      "id": "solana:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "symbol": "TWO",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.0016361907612696077,
+      "quantity": 75.387185075364,
+      "notional": 0.123348,
+      "fee": 0.00037,
+      "realized_pnl": 0.022678,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-11T00:28:04.031187+00:00",
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 0.106975220754758,
+      "quantity": 0.93479592091,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-11T00:28:04.031187+00:00",
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 0.106880583515408,
+      "quantity": 0.935623634442,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 102,
-    "buys": 261,
-    "sells": 260,
+    "cycles": 103,
+    "buys": 263,
+    "sells": 261,
     "skipped": 0
   },
   "rules": {
@@ -7296,11 +7310,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-10T23:18:42.189993+00:00",
+  "source_timestamp": "2026-12-11T00:28:02.984354+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-10T23:18:43.245386+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 261 次、卖出 260 次。真实交易始终关闭。"
+      "timestamp": "2026-12-11T00:28:04.031187+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 263 次、卖出 261 次。真实交易始终关闭。"
     }
   ]
 }
