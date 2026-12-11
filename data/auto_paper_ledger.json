@@ -1,33 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-11T19:46:49.535696+00:00",
+  "updated_at": "2026-12-11T20:53:40.851336+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.737754,
+    "cash": 49.637454,
     "realized_pnl": -0.262246,
     "peak_equity": 50.0,
     "max_drawdown": 0.301044,
-    "unrealized_pnl": 0,
-    "equity": 49.737754
+    "unrealized_pnl": -0.0003,
+    "equity": 49.737454
   },
-  "positions": [],
-  "trades": [
+  "positions": [
     {
-      "timestamp": "2026-12-06T15:46:15.334916+00:00",
-      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
-      "symbol": "NVDAc",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 139.249622007088,
-      "quantity": 0.000711364923,
-      "notional": 0.099057,
-      "fee": 0.000297,
-      "realized_pnl": -0.00154,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
+      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "chain": "robinhood",
+      "address": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "symbol": "CASHCAT",
+      "question": "Cash Cat",
+      "quantity": 2.029932154035,
+      "entry_price": 0.0492627301859386,
+      "current_price": 0.0492627301859386,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-11T20:53:40.851336+00:00",
       "paper_only": true
-    },
+    }
+  ],
+  "trades": [
     {
       "timestamp": "2026-12-06T15:46:15.334916+00:00",
       "id": "solana:E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
@@ -7263,11 +7263,25 @@
       "reason": "持仓超时 30 分钟",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-11T20:53:40.851336+00:00",
+      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "symbol": "CASHCAT",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 0.0492627301859386,
+      "quantity": 2.029932154035,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 115,
-    "buys": 291,
+    "cycles": 116,
+    "buys": 292,
     "sells": 291,
     "skipped": 0
   },
@@ -7281,11 +7295,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-11T19:46:39.342711+00:00",
+  "source_timestamp": "2026-12-11T20:53:39.836680+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-11T19:46:49.535696+00:00",
-      "message": "自动模拟周期完成：持仓 0 个，累计买入 291 次、卖出 291 次。真实交易始终关闭。"
+      "timestamp": "2026-12-11T20:53:40.851336+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 292 次、卖出 291 次。真实交易始终关闭。"
     }
   ]
 }
