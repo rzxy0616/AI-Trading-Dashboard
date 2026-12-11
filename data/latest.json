@@ -1,15 +1,15 @@
 {
   "mode": "PAPER_ONLY_NO_ORDER_EXECUTION",
-  "timestamp": "2026-12-11T16:54:39.022908+00:00",
+  "timestamp": "2026-12-11T18:16:01.139066+00:00",
   "markets_received": 100,
-  "binary_outcomes_normalized": 108,
+  "binary_outcomes_normalized": 114,
   "markets": [
     {
       "question": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
       "outcome": "Fury",
       "market_price": 0.595,
-      "volume_24h": 620119.96,
-      "liquidity": 2536375.63,
+      "volume_24h": 643841.56,
+      "liquidity": 2557208.59,
       "spread": 0.01,
       "end_date": "2026-12-12T04:59:00Z",
       "market_id": "6053357",
@@ -28,8 +28,8 @@
       "question": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
       "outcome": "Joshua",
       "market_price": 0.405,
-      "volume_24h": 620119.96,
-      "liquidity": 2536375.63,
+      "volume_24h": 643841.56,
+      "liquidity": 2557208.59,
       "spread": 0.01,
       "end_date": "2026-12-12T04:59:00Z",
       "market_id": "6053357",
@@ -45,11 +45,51 @@
       "order_authorized": false
     },
     {
+      "question": "Spurs vs. Celtics",
+      "outcome": "Spurs",
+      "market_price": 0.545,
+      "volume_24h": 432129.15,
+      "liquidity": 203719.99,
+      "spread": 0.01,
+      "end_date": "2026-12-12T01:00:00Z",
+      "market_id": "7698335",
+      "implied_probability_pct": 54.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spurs vs. Celtics",
+      "outcome": "Celtics",
+      "market_price": 0.455,
+      "volume_24h": 432129.15,
+      "liquidity": 203719.99,
+      "spread": 0.01,
+      "end_date": "2026-12-12T01:00:00Z",
+      "market_id": "7698335",
+      "implied_probability_pct": 45.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "outcome": "Yes",
       "market_price": 0.695,
-      "volume_24h": 504149.59,
-      "liquidity": 301995.38,
+      "volume_24h": 401527.95,
+      "liquidity": 338022.79,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215013",
@@ -68,8 +108,8 @@
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "outcome": "No",
       "market_price": 0.305,
-      "volume_24h": 504149.59,
-      "liquidity": 301995.38,
+      "volume_24h": 401527.95,
+      "liquidity": 338022.79,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215013",
@@ -85,15 +125,55 @@
       "order_authorized": false
     },
     {
+      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "outcome": "Yes",
+      "market_price": 0.4095,
+      "volume_24h": 376129.5,
+      "liquidity": 95050.97,
+      "spread": 0.017,
+      "end_date": "2027-01-08T04:59:00Z",
+      "market_id": "678416",
+      "implied_probability_pct": 40.95,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "outcome": "No",
+      "market_price": 0.5905,
+      "volume_24h": 376129.5,
+      "liquidity": 95050.97,
+      "spread": 0.017,
+      "end_date": "2027-01-08T04:59:00Z",
+      "market_id": "678416",
+      "implied_probability_pct": 59.05,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "outcome": "Yes",
-      "market_price": 0.285,
-      "volume_24h": 428411.77,
-      "liquidity": 309127.64,
+      "market_price": 0.275,
+      "volume_24h": 356073.33,
+      "liquidity": 304965.0,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215012",
-      "implied_probability_pct": 28.5,
+      "implied_probability_pct": 27.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -107,133 +187,13 @@
     {
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "outcome": "No",
-      "market_price": 0.715,
-      "volume_24h": 428411.77,
-      "liquidity": 309127.64,
+      "market_price": 0.725,
+      "volume_24h": 356073.33,
+      "liquidity": 304965.0,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215012",
-      "implied_probability_pct": 71.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-      "outcome": "Yes",
-      "market_price": 0.3675,
-      "volume_24h": 342288.73,
-      "liquidity": 100533.58,
-      "spread": 0.007,
-      "end_date": "2027-01-08T04:59:00Z",
-      "market_id": "678416",
-      "implied_probability_pct": 36.75,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-      "outcome": "No",
-      "market_price": 0.6325,
-      "volume_24h": 342288.73,
-      "liquidity": 100533.58,
-      "spread": 0.007,
-      "end_date": "2027-01-08T04:59:00Z",
-      "market_id": "678416",
-      "implied_probability_pct": 63.25,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
-      "outcome": "Team Spirit",
-      "market_price": 0.655,
-      "volume_24h": 331905.05,
-      "liquidity": 170452.72,
-      "spread": 0.01,
-      "end_date": "2026-12-11T20:30:00Z",
-      "market_id": "7724730",
-      "implied_probability_pct": 65.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
-      "outcome": "LGD Gaming",
-      "market_price": 0.345,
-      "volume_24h": 331905.05,
-      "liquidity": 170452.72,
-      "spread": 0.01,
-      "end_date": "2026-12-11T20:30:00Z",
-      "market_id": "7724730",
-      "implied_probability_pct": 34.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Rio de Janeiro: Federico Agustin Gomez vs Javier Barranco Cosano",
-      "outcome": "Federico Agustin Gomez",
-      "market_price": 0.555,
-      "volume_24h": 321770.76,
-      "liquidity": 195089.02,
-      "spread": 0.01,
-      "end_date": "2026-12-18T13:00:00Z",
-      "market_id": "7730325",
-      "implied_probability_pct": 55.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Rio de Janeiro: Federico Agustin Gomez vs Javier Barranco Cosano",
-      "outcome": "Javier Barranco Cosano",
-      "market_price": 0.445,
-      "volume_24h": 321770.76,
-      "liquidity": 195089.02,
-      "spread": 0.01,
-      "end_date": "2026-12-18T13:00:00Z",
-      "market_id": "7730325",
-      "implied_probability_pct": 44.5,
+      "implied_probability_pct": 72.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -247,13 +207,13 @@
     {
       "question": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
       "outcome": "Yes",
-      "market_price": 0.635,
-      "volume_24h": 311517.96,
-      "liquidity": 74987.8,
+      "market_price": 0.585,
+      "volume_24h": 299319.63,
+      "liquidity": 77215.01,
       "spread": 0.01,
       "end_date": "2027-01-08T04:59:00Z",
       "market_id": "678414",
-      "implied_probability_pct": 63.5,
+      "implied_probability_pct": 58.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -267,13 +227,13 @@
     {
       "question": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
       "outcome": "No",
-      "market_price": 0.365,
-      "volume_24h": 311517.96,
-      "liquidity": 74987.8,
+      "market_price": 0.415,
+      "volume_24h": 299319.63,
+      "liquidity": 77215.01,
       "spread": 0.01,
       "end_date": "2027-01-08T04:59:00Z",
       "market_id": "678414",
-      "implied_probability_pct": 36.5,
+      "implied_probability_pct": 41.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -285,55 +245,15 @@
       "order_authorized": false
     },
     {
-      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-      "outcome": "Yes",
-      "market_price": 0.053,
-      "volume_24h": 285373.18,
-      "liquidity": 291258.5,
-      "spread": 0.002,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "7287077",
-      "implied_probability_pct": 5.3,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-      "outcome": "No",
-      "market_price": 0.947,
-      "volume_24h": 285373.18,
-      "liquidity": 291258.5,
-      "spread": 0.002,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "7287077",
-      "implied_probability_pct": 94.7,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
       "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
       "outcome": "Yes",
-      "market_price": 0.0115,
-      "volume_24h": 284079.57,
-      "liquidity": 207909.71,
+      "market_price": 0.0145,
+      "volume_24h": 281295.83,
+      "liquidity": 188896.1,
       "spread": 0.001,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215014",
-      "implied_probability_pct": 1.15,
+      "implied_probability_pct": 1.45,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -347,13 +267,13 @@
     {
       "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
       "outcome": "No",
-      "market_price": 0.9885,
-      "volume_24h": 284079.57,
-      "liquidity": 207909.71,
+      "market_price": 0.9855,
+      "volume_24h": 281295.83,
+      "liquidity": 188896.1,
       "spread": 0.001,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215014",
-      "implied_probability_pct": 98.85,
+      "implied_probability_pct": 98.55,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -365,15 +285,15 @@
       "order_authorized": false
     },
     {
-      "question": "Spurs vs. Celtics",
-      "outcome": "Spurs",
-      "market_price": 0.535,
-      "volume_24h": 283109.0,
-      "liquidity": 187649.81,
-      "spread": 0.01,
-      "end_date": "2026-12-12T01:00:00Z",
-      "market_id": "7698335",
-      "implied_probability_pct": 53.5,
+      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "outcome": "Yes",
+      "market_price": 0.0545,
+      "volume_24h": 250374.77,
+      "liquidity": 305545.83,
+      "spread": 0.003,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "7287077",
+      "implied_probability_pct": 5.45,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -385,15 +305,15 @@
       "order_authorized": false
     },
     {
-      "question": "Spurs vs. Celtics",
-      "outcome": "Celtics",
-      "market_price": 0.465,
-      "volume_24h": 283109.0,
-      "liquidity": 187649.81,
-      "spread": 0.01,
-      "end_date": "2026-12-12T01:00:00Z",
-      "market_id": "7698335",
-      "implied_probability_pct": 46.5,
+      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "outcome": "No",
+      "market_price": 0.9455,
+      "volume_24h": 250374.77,
+      "liquidity": 305545.83,
+      "spread": 0.003,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "7287077",
+      "implied_probability_pct": 94.55,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -408,8 +328,8 @@
       "question": "Will David Lisnard win the 2027 French presidential election?",
       "outcome": "Yes",
       "market_price": 0.3155,
-      "volume_24h": 238012.64,
-      "liquidity": 505029.67,
+      "volume_24h": 235891.23,
+      "liquidity": 536600.4,
       "spread": 0.001,
       "end_date": "2027-04-19T03:59:00Z",
       "market_id": "679022",
@@ -428,8 +348,8 @@
       "question": "Will David Lisnard win the 2027 French presidential election?",
       "outcome": "No",
       "market_price": 0.6845,
-      "volume_24h": 238012.64,
-      "liquidity": 505029.67,
+      "volume_24h": 235891.23,
+      "liquidity": 536600.4,
       "spread": 0.001,
       "end_date": "2027-04-19T03:59:00Z",
       "market_id": "679022",
@@ -447,13 +367,13 @@
     {
       "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.1625,
-      "volume_24h": 230734.1,
-      "liquidity": 129571.21,
+      "market_price": 0.1515,
+      "volume_24h": 230757.69,
+      "liquidity": 136513.39,
       "spread": 0.001,
       "end_date": "2027-01-01T05:00:00Z",
       "market_id": "701503",
-      "implied_probability_pct": 16.25,
+      "implied_probability_pct": 15.15,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -467,13 +387,13 @@
     {
       "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.8375,
-      "volume_24h": 230734.1,
-      "liquidity": 129571.21,
+      "market_price": 0.8485,
+      "volume_24h": 230757.69,
+      "liquidity": 136513.39,
       "spread": 0.001,
       "end_date": "2027-01-01T05:00:00Z",
       "market_id": "701503",
-      "implied_probability_pct": 83.75,
+      "implied_probability_pct": 84.85,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -487,13 +407,13 @@
     {
       "question": "Will Marine Le Pen win the 2027 French presidential election?",
       "outcome": "Yes",
-      "market_price": 0.4235,
-      "volume_24h": 218751.35,
-      "liquidity": 500187.93,
+      "market_price": 0.4265,
+      "volume_24h": 230107.86,
+      "liquidity": 616650.72,
       "spread": 0.001,
       "end_date": "2027-04-19T03:59:00Z",
       "market_id": "679018",
-      "implied_probability_pct": 42.35,
+      "implied_probability_pct": 42.65,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -507,54 +427,14 @@
     {
       "question": "Will Marine Le Pen win the 2027 French presidential election?",
       "outcome": "No",
-      "market_price": 0.5765,
-      "volume_24h": 218751.35,
-      "liquidity": 500187.93,
+      "market_price": 0.5735,
+      "volume_24h": 230107.86,
+      "liquidity": 616650.72,
       "spread": 0.001,
       "end_date": "2027-04-19T03:59:00Z",
       "market_id": "679018",
-      "implied_probability_pct": 57.65,
+      "implied_probability_pct": 57.35,
       "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through December 31?",
-      "outcome": "Yes",
-      "market_price": 0.905,
-      "volume_24h": 194999.04,
-      "liquidity": 66767.34,
-      "spread": 0.01,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "3399468",
-      "implied_probability_pct": 90.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through December 31?",
-      "outcome": "No",
-      "market_price": 0.095,
-      "volume_24h": 194999.04,
-      "liquidity": 66767.34,
-      "spread": 0.01,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "3399468",
-      "implied_probability_pct": 9.5,
-      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -568,8 +448,8 @@
       "question": "Will the Iranian regime fall before 2027?",
       "outcome": "Yes",
       "market_price": 0.0105,
-      "volume_24h": 181459.05,
-      "liquidity": 640830.91,
+      "volume_24h": 217680.43,
+      "liquidity": 606608.93,
       "spread": 0.001,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "663583",
@@ -588,8 +468,8 @@
       "question": "Will the Iranian regime fall before 2027?",
       "outcome": "No",
       "market_price": 0.9895,
-      "volume_24h": 181459.05,
-      "liquidity": 640830.91,
+      "volume_24h": 217680.43,
+      "liquidity": 606608.93,
       "spread": 0.001,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "663583",
@@ -605,16 +485,16 @@
       "order_authorized": false
     },
     {
-      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.0155,
-      "volume_24h": 168490.91,
-      "liquidity": 327557.53,
-      "spread": 0.001,
+      "market_price": 0.825,
+      "volume_24h": 216221.66,
+      "liquidity": 30659.53,
+      "spread": 0.01,
       "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "1144471",
-      "implied_probability_pct": 1.55,
-      "liquidity_tier": "高",
+      "market_id": "2243897",
+      "implied_probability_pct": 82.5,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -625,15 +505,75 @@
       "order_authorized": false
     },
     {
-      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.9845,
-      "volume_24h": 168490.91,
-      "liquidity": 327557.53,
-      "spread": 0.001,
+      "market_price": 0.175,
+      "volume_24h": 216221.66,
+      "liquidity": 30659.53,
+      "spread": 0.01,
       "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "1144471",
-      "implied_probability_pct": 98.45,
+      "market_id": "2243897",
+      "implied_probability_pct": 17.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Israel x Iran ceasefire continues through December 31?",
+      "outcome": "Yes",
+      "market_price": 0.905,
+      "volume_24h": 194818.6,
+      "liquidity": 66995.7,
+      "spread": 0.01,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "3399468",
+      "implied_probability_pct": 90.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Israel x Iran ceasefire continues through December 31?",
+      "outcome": "No",
+      "market_price": 0.095,
+      "volume_24h": 194818.6,
+      "liquidity": 66995.7,
+      "spread": 0.01,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "3399468",
+      "implied_probability_pct": 9.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
+      "outcome": "Yes",
+      "market_price": 0.075,
+      "volume_24h": 184984.46,
+      "liquidity": 139464.34,
+      "spread": 0.004,
+      "end_date": "2026-12-15T04:59:00Z",
+      "market_id": "6684998",
+      "implied_probability_pct": 7.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -645,155 +585,15 @@
       "order_authorized": false
     },
     {
-      "question": "US x Iran Effective Ceasefire by November 30?",
-      "outcome": "Yes",
-      "market_price": 0.88,
-      "volume_24h": 168189.1,
-      "liquidity": 20060.06,
-      "spread": 0.014,
-      "end_date": "2026-11-30T20:29:00Z",
-      "market_id": "6831496",
-      "implied_probability_pct": 88.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "US x Iran Effective Ceasefire by November 30?",
+      "question": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
       "outcome": "No",
-      "market_price": 0.12,
-      "volume_24h": 168189.1,
-      "liquidity": 20060.06,
-      "spread": 0.014,
-      "end_date": "2026-11-30T20:29:00Z",
-      "market_id": "6831496",
-      "implied_probability_pct": 12.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Predict.fun FDV above $1B one day after launch?",
-      "outcome": "Yes",
-      "market_price": 0.294,
-      "volume_24h": 167213.87,
-      "liquidity": 35172.66,
-      "spread": 0.062,
-      "end_date": "2028-01-01T05:00:00Z",
-      "market_id": "1393324",
-      "implied_probability_pct": 29.4,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "买卖价差偏大"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Predict.fun FDV above $1B one day after launch?",
-      "outcome": "No",
-      "market_price": 0.706,
-      "volume_24h": 167213.87,
-      "liquidity": 35172.66,
-      "spread": 0.062,
-      "end_date": "2028-01-01T05:00:00Z",
-      "market_id": "1393324",
-      "implied_probability_pct": 70.6,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "买卖价差偏大"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Predict.fun FDV above $600M one day after launch?",
-      "outcome": "Yes",
-      "market_price": 0.889,
-      "volume_24h": 166756.02,
-      "liquidity": 24352.19,
-      "spread": 0.016,
-      "end_date": "2028-01-01T05:00:00Z",
-      "market_id": "1393322",
-      "implied_probability_pct": 88.9,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Predict.fun FDV above $600M one day after launch?",
-      "outcome": "No",
-      "market_price": 0.111,
-      "volume_24h": 166756.02,
-      "liquidity": 24352.19,
-      "spread": 0.016,
-      "end_date": "2028-01-01T05:00:00Z",
-      "market_id": "1393322",
-      "implied_probability_pct": 11.1,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Jordan Bardella win the 2027 French presidential election?",
-      "outcome": "Yes",
-      "market_price": 0.0305,
-      "volume_24h": 152680.89,
-      "liquidity": 355702.77,
-      "spread": 0.011,
-      "end_date": "2027-04-19T03:59:00Z",
-      "market_id": "679019",
-      "implied_probability_pct": 3.05,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Jordan Bardella win the 2027 French presidential election?",
-      "outcome": "No",
-      "market_price": 0.9695,
-      "volume_24h": 152680.89,
-      "liquidity": 355702.77,
-      "spread": 0.011,
-      "end_date": "2027-04-19T03:59:00Z",
-      "market_id": "679019",
-      "implied_probability_pct": 96.95,
+      "market_price": 0.925,
+      "volume_24h": 184984.46,
+      "liquidity": 139464.34,
+      "spread": 0.004,
+      "end_date": "2026-12-15T04:59:00Z",
+      "market_id": "6684998",
+      "implied_probability_pct": 92.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -808,8 +608,8 @@
       "question": "Will Elche CF win on 2026-12-11?",
       "outcome": "Yes",
       "market_price": 0.225,
-      "volume_24h": 152310.83,
-      "liquidity": 382378.54,
+      "volume_24h": 177158.13,
+      "liquidity": 646315.81,
       "spread": 0.01,
       "end_date": "2026-12-11T20:00:00Z",
       "market_id": "7565135",
@@ -828,8 +628,8 @@
       "question": "Will Elche CF win on 2026-12-11?",
       "outcome": "No",
       "market_price": 0.775,
-      "volume_24h": 152310.83,
-      "liquidity": 382378.54,
+      "volume_24h": 177158.13,
+      "liquidity": 646315.81,
       "spread": 0.01,
       "end_date": "2026-12-11T20:00:00Z",
       "market_id": "7565135",
@@ -845,15 +645,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will the price of Bitcoin be above $46,000 on December 11?",
+      "question": "US x Iran Effective Ceasefire by November 30?",
       "outcome": "Yes",
-      "market_price": 0.9865,
-      "volume_24h": 145737.3,
-      "liquidity": 13217.25,
-      "spread": 0.007,
-      "end_date": "2026-12-11T17:00:00Z",
-      "market_id": "7580428",
-      "implied_probability_pct": 98.65,
+      "market_price": 0.8775,
+      "volume_24h": 168243.23,
+      "liquidity": 33387.16,
+      "spread": 0.009,
+      "end_date": "2026-11-30T20:29:00Z",
+      "market_id": "6831496",
+      "implied_probability_pct": 87.75,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -865,15 +665,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will the price of Bitcoin be above $46,000 on December 11?",
+      "question": "US x Iran Effective Ceasefire by November 30?",
       "outcome": "No",
-      "market_price": 0.0135,
-      "volume_24h": 145737.3,
-      "liquidity": 13217.25,
-      "spread": 0.007,
-      "end_date": "2026-12-11T17:00:00Z",
-      "market_id": "7580428",
-      "implied_probability_pct": 1.35,
+      "market_price": 0.1225,
+      "volume_24h": 168243.23,
+      "liquidity": 33387.16,
+      "spread": 0.009,
+      "end_date": "2026-11-30T20:29:00Z",
+      "market_id": "6831496",
+      "implied_probability_pct": 12.25,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -885,15 +685,15 @@
       "order_authorized": false
     },
     {
-      "question": "Government shutdown by December 12?",
+      "question": "Predict.fun FDV above $1B one day after launch?",
       "outcome": "Yes",
-      "market_price": 0.064,
-      "volume_24h": 144001.8,
-      "liquidity": 73445.77,
-      "spread": 0.002,
-      "end_date": "2026-12-13T04:59:00Z",
-      "market_id": "6364436",
-      "implied_probability_pct": 6.4,
+      "market_price": 0.2545,
+      "volume_24h": 167454.34,
+      "liquidity": 34574.06,
+      "spread": 0.031,
+      "end_date": "2028-01-01T05:00:00Z",
+      "market_id": "1393324",
+      "implied_probability_pct": 25.45,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -905,15 +705,15 @@
       "order_authorized": false
     },
     {
-      "question": "Government shutdown by December 12?",
+      "question": "Predict.fun FDV above $1B one day after launch?",
       "outcome": "No",
-      "market_price": 0.936,
-      "volume_24h": 144001.8,
-      "liquidity": 73445.77,
-      "spread": 0.002,
-      "end_date": "2026-12-13T04:59:00Z",
-      "market_id": "6364436",
-      "implied_probability_pct": 93.6,
+      "market_price": 0.7455,
+      "volume_24h": 167454.34,
+      "liquidity": 34574.06,
+      "spread": 0.031,
+      "end_date": "2028-01-01T05:00:00Z",
+      "market_id": "1393324",
+      "implied_probability_pct": 74.55,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -925,15 +725,55 @@
       "order_authorized": false
     },
     {
-      "question": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
+      "question": "Predict.fun FDV above $600M one day after launch?",
       "outcome": "Yes",
-      "market_price": 0.0775,
-      "volume_24h": 138929.03,
-      "liquidity": 147144.49,
-      "spread": 0.001,
-      "end_date": "2026-12-15T04:59:00Z",
-      "market_id": "6684998",
-      "implied_probability_pct": 7.75,
+      "market_price": 0.8845,
+      "volume_24h": 166822.17,
+      "liquidity": 25319.76,
+      "spread": 0.027,
+      "end_date": "2028-01-01T05:00:00Z",
+      "market_id": "1393322",
+      "implied_probability_pct": 88.45,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Predict.fun FDV above $600M one day after launch?",
+      "outcome": "No",
+      "market_price": 0.1155,
+      "volume_24h": 166822.17,
+      "liquidity": 25319.76,
+      "spread": 0.027,
+      "end_date": "2028-01-01T05:00:00Z",
+      "market_id": "1393322",
+      "implied_probability_pct": 11.55,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Jordan Bardella win the 2027 French presidential election?",
+      "outcome": "Yes",
+      "market_price": 0.032,
+      "volume_24h": 149256.05,
+      "liquidity": 345417.78,
+      "spread": 0.006,
+      "end_date": "2027-04-19T03:59:00Z",
+      "market_id": "679019",
+      "implied_probability_pct": 3.2,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -945,15 +785,95 @@
       "order_authorized": false
     },
     {
-      "question": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
+      "question": "Will Jordan Bardella win the 2027 French presidential election?",
       "outcome": "No",
-      "market_price": 0.9225,
-      "volume_24h": 138929.03,
-      "liquidity": 147144.49,
+      "market_price": 0.968,
+      "volume_24h": 149256.05,
+      "liquidity": 345417.78,
+      "spread": 0.006,
+      "end_date": "2027-04-19T03:59:00Z",
+      "market_id": "679019",
+      "implied_probability_pct": 96.8,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Government shutdown by December 12?",
+      "outcome": "Yes",
+      "market_price": 0.0585,
+      "volume_24h": 149146.4,
+      "liquidity": 85106.01,
+      "spread": 0.005,
+      "end_date": "2026-12-13T04:59:00Z",
+      "market_id": "6364436",
+      "implied_probability_pct": 5.85,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Government shutdown by December 12?",
+      "outcome": "No",
+      "market_price": 0.9415,
+      "volume_24h": 149146.4,
+      "liquidity": 85106.01,
+      "spread": 0.005,
+      "end_date": "2026-12-13T04:59:00Z",
+      "market_id": "6364436",
+      "implied_probability_pct": 94.15,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Denver Pioneers vs. UTSA Roadrunners",
+      "outcome": "Denver Pioneers",
+      "market_price": 0.9385,
+      "volume_24h": 144212.63,
+      "liquidity": 135935.7,
       "spread": 0.001,
-      "end_date": "2026-12-15T04:59:00Z",
-      "market_id": "6684998",
-      "implied_probability_pct": 92.25,
+      "end_date": "2026-12-11T17:00:00Z",
+      "market_id": "7387144",
+      "implied_probability_pct": 93.85,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Denver Pioneers vs. UTSA Roadrunners",
+      "outcome": "UTSA Roadrunners",
+      "market_price": 0.0615,
+      "volume_24h": 144212.63,
+      "liquidity": 135935.7,
+      "spread": 0.001,
+      "end_date": "2026-12-11T17:00:00Z",
+      "market_id": "7387144",
+      "implied_probability_pct": 6.15,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -967,13 +887,13 @@
     {
       "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.4055,
-      "volume_24h": 130863.72,
-      "liquidity": 115972.54,
-      "spread": 0.005,
+      "market_price": 0.3705,
+      "volume_24h": 137345.21,
+      "liquidity": 116409.83,
+      "spread": 0.001,
       "end_date": "2027-01-01T05:00:00Z",
       "market_id": "1339768",
-      "implied_probability_pct": 40.55,
+      "implied_probability_pct": 37.05,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -987,13 +907,93 @@
     {
       "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.5945,
-      "volume_24h": 130863.72,
-      "liquidity": 115972.54,
-      "spread": 0.005,
+      "market_price": 0.6295,
+      "volume_24h": 137345.21,
+      "liquidity": 116409.83,
+      "spread": 0.001,
       "end_date": "2027-01-01T05:00:00Z",
       "market_id": "1339768",
-      "implied_probability_pct": 59.45,
+      "implied_probability_pct": 62.95,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "outcome": "Yes",
+      "market_price": 0.0155,
+      "volume_24h": 135611.51,
+      "liquidity": 322487.92,
+      "spread": 0.001,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "1144471",
+      "implied_probability_pct": 1.55,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "outcome": "No",
+      "market_price": 0.9845,
+      "volume_24h": 135611.51,
+      "liquidity": 322487.92,
+      "spread": 0.001,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "1144471",
+      "implied_probability_pct": 98.45,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?",
+      "outcome": "Yes",
+      "market_price": 0.145,
+      "volume_24h": 128073.75,
+      "liquidity": 636239.14,
+      "spread": 0.01,
+      "end_date": "2027-05-30T23:59:00Z",
+      "market_id": "2772166",
+      "implied_probability_pct": 14.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?",
+      "outcome": "No",
+      "market_price": 0.855,
+      "volume_24h": 128073.75,
+      "liquidity": 636239.14,
+      "spread": 0.01,
+      "end_date": "2027-05-30T23:59:00Z",
+      "market_id": "2772166",
+      "implied_probability_pct": 85.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -1007,19 +1007,19 @@
   ],
   "logs": [
     {
-      "timestamp": "2026-12-11T16:54:39.022908+00:00",
-      "message": "公开市场扫描完成：获取 100 个市场，整理 108 个二元结果，展示成交量靠前的 50 项。"
+      "timestamp": "2026-12-11T18:16:01.139066+00:00",
+      "message": "公开市场扫描完成：获取 100 个市场，整理 114 个二元结果，展示成交量靠前的 50 项。"
     },
     {
-      "timestamp": "2026-12-11T16:54:39.022908+00:00",
+      "timestamp": "2026-12-11T18:16:01.139066+00:00",
       "message": "已运行流动性与风险标记；独立概率模型尚未校准，因此所有市场均为观察，不产生自动买卖信号。"
     },
     {
-      "timestamp": "2026-12-11T16:54:39.022908+00:00",
+      "timestamp": "2026-12-11T18:16:01.139066+00:00",
       "message": "模拟风控引擎已加入：单笔上限为初始资金 6%，最多 5 个持仓，模拟手续费按 2% 保守估算；本轮未生成模拟成交。"
     },
     {
-      "timestamp": "2026-12-11T16:54:39.022908+00:00",
+      "timestamp": "2026-12-11T18:16:01.139066+00:00",
       "message": "真实钱包连接、私钥访问和真实订单执行均关闭。"
     }
   ],
