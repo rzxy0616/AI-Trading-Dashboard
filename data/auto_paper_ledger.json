@@ -1,119 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-11T03:56:14.212074+00:00",
+  "updated_at": "2026-12-11T05:28:49.088867+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.403883,
-    "realized_pnl": -0.295217,
+    "cash": 49.603171,
+    "realized_pnl": -0.296529,
     "peak_equity": 50.0,
-    "max_drawdown": 0.296117,
-    "unrealized_pnl": -0.0009,
-    "equity": 49.703883
+    "max_drawdown": 0.296829,
+    "unrealized_pnl": -0.0003,
+    "equity": 49.703171
   },
   "positions": [
     {
-      "id": "base:0xb200000000000000000000397293cb8cda9a10c5",
-      "chain": "base",
-      "address": "0xb200000000000000000000397293cb8cda9a10c5",
-      "symbol": "SNDKc",
-      "question": "Sandisk Corporation",
-      "quantity": 0.000149933157,
-      "entry_price": 666.963879644857,
-      "current_price": 666.963879644857,
+      "id": "bsc:0x3d4f0513e8a29669b960f9dbca61861548a9a760",
+      "chain": "bsc",
+      "address": "0x3d4f0513e8a29669b960f9dbca61861548a9a760",
+      "symbol": "$BANANA",
+      "question": "Banana For Scale",
+      "quantity": 19.169667314097,
+      "entry_price": 0.00521657462080525,
+      "current_price": 0.00521657462080525,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-11T03:56:14.212074+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "base:0xb2000000000000000000007b9fcbd005511acbd5",
-      "chain": "base",
-      "address": "0xb2000000000000000000007b9fcbd005511acbd5",
-      "symbol": "SPCXc",
-      "question": "Space Exploration Technologies Corp.",
-      "quantity": 0.000732650612,
-      "entry_price": 136.49070690364,
-      "current_price": 136.49070690364,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-11T03:56:14.212074+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-      "chain": "robinhood",
-      "address": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-      "symbol": "ANT",
-      "question": "Anthropic, PBC Class A Common Stock • Robinhood Token",
-      "quantity": 0.000876789984,
-      "entry_price": 114.052397789932,
-      "current_price": 114.052397789932,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-11T03:56:14.212074+00:00",
+      "opened_at": "2026-12-11T05:28:49.088867+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-06T10:29:42.527444+00:00",
-      "id": "eth:0x99194c790dd6de7d959b98c919b884e995dbfd6f",
-      "symbol": "Jesus",
-      "chain": "eth",
-      "side": "PAPER_BUY",
-      "price": 0.00513135911173146,
-      "quantity": 19.488014349137,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-06T10:29:42.527444+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.0902262667790418,
-      "quantity": 1.108324699335,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-06T11:22:53.534217+00:00",
-      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-      "symbol": "xdp",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 0.0128426863898701,
-      "quantity": 7.61319828638,
-      "notional": 0.097774,
-      "fee": 0.000293,
-      "realized_pnl": -0.002819,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-06T11:22:53.534217+00:00",
-      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-      "symbol": "xdp",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 0.0128426863898701,
-      "quantity": 7.6157772656,
-      "notional": 0.097807,
-      "fee": 0.000293,
-      "realized_pnl": -0.002786,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-06T11:22:53.534217+00:00",
       "id": "base:0xb200000000000000000000397293cb8cda9a10c5",
@@ -7307,12 +7221,71 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-11T05:28:49.088867+00:00",
+      "id": "base:0xb200000000000000000000397293cb8cda9a10c5",
+      "symbol": "SNDKc",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 666.236756031669,
+      "quantity": 0.000149933157,
+      "notional": 0.099891,
+      "fee": 0.0003,
+      "realized_pnl": -0.000709,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-11T05:28:49.088867+00:00",
+      "id": "base:0xb2000000000000000000007b9fcbd005511acbd5",
+      "symbol": "SPCXc",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 136.49070690364,
+      "quantity": 0.000732650612,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-11T05:28:49.088867+00:00",
+      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+      "symbol": "ANT",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 114.735391380724,
+      "quantity": 0.000876789984,
+      "notional": 0.100599,
+      "fee": 0.000302,
+      "realized_pnl": -3e-06,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-11T05:28:49.088867+00:00",
+      "id": "bsc:0x3d4f0513e8a29669b960f9dbca61861548a9a760",
+      "symbol": "$BANANA",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.00521657462080525,
+      "quantity": 19.169667314097,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 105,
-    "buys": 271,
-    "sells": 268,
+    "cycles": 106,
+    "buys": 272,
+    "sells": 271,
     "skipped": 0
   },
   "rules": {
@@ -7325,11 +7298,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-11T03:56:13.264280+00:00",
+  "source_timestamp": "2026-12-11T05:28:48.243936+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-11T03:56:14.212074+00:00",
-      "message": "自动模拟周期完成：持仓 3 个，累计买入 271 次、卖出 268 次。真实交易始终关闭。"
+      "timestamp": "2026-12-11T05:28:49.088867+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 272 次、卖出 271 次。真实交易始终关闭。"
     }
   ]
 }
