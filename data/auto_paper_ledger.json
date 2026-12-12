@@ -1,61 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-12T02:54:26.224373+00:00",
+  "updated_at": "2026-12-12T04:25:39.910886+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.619078,
-    "realized_pnl": -0.280622,
+    "cash": 49.618478,
+    "realized_pnl": -0.281222,
     "peak_equity": 50.0,
     "max_drawdown": 0.301044,
     "unrealized_pnl": -0.0003,
-    "equity": 49.719078
+    "equity": 49.718478
   },
   "positions": [
     {
-      "id": "solana:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
-      "chain": "solana",
-      "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
-      "symbol": "PENGUIN",
-      "question": "Nietzschean Penguin",
-      "quantity": 167.644270596212,
-      "entry_price": 0.0005965011487977417,
-      "current_price": 0.0005965011487977417,
+      "id": "eth:0xaaee1a9723aadb7afa2810263653a34ba2c21c7a",
+      "chain": "eth",
+      "address": "0xaaee1a9723aadb7afa2810263653a34ba2c21c7a",
+      "symbol": "Mog",
+      "question": "Mog Coin",
+      "quantity": 2095395.2537848747,
+      "entry_price": 4.77236930929245e-08,
+      "current_price": 4.77236930929245e-08,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-12T02:54:26.224373+00:00",
+      "opened_at": "2026-12-12T04:25:39.910886+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-06T18:55:23.859399+00:00",
-      "id": "base:0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd",
-      "symbol": "KNTQ",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.206408327747935,
-      "quantity": 0.484476576556,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-06T18:55:23.859399+00:00",
-      "id": "eth:0x99194c790dd6de7d959b98c919b884e995dbfd6f",
-      "symbol": "Jesus",
-      "chain": "eth",
-      "side": "PAPER_BUY",
-      "price": 0.00980604971214305,
-      "quantity": 10.197786360003,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-06T19:44:43.174149+00:00",
       "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
@@ -7277,12 +7249,41 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-12T04:25:39.910886+00:00",
+      "id": "solana:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+      "symbol": "PENGUIN",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.0005965011487977417,
+      "quantity": 167.644270596212,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-12T04:25:39.910886+00:00",
+      "id": "eth:0xaaee1a9723aadb7afa2810263653a34ba2c21c7a",
+      "symbol": "Mog",
+      "chain": "eth",
+      "side": "PAPER_BUY",
+      "price": 4.77236930929245e-08,
+      "quantity": 2095395.2537848747,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 121,
-    "buys": 309,
-    "sells": 308,
+    "cycles": 122,
+    "buys": 310,
+    "sells": 309,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7296,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-12T02:54:25.358588+00:00",
+  "source_timestamp": "2026-12-12T04:25:38.996590+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-12T02:54:26.224373+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 309 次、卖出 308 次。真实交易始终关闭。"
+      "timestamp": "2026-12-12T04:25:39.910886+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 310 次、卖出 309 次。真实交易始终关闭。"
     }
   ]
 }
