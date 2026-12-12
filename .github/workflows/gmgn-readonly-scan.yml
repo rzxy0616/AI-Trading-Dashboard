@@ -3,7 +3,7 @@ name: GMGN Read-Only Market Scan
 on:
   workflow_dispatch:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/10 * * * *"
   push:
     branches: [feature/gmgn-readonly-integration]
     paths:
