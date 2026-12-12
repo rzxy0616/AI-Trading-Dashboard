@@ -12,19 +12,25 @@ OUT = Path("data/gmgn_latest.json")
 CLI = "gmgn-cli"
 
 
-def extract_rows(payload):
+def extract_rows(payload, depth=0):
+    """Find the likely ranking array across documented CLI response wrappers."""
+    if depth > 6:
+        return []
     if isinstance(payload, list):
-        return payload
+        return [item for item in payload if isinstance(item, dict)]
     if not isinstance(payload, dict):
         return []
-    for key in ("data", "tokens", "list", "result", "rows"):
-        value = payload.get(key)
-        if isinstance(value, list):
-            return value
-        if isinstance(value, dict):
-            for nested in ("list", "tokens", "rows", "data"):
-                if isinstance(value.get(nested), list):
-                    return value[nested]
+    priority = ("rank", "list", "tokens", "rows", "items", "data", "result")
+    for key in priority:
+        if key in payload:
+            found = extract_rows(payload[key], depth + 1)
+            if found:
+                return found
+    for value in payload.values():
+        if isinstance(value, (dict, list)):
+            found = extract_rows(value, depth + 1)
+            if found:
+                return found
     return []
 
 
@@ -56,6 +62,8 @@ def fetch_chain(chain: str) -> dict:
         "items_count": len(rows),
         "items": rows[:30],
         "response_shape": "list" if isinstance(payload, list) else "object",
+        "response_keys": list(payload.keys())[:30] if isinstance(payload, dict) else [],
+        "first_item_keys": list(rows[0].keys())[:40] if rows else [],
     }
 
 
@@ -63,14 +71,18 @@ def main():
     if not os.environ.get("GMGN_API_KEY"):
         raise SystemExit("GMGN_API_KEY is not configured")
     timestamp = datetime.now(timezone.utc).isoformat()
-    results = [fetch_chain(chain) for chain in CHAINS]
+    run_number = int(os.getenv("GITHUB_RUN_NUMBER", "1"))
+    chain = CHAINS[(run_number - 1) % len(CHAINS)]
+    results = [fetch_chain(chain)]
     successes = sum(item["status"] == "success" for item in results)
     payload = {
         "provider": "GMGN Agent API via official gmgn-cli",
         "mode": "READ_ONLY_PAPER_ONLY",
         "timestamp": timestamp,
         "api_key_mode": os.getenv("GMGN_API_KEY_MODE", "unknown"),
-        "chains_requested": list(CHAINS),
+        "chains_requested": [chain],
+        "rotation_order": list(CHAINS),
+        "rotation_note": "One chain is queried per run to respect GMGN rate limits; chains rotate by workflow run number.",
         "chains_succeeded": successes,
         "chains": results,
         "safety": {
@@ -84,13 +96,13 @@ def main():
         "logs": [
             {
                 "timestamp": timestamp,
-                "message": f"GMGN 只读扫描完成：{successes}/{len(CHAINS)} 条支持链成功；未调用交易或订单命令。",
+                "message": f"GMGN 只读扫描完成：{successes}/1 条轮换链成功（{chain}）；未调用交易或订单命令。",
             }
         ],
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"GMGN read-only scan: {successes}/{len(CHAINS)} chains succeeded")
+    print(f"GMGN read-only scan: {successes}/1 chain succeeded ({chain})")
 
 
 if __name__ == "__main__":
