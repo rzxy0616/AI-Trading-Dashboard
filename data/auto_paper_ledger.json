@@ -1,133 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-12T20:02:08.494122+00:00",
+  "updated_at": "2026-12-12T21:01:57.590355+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.276037,
-    "realized_pnl": -0.322763,
+    "cash": 49.671047,
+    "realized_pnl": -0.328953,
     "peak_equity": 50.0,
     "max_drawdown": 0.330362,
-    "unrealized_pnl": -0.0012,
-    "equity": 49.676037
+    "unrealized_pnl": 0,
+    "equity": 49.671047
   },
-  "positions": [
-    {
-      "id": "eth:0x45d46757185e26fb244253cb913f16f57f7565d3",
-      "chain": "eth",
-      "address": "0x45d46757185e26fb244253cb913f16f57f7565d3",
-      "symbol": "FINE",
-      "question": "This is Fine",
-      "quantity": 8.52889922901,
-      "entry_price": 0.0117248424814148,
-      "current_price": 0.0117248424814148,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-12T19:54:51.005785+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "base:0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd",
-      "chain": "base",
-      "address": "0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd",
-      "symbol": "KNTQ",
-      "question": "Kinetiq Governance Token",
-      "quantity": 0.567709631768,
-      "entry_price": 0.176146386117587,
-      "current_price": 0.176146386117587,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-12T20:02:08.494122+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "chain": "robinhood",
-      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "question": "Pons",
-      "quantity": 0.672999650222,
-      "entry_price": 0.148588487329734,
-      "current_price": 0.148588487329734,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-12T20:02:08.494122+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "chain": "robinhood",
-      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "question": "Pons",
-      "quantity": 0.675974890254,
-      "entry_price": 0.147934489049375,
-      "current_price": 0.147934489049375,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-12T20:02:08.494122+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-07T14:02:01.023469+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 0.0961838721571003,
-      "quantity": 1.011589217338,
-      "notional": 0.097299,
-      "fee": 0.000292,
-      "realized_pnl": -0.003293,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-07T14:02:01.023469+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 0.0961838721571003,
-      "quantity": 1.014879426836,
-      "notional": 0.097615,
-      "fee": 0.000293,
-      "realized_pnl": -0.002978,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-07T14:02:01.023469+00:00",
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.0359934187865734,
-      "quantity": 2.778285680306,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-07T14:02:01.023469+00:00",
-      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-      "symbol": "xdp",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.0141115124735912,
-      "quantity": 7.086412614321,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-07T14:02:01.023469+00:00",
       "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
@@ -7318,12 +7203,72 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-12T21:01:57.590355+00:00",
+      "id": "eth:0x45d46757185e26fb244253cb913f16f57f7565d3",
+      "symbol": "FINE",
+      "chain": "eth",
+      "side": "PAPER_SELL",
+      "price": 0.0117248424814148,
+      "quantity": 8.52889922901,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-12T21:01:57.590355+00:00",
+      "id": "base:0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd",
+      "symbol": "KNTQ",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.175284302494728,
+      "quantity": 0.567709631768,
+      "notional": 0.099511,
+      "fee": 0.000299,
+      "realized_pnl": -0.001088,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-12T21:01:57.590355+00:00",
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.145805373802024,
+      "quantity": 0.672999650222,
+      "notional": 0.098127,
+      "fee": 0.000294,
+      "realized_pnl": -0.002467,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-12T21:01:57.590355+00:00",
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.145805373802024,
+      "quantity": 0.675974890254,
+      "notional": 0.098561,
+      "fee": 0.000296,
+      "realized_pnl": -0.002035,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 136,
+    "cycles": 137,
     "buys": 354,
-    "sells": 350,
+    "sells": 354,
     "skipped": 0
   },
   "rules": {
@@ -7336,11 +7281,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-12T20:02:07.541976+00:00",
+  "source_timestamp": "2026-12-12T21:01:56.601242+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-12T20:02:08.494122+00:00",
-      "message": "自动模拟周期完成：持仓 4 个，累计买入 354 次、卖出 350 次。真实交易始终关闭。"
+      "timestamp": "2026-12-12T21:01:57.590355+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 354 次、卖出 354 次。真实交易始终关闭。"
     }
   ]
 }
