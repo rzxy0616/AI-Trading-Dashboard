@@ -1,0 +1,54 @@
+name: GMGN Read-Only Market Scan
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
+  push:
+    branches: [feature/gmgn-readonly-integration]
+    paths:
+      - "scripts/gmgn_public_scan.py"
+      - ".github/workflows/gmgn-readonly-scan.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gmgn-readonly-scan
+  cancel-in-progress: true
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install official GMGN CLI
+        run: npm install --global gmgn-cli
+      - name: Query GMGN public market data (read-only)
+        env:
+          GMGN_API_KEY: ${{ secrets.GMGN_API_KEY || 'gmgn_solbscbaseethmonadtron' }}
+          GMGN_API_KEY_MODE: ${{ secrets.GMGN_API_KEY != '' && 'personal' || 'demo-test-only' }}
+        run: python -m scripts.gmgn_public_scan
+      - name: Persist GMGN snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/gmgn_latest.json
+          if git diff --cached --quiet; then
+            echo "No GMGN snapshot changes."
+          else
+            git commit -m "Update GMGN read-only market snapshot"
+            git push
+          fi
