@@ -1,76 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-13T05:50:43.106884+00:00",
+  "updated_at": "2026-12-13T07:33:27.939546+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.473541,
-    "realized_pnl": -0.325859,
+    "cash": 49.669994,
+    "realized_pnl": -0.330006,
     "peak_equity": 50.0,
     "max_drawdown": 0.33774,
-    "unrealized_pnl": -0.0006,
-    "equity": 49.673541
+    "unrealized_pnl": 0,
+    "equity": 49.669994
   },
-  "positions": [
-    {
-      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "chain": "robinhood",
-      "address": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "symbol": "CASHCAT",
-      "question": "Cash Cat",
-      "quantity": 1.81077726901,
-      "entry_price": 0.0552249035325557,
-      "current_price": 0.0552249035325557,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-13T05:50:43.106884+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "solana:FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
-      "chain": "solana",
-      "address": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
-      "symbol": "hacked",
-      "question": "hacked",
-      "quantity": 540.253070034971,
-      "entry_price": 0.00018509843913247365,
-      "current_price": 0.00018509843913247365,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-13T05:50:43.106884+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-07T21:43:57.323221+00:00",
-      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "symbol": "CASHCAT",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.0498758320630897,
-      "quantity": 2.004979082324,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-07T22:44:38.439078+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 0.112564855667896,
-      "quantity": 0.881604295888,
-      "notional": 0.099238,
-      "fee": 0.000298,
-      "realized_pnl": -0.00136,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-07T22:44:38.439078+00:00",
       "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
@@ -7292,12 +7234,42 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-13T07:33:27.939546+00:00",
+      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "symbol": "CASHCAT",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.0535925188660459,
+      "quantity": 1.81077726901,
+      "notional": 0.097044,
+      "fee": 0.000291,
+      "realized_pnl": -0.003547,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-13T07:33:27.939546+00:00",
+      "id": "solana:FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+      "symbol": "hacked",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.00018509843913247365,
+      "quantity": 540.253070034971,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 143,
+    "cycles": 144,
     "buys": 375,
-    "sells": 373,
+    "sells": 375,
     "skipped": 0
   },
   "rules": {
@@ -7310,11 +7282,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-13T05:50:41.816149+00:00",
+  "source_timestamp": "2026-12-13T07:33:26.848583+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-13T05:50:43.106884+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 375 次、卖出 373 次。真实交易始终关闭。"
+      "timestamp": "2026-12-13T07:33:27.939546+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 375 次、卖出 375 次。真实交易始终关闭。"
     }
   ]
 }
