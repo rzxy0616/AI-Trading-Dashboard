@@ -1,104 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-13T12:59:17.752210+00:00",
+  "updated_at": "2026-12-13T14:26:36.595772+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.365767,
-    "realized_pnl": -0.333333,
+    "cash": 49.664362,
+    "realized_pnl": -0.335638,
     "peak_equity": 50.0,
     "max_drawdown": 0.33774,
-    "unrealized_pnl": -0.0009,
-    "equity": 49.665767
+    "unrealized_pnl": 0,
+    "equity": 49.664362
   },
-  "positions": [
-    {
-      "id": "bsc:0x10d4183389e99233db3cc981c43443ebd28ebd5e",
-      "chain": "bsc",
-      "address": "0x10d4183389e99233db3cc981c43443ebd28ebd5e",
-      "symbol": "DGAI",
-      "question": "DGrid AI",
-      "quantity": 0.114587259265,
-      "entry_price": 0.872697371779087,
-      "current_price": 0.872697371779087,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-13T12:59:17.752210+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "base:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-      "chain": "base",
-      "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-      "symbol": "AERO",
-      "question": "Aero",
-      "quantity": 0.28972499283,
-      "entry_price": 0.345154896798003,
-      "current_price": 0.345154896798003,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-13T12:59:17.752210+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "solana:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
-      "chain": "solana",
-      "address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
-      "symbol": "ACT",
-      "question": "Act I : The AI Prophecy",
-      "quantity": 10.984397316502,
-      "entry_price": 0.009103822186927948,
-      "current_price": 0.009103822186927948,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-13T12:59:17.752210+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-08T02:53:00.239543+00:00",
-      "id": "solana:6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-      "symbol": "STONK",
-      "chain": "solana",
-      "side": "PAPER_SELL",
-      "price": 0.05243488266720824,
-      "quantity": 1.907127372339,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-08T02:53:00.239543+00:00",
-      "id": "base:0xb200000000000000000000397293cb8cda9a10c5",
-      "symbol": "SNDKc",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 734.148477135669,
-      "quantity": 0.000136212228,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-08T02:53:00.239543+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.111359086059693,
-      "quantity": 0.89799587567,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-08T02:53:00.239543+00:00",
       "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
@@ -7304,12 +7218,57 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-13T14:26:36.595772+00:00",
+      "id": "bsc:0x10d4183389e99233db3cc981c43443ebd28ebd5e",
+      "symbol": "DGAI",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 0.868274599213453,
+      "quantity": 0.114587259265,
+      "notional": 0.099493,
+      "fee": 0.000298,
+      "realized_pnl": -0.001105,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-13T14:26:36.595772+00:00",
+      "id": "base:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+      "symbol": "AERO",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.345154896798003,
+      "quantity": 0.28972499283,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-13T14:26:36.595772+00:00",
+      "id": "solana:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "symbol": "ACT",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.009103822186927948,
+      "quantity": 10.984397316502,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 148,
+    "cycles": 149,
     "buys": 385,
-    "sells": 382,
+    "sells": 385,
     "skipped": 0
   },
   "rules": {
@@ -7322,11 +7281,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-13T12:59:16.591873+00:00",
+  "source_timestamp": "2026-12-13T14:26:35.517736+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-13T12:59:17.752210+00:00",
-      "message": "自动模拟周期完成：持仓 3 个，累计买入 385 次、卖出 382 次。真实交易始终关闭。"
+      "timestamp": "2026-12-13T14:26:36.595772+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 385 次、卖出 385 次。真实交易始终关闭。"
     }
   ]
 }
