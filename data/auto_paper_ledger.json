@@ -1,62 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-16T09:16:54.270952+00:00",
+  "updated_at": "2026-12-16T10:08:43.399108+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.639526,
-    "realized_pnl": -0.260174,
+    "cash": 49.64531,
+    "realized_pnl": -0.25439,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
     "unrealized_pnl": -0.0003,
-    "equity": 49.739526
+    "equity": 49.74531
   },
   "positions": [
     {
-      "id": "eth:0x621e395044a721896a5bd9da2947d2ccf39ac8e5",
-      "chain": "eth",
-      "address": "0x621e395044a721896a5bd9da2947d2ccf39ac8e5",
-      "symbol": "FINE",
-      "question": "This is Fine",
-      "quantity": 11.670229225523,
-      "entry_price": 0.00856881198025613,
-      "current_price": 0.00856881198025613,
+      "id": "solana:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+      "chain": "solana",
+      "address": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+      "symbol": "AgenC",
+      "question": "AgenC",
+      "quantity": 25.200172117907,
+      "entry_price": 0.003968226864964225,
+      "current_price": 0.003968226864964225,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-16T09:16:54.270952+00:00",
+      "opened_at": "2026-12-16T10:08:43.399108+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-11T15:18:15.676404+00:00",
-      "id": "solana:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "symbol": "TWO",
-      "chain": "solana",
-      "side": "PAPER_SELL",
-      "price": 0.0009098827035185744,
-      "quantity": 109.90427624714,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-11T15:18:15.676404+00:00",
-      "id": "base:0xb2000000000000000000008bc8786b856e61707c",
-      "symbol": "METAc",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 672.15183905371,
-      "quantity": 0.000148775908,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-11T15:18:15.676404+00:00",
       "id": "eth:0x45d46757185e26fb244253cb913f16f57f7565d3",
@@ -7277,12 +7248,41 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-16T10:08:43.399108+00:00",
+      "id": "eth:0x621e395044a721896a5bd9da2947d2ccf39ac8e5",
+      "symbol": "FINE",
+      "chain": "eth",
+      "side": "PAPER_SELL",
+      "price": 0.00911747217725092,
+      "quantity": 11.670229225523,
+      "notional": 0.106403,
+      "fee": 0.000319,
+      "realized_pnl": 0.005784,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-16T10:08:43.399108+00:00",
+      "id": "solana:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+      "symbol": "AgenC",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.003968226864964225,
+      "quantity": 25.200172117907,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 200,
-    "buys": 537,
-    "sells": 536,
+    "cycles": 201,
+    "buys": 538,
+    "sells": 537,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7295,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-16T09:16:53.243224+00:00",
+  "source_timestamp": "2026-12-16T10:08:42.242906+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-16T09:16:54.270952+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 537 次、卖出 536 次。真实交易始终关闭。"
+      "timestamp": "2026-12-16T10:08:43.399108+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 538 次、卖出 537 次。真实交易始终关闭。"
     }
   ]
 }
