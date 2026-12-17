@@ -1,105 +1,47 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-17T14:29:00.540094+00:00",
+  "updated_at": "2026-12-17T15:15:11.578509+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.628852,
-    "realized_pnl": -0.170548,
+    "cash": 49.627135,
+    "realized_pnl": -0.172265,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
     "unrealized_pnl": -0.0006,
-    "equity": 49.828852
+    "equity": 49.827135
   },
   "positions": [
     {
-      "id": "robinhood:0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
+      "id": "robinhood:0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
       "chain": "robinhood",
-      "address": "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
-      "symbol": "AI",
-      "question": "Artificial Inu",
-      "quantity": 3.589443281591,
-      "entry_price": 0.0278594735046706,
-      "current_price": 0.0278594735046706,
+      "address": "0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
+      "symbol": "MOW",
+      "question": "MowCat",
+      "quantity": 0.359864031138,
+      "entry_price": 0.277882731663148,
+      "current_price": 0.277882731663148,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-17T14:29:00.540094+00:00",
+      "opened_at": "2026-12-17T15:15:11.578509+00:00",
       "paper_only": true
     },
     {
-      "id": "robinhood:0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc",
+      "id": "robinhood:0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
       "chain": "robinhood",
-      "address": "0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc",
-      "symbol": "ROBINCAT",
-      "question": "ROBINCAT",
-      "quantity": 152.428372562156,
-      "entry_price": 0.000656045841854167,
-      "current_price": 0.000656045841854167,
+      "address": "0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
+      "symbol": "cbBTC",
+      "question": "Coinbase Wrapped BTC",
+      "quantity": 2.184795e-06,
+      "entry_price": 45770.8902095177,
+      "current_price": 45770.8902095177,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-17T14:29:00.540094+00:00",
+      "opened_at": "2026-12-17T15:15:11.578509+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-13T16:43:19.063810+00:00",
-      "id": "base:0xe0cd4cacddcbf4f36e845407ce53e87717b6601d",
-      "symbol": "ICNT",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 0.346202223920571,
-      "quantity": 0.295765611478,
-      "notional": 0.102395,
-      "fee": 0.000307,
-      "realized_pnl": 0.001788,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-13T16:43:19.063810+00:00",
-      "id": "bsc:0x235b6fe22b4642ada16d311855c49ce7de260841",
-      "symbol": "EDEN",
-      "chain": "bsc",
-      "side": "PAPER_SELL",
-      "price": 0.123971213484995,
-      "quantity": 0.819228360275,
-      "notional": 0.101561,
-      "fee": 0.000305,
-      "realized_pnl": 0.000956,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-13T16:43:19.063810+00:00",
-      "id": "solana:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
-      "symbol": "BEAT",
-      "chain": "solana",
-      "side": "PAPER_BUY",
-      "price": 0.0010037335873835905,
-      "quantity": 99.628030043976,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-13T16:43:19.063810+00:00",
-      "id": "bsc:0x3d4f0513e8a29669b960f9dbca61861548a9a760",
-      "symbol": "$BANANA",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.00543303293472569,
-      "quantity": 18.405925603882,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-13T16:43:19.063810+00:00",
       "id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
@@ -7291,12 +7233,70 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-17T15:15:11.578509+00:00",
+      "id": "robinhood:0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
+      "symbol": "AI",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.0278594735046706,
+      "quantity": 3.589443281591,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-17T15:15:11.578509+00:00",
+      "id": "robinhood:0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc",
+      "symbol": "ROBINCAT",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.000652638066990022,
+      "quantity": 152.428372562156,
+      "notional": 0.099481,
+      "fee": 0.000298,
+      "realized_pnl": -0.001117,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-17T15:15:11.578509+00:00",
+      "id": "robinhood:0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
+      "symbol": "MOW",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 0.277882731663148,
+      "quantity": 0.359864031138,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-17T15:15:11.578509+00:00",
+      "id": "robinhood:0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
+      "symbol": "cbBTC",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 45770.8902095177,
+      "quantity": 2.184795e-06,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 241,
-    "buys": 639,
-    "sells": 637,
+    "cycles": 242,
+    "buys": 641,
+    "sells": 639,
     "skipped": 0
   },
   "rules": {
@@ -7309,11 +7309,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-17T14:28:59.493289+00:00",
+  "source_timestamp": "2026-12-17T15:15:10.220399+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-17T14:29:00.540094+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 639 次、卖出 637 次。真实交易始终关闭。"
+      "timestamp": "2026-12-17T15:15:11.578509+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 641 次、卖出 639 次。真实交易始终关闭。"
     }
   ]
 }
