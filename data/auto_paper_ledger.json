@@ -1,33 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-17T15:55:00.731930+00:00",
+  "updated_at": "2026-12-17T16:29:36.061026+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.827216,
+    "cash": 49.726916,
     "realized_pnl": -0.172784,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": 0,
-    "equity": 49.827216
+    "unrealized_pnl": -0.0003,
+    "equity": 49.826916
   },
-  "positions": [],
-  "trades": [
+  "positions": [
     {
-      "timestamp": "2026-12-13T17:42:49.374421+00:00",
-      "id": "bsc:0x3d4f0513e8a29669b960f9dbca61861548a9a760",
-      "symbol": "$BANANA",
-      "chain": "bsc",
-      "side": "PAPER_SELL",
-      "price": 0.00545340256338212,
-      "quantity": 18.405925603882,
-      "notional": 0.100375,
-      "fee": 0.000301,
-      "realized_pnl": -0.000226,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
+      "id": "solana:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+      "chain": "solana",
+      "address": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+      "symbol": "AgenC",
+      "question": "AgenC",
+      "quantity": 32.593503037704,
+      "entry_price": 0.003068096113643304,
+      "current_price": 0.003068096113643304,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-17T16:29:36.061026+00:00",
       "paper_only": true
-    },
+    }
+  ],
+  "trades": [
     {
       "timestamp": "2026-12-13T17:42:49.374421+00:00",
       "id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
@@ -7263,11 +7263,25 @@
       "reason": "持仓超时 30 分钟",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-17T16:29:36.061026+00:00",
+      "id": "solana:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+      "symbol": "AgenC",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.003068096113643304,
+      "quantity": 32.593503037704,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 243,
-    "buys": 641,
+    "cycles": 244,
+    "buys": 642,
     "sells": 641,
     "skipped": 0
   },
@@ -7281,11 +7295,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-17T15:54:59.292713+00:00",
+  "source_timestamp": "2026-12-17T16:29:34.779416+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-17T15:55:00.731930+00:00",
-      "message": "自动模拟周期完成：持仓 0 个，累计买入 641 次、卖出 641 次。真实交易始终关闭。"
+      "timestamp": "2026-12-17T16:29:36.061026+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 642 次、卖出 641 次。真实交易始终关闭。"
     }
   ]
 }
