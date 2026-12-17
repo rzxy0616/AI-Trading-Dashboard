@@ -1,89 +1,61 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-17T19:08:09.224128+00:00",
+  "updated_at": "2026-12-17T19:44:47.858745+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.762645,
-    "realized_pnl": -0.137055,
+    "cash": 49.556017,
+    "realized_pnl": -0.143083,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.862645
+    "unrealized_pnl": -0.0009,
+    "equity": 49.856017
   },
   "positions": [
     {
-      "id": "robinhood:0x0e0d2c89a5a019fe1cf762e5e33187631dacc21b",
-      "chain": "robinhood",
-      "address": "0x0e0d2c89a5a019fe1cf762e5e33187631dacc21b",
-      "symbol": "CHUMP",
-      "question": "Chump Coin",
-      "quantity": 52.991083958354,
-      "entry_price": 0.00188710991604908,
-      "current_price": 0.00188710991604908,
+      "id": "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "chain": "solana",
+      "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "question": "Claudia",
+      "quantity": 7.160078695267,
+      "entry_price": 0.013966326943599177,
+      "current_price": 0.013966326943599177,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-17T19:08:09.224128+00:00",
+      "opened_at": "2026-12-17T19:44:47.858745+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+      "chain": "robinhood",
+      "address": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+      "symbol": "ANT",
+      "question": "Anthropic, PBC Class A Common Stock • Robinhood Token",
+      "quantity": 0.000716640292,
+      "entry_price": 139.540019008374,
+      "current_price": 139.540019008374,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-17T19:44:47.858745+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "chain": "solana",
+      "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "question": "USELESS COIN",
+      "quantity": 1.01501950935,
+      "entry_price": 0.09852027382614738,
+      "current_price": 0.09852027382614738,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-17T19:44:47.858745+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-13T20:45:42.318542+00:00",
-      "id": "robinhood:0x0e0d2c89a5a019fe1cf762e5e33187631dacc21b",
-      "symbol": "CHUMP",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.00125720954058523,
-      "quantity": 79.541235388215,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-13T20:45:42.318542+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.14872844892096,
-      "quantity": 0.672366320805,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-13T20:45:42.318542+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.149382154459529,
-      "quantity": 0.669424004238,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-13T20:45:42.318542+00:00",
-      "id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
-      "symbol": "RATS",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 2.34551147359933e-09,
-      "quantity": 42634624.10036474,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-13T21:46:30.045150+00:00",
       "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
@@ -7277,12 +7249,69 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-17T19:44:47.858745+00:00",
+      "id": "robinhood:0x0e0d2c89a5a019fe1cf762e5e33187631dacc21b",
+      "symbol": "CHUMP",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.00178437684866449,
+      "quantity": 52.991083958354,
+      "notional": 0.094556,
+      "fee": 0.000284,
+      "realized_pnl": -0.006028,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-17T19:44:47.858745+00:00",
+      "id": "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.013966326943599177,
+      "quantity": 7.160078695267,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-17T19:44:47.858745+00:00",
+      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+      "symbol": "ANT",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 139.540019008374,
+      "quantity": 0.000716640292,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-17T19:44:47.858745+00:00",
+      "id": "solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.09852027382614738,
+      "quantity": 1.01501950935,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 248,
-    "buys": 655,
-    "sells": 654,
+    "cycles": 249,
+    "buys": 658,
+    "sells": 655,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7324,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-17T19:08:08.381372+00:00",
+  "source_timestamp": "2026-12-17T19:44:46.616903+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-17T19:08:09.224128+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 655 次、卖出 654 次。真实交易始终关闭。"
+      "timestamp": "2026-12-17T19:44:47.858745+00:00",
+      "message": "自动模拟周期完成：持仓 3 个，累计买入 658 次、卖出 655 次。真实交易始终关闭。"
     }
   ]
 }
