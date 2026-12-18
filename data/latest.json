@@ -1,100 +1,20 @@
 {
   "mode": "PAPER_ONLY_NO_ORDER_EXECUTION",
-  "timestamp": "2026-12-18T18:00:41.585564+00:00",
+  "timestamp": "2026-12-18T18:43:50.192615+00:00",
   "markets_received": 100,
-  "binary_outcomes_normalized": 148,
+  "binary_outcomes_normalized": 140,
   "markets": [
     {
-      "question": "Frosinone Calcio vs. SS Lazio: O/U 3.5",
-      "outcome": "Over",
-      "market_price": 0.335,
-      "volume_24h": 766124.06,
-      "liquidity": 59645.73,
-      "spread": 0.01,
-      "end_date": "2026-12-18T17:30:00Z",
-      "market_id": "7729879",
-      "implied_probability_pct": 33.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Frosinone Calcio vs. SS Lazio: O/U 3.5",
-      "outcome": "Under",
-      "market_price": 0.665,
-      "volume_24h": 766124.06,
-      "liquidity": 59645.73,
-      "spread": 0.01,
-      "end_date": "2026-12-18T17:30:00Z",
-      "market_id": "7729879",
-      "implied_probability_pct": 66.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "UConn vs. Florida Atlantic: O/U 67.5",
-      "outcome": "Over",
-      "market_price": 0.195,
-      "volume_24h": 751672.7,
-      "liquidity": 53330.55,
-      "spread": 0.01,
-      "end_date": "2026-12-18T16:00:00Z",
-      "market_id": "7668851",
-      "implied_probability_pct": 19.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "UConn vs. Florida Atlantic: O/U 67.5",
-      "outcome": "Under",
-      "market_price": 0.805,
-      "volume_24h": 751672.7,
-      "liquidity": 53330.55,
-      "spread": 0.01,
-      "end_date": "2026-12-18T16:00:00Z",
-      "market_id": "7668851",
-      "implied_probability_pct": 80.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
       "question": "Will Frosinone Calcio win on 2026-12-18?",
       "outcome": "Yes",
-      "market_price": 0.365,
-      "volume_24h": 664587.59,
-      "liquidity": 91076.98,
-      "spread": 0.01,
+      "market_price": 0.0105,
+      "volume_24h": 2065054.52,
+      "liquidity": 565176.81,
+      "spread": 0.001,
       "end_date": "2026-12-18T17:30:00Z",
       "market_id": "7729650",
-      "implied_probability_pct": 36.5,
-      "liquidity_tier": "中",
+      "implied_probability_pct": 1.05,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -107,14 +27,54 @@
     {
       "question": "Will Frosinone Calcio win on 2026-12-18?",
       "outcome": "No",
-      "market_price": 0.635,
-      "volume_24h": 664587.59,
-      "liquidity": 91076.98,
-      "spread": 0.01,
+      "market_price": 0.9895,
+      "volume_24h": 2065054.52,
+      "liquidity": 565176.81,
+      "spread": 0.001,
       "end_date": "2026-12-18T17:30:00Z",
       "market_id": "7729650",
-      "implied_probability_pct": 63.5,
-      "liquidity_tier": "中",
+      "implied_probability_pct": 98.95,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Frosinone Calcio vs. SS Lazio: O/U 3.5",
+      "outcome": "Over",
+      "market_price": 0.855,
+      "volume_24h": 833690.46,
+      "liquidity": 100910.97,
+      "spread": 0.01,
+      "end_date": "2026-12-18T17:30:00Z",
+      "market_id": "7729879",
+      "implied_probability_pct": 85.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Frosinone Calcio vs. SS Lazio: O/U 3.5",
+      "outcome": "Under",
+      "market_price": 0.145,
+      "volume_24h": 833690.46,
+      "liquidity": 100910.97,
+      "spread": 0.01,
+      "end_date": "2026-12-18T17:30:00Z",
+      "market_id": "7729879",
+      "implied_probability_pct": 14.5,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -127,13 +87,13 @@
     {
       "question": "Will SS Lazio win on 2026-12-18?",
       "outcome": "Yes",
-      "market_price": 0.385,
-      "volume_24h": 552806.06,
-      "liquidity": 129053.8,
+      "market_price": 0.965,
+      "volume_24h": 810263.72,
+      "liquidity": 249855.34,
       "spread": 0.01,
       "end_date": "2026-12-18T17:30:00Z",
       "market_id": "7729654",
-      "implied_probability_pct": 38.5,
+      "implied_probability_pct": 96.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -147,14 +107,54 @@
     {
       "question": "Will SS Lazio win on 2026-12-18?",
       "outcome": "No",
-      "market_price": 0.615,
-      "volume_24h": 552806.06,
-      "liquidity": 129053.8,
+      "market_price": 0.035,
+      "volume_24h": 810263.72,
+      "liquidity": 249855.34,
       "spread": 0.01,
       "end_date": "2026-12-18T17:30:00Z",
       "market_id": "7729654",
-      "implied_probability_pct": 61.5,
+      "implied_probability_pct": 3.5,
       "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "UConn vs. Florida Atlantic: O/U 67.5",
+      "outcome": "Over",
+      "market_price": 0.0245,
+      "volume_24h": 753311.7,
+      "liquidity": 69853.69,
+      "spread": 0.009,
+      "end_date": "2026-12-18T16:00:00Z",
+      "market_id": "7668851",
+      "implied_probability_pct": 2.45,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "UConn vs. Florida Atlantic: O/U 67.5",
+      "outcome": "Under",
+      "market_price": 0.9755,
+      "volume_24h": 753311.7,
+      "liquidity": 69853.69,
+      "spread": 0.009,
+      "end_date": "2026-12-18T16:00:00Z",
+      "market_id": "7668851",
+      "implied_probability_pct": 97.55,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -167,14 +167,14 @@
     {
       "question": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe Finals Playoffs",
       "outcome": "magic",
-      "market_price": 0.535,
-      "volume_24h": 331973.98,
-      "liquidity": 369675.02,
+      "market_price": 0.385,
+      "volume_24h": 415215.44,
+      "liquidity": 58457.55,
       "spread": 0.01,
       "end_date": "2026-12-19T00:00:00Z",
       "market_id": "7888011",
-      "implied_probability_pct": 53.5,
-      "liquidity_tier": "高",
+      "implied_probability_pct": 38.5,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -187,13 +187,33 @@
     {
       "question": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe Finals Playoffs",
       "outcome": "fnatic",
-      "market_price": 0.465,
-      "volume_24h": 331973.98,
-      "liquidity": 369675.02,
+      "market_price": 0.615,
+      "volume_24h": 415215.44,
+      "liquidity": 58457.55,
       "spread": 0.01,
       "end_date": "2026-12-19T00:00:00Z",
       "market_id": "7888011",
-      "implied_probability_pct": 46.5,
+      "implied_probability_pct": 61.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "W35 Lima: Lan Mi vs Allegra Korpanec Davies",
+      "outcome": "Lan Mi",
+      "market_price": 0.855,
+      "volume_24h": 291298.78,
+      "liquidity": 110675.4,
+      "spread": 0.01,
+      "end_date": "2026-12-25T15:30:00Z",
+      "market_id": "7891769",
+      "implied_probability_pct": 85.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -205,16 +225,16 @@
       "order_authorized": false
     },
     {
-      "question": "Counter-Strike: Inner Circle Esports vs B8 (BO3) - DraculaN Playoffs",
-      "outcome": "Inner Circle Esports",
-      "market_price": 0.125,
-      "volume_24h": 267941.12,
-      "liquidity": 53295.77,
+      "question": "W35 Lima: Lan Mi vs Allegra Korpanec Davies",
+      "outcome": "Allegra Korpanec Davies",
+      "market_price": 0.145,
+      "volume_24h": 291298.78,
+      "liquidity": 110675.4,
       "spread": 0.01,
-      "end_date": "2026-12-18T21:30:00Z",
-      "market_id": "7890700",
-      "implied_probability_pct": 12.5,
-      "liquidity_tier": "中",
+      "end_date": "2026-12-25T15:30:00Z",
+      "market_id": "7891769",
+      "implied_probability_pct": 14.5,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -225,16 +245,36 @@
       "order_authorized": false
     },
     {
-      "question": "Counter-Strike: Inner Circle Esports vs B8 (BO3) - DraculaN Playoffs",
-      "outcome": "B8",
-      "market_price": 0.875,
-      "volume_24h": 267941.12,
-      "liquidity": 53295.77,
+      "question": "Spread: Alabama (-13.5)",
+      "outcome": "Alabama",
+      "market_price": 0.525,
+      "volume_24h": 258926.59,
+      "liquidity": 550475.27,
       "spread": 0.01,
-      "end_date": "2026-12-18T21:30:00Z",
-      "market_id": "7890700",
-      "implied_probability_pct": 87.5,
-      "liquidity_tier": "中",
+      "end_date": "2026-12-18T19:30:00Z",
+      "market_id": "7668881",
+      "implied_probability_pct": 52.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Alabama (-13.5)",
+      "outcome": "Cincinnati",
+      "market_price": 0.475,
+      "volume_24h": 258926.59,
+      "liquidity": 550475.27,
+      "spread": 0.01,
+      "end_date": "2026-12-18T19:30:00Z",
+      "market_id": "7668881",
+      "implied_probability_pct": 47.5,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -247,14 +287,14 @@
     {
       "question": "Blackhawks vs. Senators",
       "outcome": "Blackhawks",
-      "market_price": 0.245,
-      "volume_24h": 254355.65,
-      "liquidity": 220064.35,
+      "market_price": 0.235,
+      "volume_24h": 258851.17,
+      "liquidity": 54306.63,
       "spread": 0.01,
       "end_date": "2026-12-18T18:00:00Z",
       "market_id": "7805474",
-      "implied_probability_pct": 24.5,
-      "liquidity_tier": "高",
+      "implied_probability_pct": 23.5,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -267,14 +307,14 @@
     {
       "question": "Blackhawks vs. Senators",
       "outcome": "Senators",
-      "market_price": 0.755,
-      "volume_24h": 254355.65,
-      "liquidity": 220064.35,
+      "market_price": 0.765,
+      "volume_24h": 258851.17,
+      "liquidity": 54306.63,
       "spread": 0.01,
       "end_date": "2026-12-18T18:00:00Z",
       "market_id": "7805474",
-      "implied_probability_pct": 75.5,
-      "liquidity_tier": "高",
+      "implied_probability_pct": 76.5,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -288,8 +328,8 @@
       "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
       "outcome": "Yes",
       "market_price": 0.0115,
-      "volume_24h": 236227.34,
-      "liquidity": 262676.75,
+      "volume_24h": 235671.71,
+      "liquidity": 248860.84,
       "spread": 0.001,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215014",
@@ -308,8 +348,8 @@
       "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
       "outcome": "No",
       "market_price": 0.9885,
-      "volume_24h": 236227.34,
-      "liquidity": 262676.75,
+      "volume_24h": 235671.71,
+      "liquidity": 248860.84,
       "spread": 0.001,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215014",
@@ -327,13 +367,13 @@
     {
       "question": "Russia x Ukraine ceasefire by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.083,
-      "volume_24h": 226357.23,
-      "liquidity": 134658.56,
+      "market_price": 0.078,
+      "volume_24h": 220226.31,
+      "liquidity": 136936.76,
       "spread": 0.012,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "2264328",
-      "implied_probability_pct": 8.3,
+      "implied_probability_pct": 7.8,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -347,13 +387,13 @@
     {
       "question": "Russia x Ukraine ceasefire by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.917,
-      "volume_24h": 226357.23,
-      "liquidity": 134658.56,
+      "market_price": 0.922,
+      "volume_24h": 220226.31,
+      "liquidity": 136936.76,
       "spread": 0.012,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "2264328",
-      "implied_probability_pct": 91.7,
+      "implied_probability_pct": 92.2,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -368,13 +408,13 @@
       "question": "Will the U.S. invade Cuba in 2026?",
       "outcome": "Yes",
       "market_price": 0.0375,
-      "volume_24h": 220305.48,
-      "liquidity": 101961.2,
+      "volume_24h": 219988.15,
+      "liquidity": 99949.43,
       "spread": 0.003,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "1107878",
       "implied_probability_pct": 3.75,
-      "liquidity_tier": "高",
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -388,52 +428,12 @@
       "question": "Will the U.S. invade Cuba in 2026?",
       "outcome": "No",
       "market_price": 0.9625,
-      "volume_24h": 220305.48,
-      "liquidity": 101961.2,
+      "volume_24h": 219988.15,
+      "liquidity": 99949.43,
       "spread": 0.003,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "1107878",
       "implied_probability_pct": 96.25,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Dota 2: CyberHero vs HULIGANI - Game 1 Winner",
-      "outcome": "CyberHero",
-      "market_price": 0.915,
-      "volume_24h": 214175.61,
-      "liquidity": 40731.88,
-      "spread": 0.01,
-      "end_date": "2026-12-18T23:15:00Z",
-      "market_id": "7890605",
-      "implied_probability_pct": 91.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Dota 2: CyberHero vs HULIGANI - Game 1 Winner",
-      "outcome": "HULIGANI",
-      "market_price": 0.085,
-      "volume_24h": 214175.61,
-      "liquidity": 40731.88,
-      "spread": 0.01,
-      "end_date": "2026-12-18T23:15:00Z",
-      "market_id": "7890605",
-      "implied_probability_pct": 8.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -448,8 +448,8 @@
       "question": "Will Kamala Harris win the 2028 Democratic presidential nomination?",
       "outcome": "Yes",
       "market_price": 0.048,
-      "volume_24h": 208677.19,
-      "liquidity": 299181.98,
+      "volume_24h": 208168.3,
+      "liquidity": 299084.51,
       "spread": 0.002,
       "end_date": "2028-11-08T04:59:00Z",
       "market_id": "559658",
@@ -468,8 +468,8 @@
       "question": "Will Kamala Harris win the 2028 Democratic presidential nomination?",
       "outcome": "No",
       "market_price": 0.952,
-      "volume_24h": 208677.19,
-      "liquidity": 299181.98,
+      "volume_24h": 208168.3,
+      "liquidity": 299084.51,
       "spread": 0.002,
       "end_date": "2028-11-08T04:59:00Z",
       "market_id": "559658",
@@ -485,15 +485,15 @@
       "order_authorized": false
     },
     {
-      "question": "W50 Punta Cana: Ksenia Efremova vs Marie Mettraux",
-      "outcome": "Ksenia Efremova",
-      "market_price": 0.755,
-      "volume_24h": 179172.22,
-      "liquidity": 128449.42,
+      "question": "Will FC Bayern München win on 2026-12-18?",
+      "outcome": "Yes",
+      "market_price": 0.775,
+      "volume_24h": 198671.96,
+      "liquidity": 468356.05,
       "spread": 0.01,
-      "end_date": "2026-12-25T15:00:00Z",
-      "market_id": "7893321",
-      "implied_probability_pct": 75.5,
+      "end_date": "2026-12-18T19:30:00Z",
+      "market_id": "7733224",
+      "implied_probability_pct": 77.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -505,16 +505,56 @@
       "order_authorized": false
     },
     {
-      "question": "W50 Punta Cana: Ksenia Efremova vs Marie Mettraux",
-      "outcome": "Marie Mettraux",
-      "market_price": 0.245,
-      "volume_24h": 179172.22,
-      "liquidity": 128449.42,
+      "question": "Will FC Bayern München win on 2026-12-18?",
+      "outcome": "No",
+      "market_price": 0.225,
+      "volume_24h": 198671.96,
+      "liquidity": 468356.05,
       "spread": 0.01,
-      "end_date": "2026-12-25T15:00:00Z",
-      "market_id": "7893321",
-      "implied_probability_pct": 24.5,
+      "end_date": "2026-12-18T19:30:00Z",
+      "market_id": "7733224",
+      "implied_probability_pct": 22.5,
       "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Loki die in Avengers: Doomsday?",
+      "outcome": "Yes",
+      "market_price": 0.84,
+      "volume_24h": 193545.62,
+      "liquidity": 13905.37,
+      "spread": 0.02,
+      "end_date": "2026-12-19T04:59:00Z",
+      "market_id": "2772252",
+      "implied_probability_pct": 84.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Loki die in Avengers: Doomsday?",
+      "outcome": "No",
+      "market_price": 0.16,
+      "volume_24h": 193545.62,
+      "liquidity": 13905.37,
+      "spread": 0.02,
+      "end_date": "2026-12-19T04:59:00Z",
+      "market_id": "2772252",
+      "implied_probability_pct": 16.0,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -529,7 +569,7 @@
       "outcome": "New Zealand Breakers",
       "market_price": 0.495,
       "volume_24h": 174564.43,
-      "liquidity": 54331.4,
+      "liquidity": 45658.39,
       "spread": 0.01,
       "end_date": "2026-12-25T06:30:00Z",
       "market_id": "7740147",
@@ -549,7 +589,7 @@
       "outcome": "Tasmania JackJumpers",
       "market_price": 0.505,
       "volume_24h": 174564.43,
-      "liquidity": 54331.4,
+      "liquidity": 45658.39,
       "spread": 0.01,
       "end_date": "2026-12-25T06:30:00Z",
       "market_id": "7740147",
@@ -565,91 +605,11 @@
       "order_authorized": false
     },
     {
-      "question": "UConn vs. Florida Atlantic",
-      "outcome": "UConn",
-      "market_price": 0.984,
-      "volume_24h": 165797.24,
-      "liquidity": 234013.35,
-      "spread": 0.002,
-      "end_date": "2026-12-18T16:00:00Z",
-      "market_id": "7668809",
-      "implied_probability_pct": 98.4,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "UConn vs. Florida Atlantic",
-      "outcome": "Florida Atlantic",
-      "market_price": 0.016,
-      "volume_24h": 165797.24,
-      "liquidity": 234013.35,
-      "spread": 0.002,
-      "end_date": "2026-12-18T16:00:00Z",
-      "market_id": "7668809",
-      "implied_probability_pct": 1.6,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-      "outcome": "Yes",
-      "market_price": 0.011,
-      "volume_24h": 160963.85,
-      "liquidity": 178775.37,
-      "spread": 0.002,
-      "end_date": "2027-01-08T04:59:00Z",
-      "market_id": "678416",
-      "implied_probability_pct": 1.1,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-      "outcome": "No",
-      "market_price": 0.989,
-      "volume_24h": 160963.85,
-      "liquidity": 178775.37,
-      "spread": 0.002,
-      "end_date": "2027-01-08T04:59:00Z",
-      "market_id": "678416",
-      "implied_probability_pct": 98.9,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "outcome": "Yes",
       "market_price": 0.825,
-      "volume_24h": 156535.42,
-      "liquidity": 995102.73,
+      "volume_24h": 167640.67,
+      "liquidity": 992019.33,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215013",
@@ -668,8 +628,8 @@
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "outcome": "No",
       "market_price": 0.175,
-      "volume_24h": 156535.42,
-      "liquidity": 995102.73,
+      "volume_24h": 167640.67,
+      "liquidity": 992019.33,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215013",
@@ -685,11 +645,91 @@
       "order_authorized": false
     },
     {
+      "question": "Spread: FC Bayern München (-1.5)",
+      "outcome": "FC Bayern München",
+      "market_price": 0.585,
+      "volume_24h": 157480.71,
+      "liquidity": 460277.12,
+      "spread": 0.01,
+      "end_date": "2026-12-18T19:30:00Z",
+      "market_id": "7733678",
+      "implied_probability_pct": 58.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: FC Bayern München (-1.5)",
+      "outcome": "SV Werder Bremen",
+      "market_price": 0.415,
+      "volume_24h": 157480.71,
+      "liquidity": 460277.12,
+      "spread": 0.01,
+      "end_date": "2026-12-18T19:30:00Z",
+      "market_id": "7733678",
+      "implied_probability_pct": 41.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "outcome": "Yes",
+      "market_price": 0.011,
+      "volume_24h": 156801.16,
+      "liquidity": 182966.82,
+      "spread": 0.002,
+      "end_date": "2027-01-08T04:59:00Z",
+      "market_id": "678416",
+      "implied_probability_pct": 1.1,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "outcome": "No",
+      "market_price": 0.989,
+      "volume_24h": 156801.16,
+      "liquidity": 182966.82,
+      "spread": 0.002,
+      "end_date": "2027-01-08T04:59:00Z",
+      "market_id": "678416",
+      "implied_probability_pct": 98.9,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
       "question": "Rockets vs. Grizzlies",
       "outcome": "Rockets",
       "market_price": 0.655,
-      "volume_24h": 154379.37,
-      "liquidity": 226659.55,
+      "volume_24h": 155737.06,
+      "liquidity": 217667.49,
       "spread": 0.01,
       "end_date": "2026-12-19T01:00:00Z",
       "market_id": "7571014",
@@ -708,8 +748,8 @@
       "question": "Rockets vs. Grizzlies",
       "outcome": "Grizzlies",
       "market_price": 0.345,
-      "volume_24h": 154379.37,
-      "liquidity": 226659.55,
+      "volume_24h": 155737.06,
+      "liquidity": 217667.49,
       "spread": 0.01,
       "end_date": "2026-12-19T01:00:00Z",
       "market_id": "7571014",
@@ -725,55 +765,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will Loki die in Avengers: Doomsday?",
-      "outcome": "Yes",
-      "market_price": 0.805,
-      "volume_24h": 151067.91,
-      "liquidity": 18649.81,
-      "spread": 0.01,
-      "end_date": "2026-12-19T04:59:00Z",
-      "market_id": "2772252",
-      "implied_probability_pct": 80.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Loki die in Avengers: Doomsday?",
-      "outcome": "No",
-      "market_price": 0.195,
-      "volume_24h": 151067.91,
-      "liquidity": 18649.81,
-      "spread": 0.01,
-      "end_date": "2026-12-19T04:59:00Z",
-      "market_id": "2772252",
-      "implied_probability_pct": 19.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
       "question": "Counter-Strike: WBT Academy vs SAW (BO3) - Roman Imperium Cup Playoffs",
       "outcome": "WBT Academy",
-      "market_price": 0.485,
-      "volume_24h": 150866.11,
-      "liquidity": 63098.15,
-      "spread": 0.01,
+      "market_price": 0.64,
+      "volume_24h": 154898.5,
+      "liquidity": 26946.98,
+      "spread": 0.02,
       "end_date": "2026-12-19T00:30:00Z",
       "market_id": "7886929",
-      "implied_probability_pct": 48.5,
+      "implied_probability_pct": 64.0,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -787,13 +787,13 @@
     {
       "question": "Counter-Strike: WBT Academy vs SAW (BO3) - Roman Imperium Cup Playoffs",
       "outcome": "SAW",
-      "market_price": 0.515,
-      "volume_24h": 150866.11,
-      "liquidity": 63098.15,
-      "spread": 0.01,
+      "market_price": 0.36,
+      "volume_24h": 154898.5,
+      "liquidity": 26946.98,
+      "spread": 0.02,
       "end_date": "2026-12-19T00:30:00Z",
       "market_id": "7886929",
-      "implied_probability_pct": 51.5,
+      "implied_probability_pct": 36.0,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -807,13 +807,13 @@
     {
       "question": "Knicks vs. Wizards: O/U 219.5",
       "outcome": "Over",
-      "market_price": 0.49,
-      "volume_24h": 148219.68,
-      "liquidity": 65165.78,
-      "spread": 0.02,
+      "market_price": 0.495,
+      "volume_24h": 152812.71,
+      "liquidity": 75562.86,
+      "spread": 0.01,
       "end_date": "2026-12-19T00:00:00Z",
       "market_id": "7886428",
-      "implied_probability_pct": 49.0,
+      "implied_probability_pct": 49.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -827,53 +827,13 @@
     {
       "question": "Knicks vs. Wizards: O/U 219.5",
       "outcome": "Under",
-      "market_price": 0.51,
-      "volume_24h": 148219.68,
-      "liquidity": 65165.78,
-      "spread": 0.02,
+      "market_price": 0.505,
+      "volume_24h": 152812.71,
+      "liquidity": 75562.86,
+      "spread": 0.01,
       "end_date": "2026-12-19T00:00:00Z",
       "market_id": "7886428",
-      "implied_probability_pct": 51.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "outcome": "Yes",
-      "market_price": 0.06,
-      "volume_24h": 147298.5,
-      "liquidity": 12118.58,
-      "spread": 0.012,
-      "end_date": "2026-12-20T12:00:00Z",
-      "market_id": "6439064",
-      "implied_probability_pct": 6.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-      "outcome": "No",
-      "market_price": 0.94,
-      "volume_24h": 147298.5,
-      "liquidity": 12118.58,
-      "spread": 0.012,
-      "end_date": "2026-12-20T12:00:00Z",
-      "market_id": "6439064",
-      "implied_probability_pct": 94.0,
+      "implied_probability_pct": 50.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -887,13 +847,13 @@
     {
       "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.1515,
-      "volume_24h": 141536.09,
-      "liquidity": 49342.35,
-      "spread": 0.015,
+      "market_price": 0.151,
+      "volume_24h": 141414.87,
+      "liquidity": 41792.75,
+      "spread": 0.004,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "3860600",
-      "implied_probability_pct": 15.15,
+      "implied_probability_pct": 15.1,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -907,13 +867,13 @@
     {
       "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.8485,
-      "volume_24h": 141536.09,
-      "liquidity": 49342.35,
-      "spread": 0.015,
+      "market_price": 0.849,
+      "volume_24h": 141414.87,
+      "liquidity": 41792.75,
+      "spread": 0.004,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "3860600",
-      "implied_probability_pct": 84.85,
+      "implied_probability_pct": 84.9,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -925,15 +885,15 @@
       "order_authorized": false
     },
     {
-      "question": "W35 Lima: Lan Mi vs Allegra Korpanec Davies",
-      "outcome": "Lan Mi",
-      "market_price": 0.345,
-      "volume_24h": 135979.96,
-      "liquidity": 58017.79,
-      "spread": 0.01,
-      "end_date": "2026-12-25T15:30:00Z",
-      "market_id": "7891769",
-      "implied_probability_pct": 34.5,
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+      "outcome": "Yes",
+      "market_price": 0.055,
+      "volume_24h": 138920.61,
+      "liquidity": 10685.48,
+      "spread": 0.028,
+      "end_date": "2026-12-20T12:00:00Z",
+      "market_id": "6439064",
+      "implied_probability_pct": 5.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -945,15 +905,15 @@
       "order_authorized": false
     },
     {
-      "question": "W35 Lima: Lan Mi vs Allegra Korpanec Davies",
-      "outcome": "Allegra Korpanec Davies",
-      "market_price": 0.655,
-      "volume_24h": 135979.96,
-      "liquidity": 58017.79,
-      "spread": 0.01,
-      "end_date": "2026-12-25T15:30:00Z",
-      "market_id": "7891769",
-      "implied_probability_pct": 65.5,
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+      "outcome": "No",
+      "market_price": 0.945,
+      "volume_24h": 138920.61,
+      "liquidity": 10685.48,
+      "spread": 0.028,
+      "end_date": "2026-12-20T12:00:00Z",
+      "market_id": "6439064",
+      "implied_probability_pct": 94.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -967,13 +927,13 @@
     {
       "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
       "outcome": "Yes",
-      "market_price": 0.9345,
-      "volume_24h": 127861.01,
-      "liquidity": 17597.87,
-      "spread": 0.023,
+      "market_price": 0.9325,
+      "volume_24h": 126679.78,
+      "liquidity": 16635.18,
+      "spread": 0.029,
       "end_date": "2026-12-20T12:00:00Z",
       "market_id": "7491736",
-      "implied_probability_pct": 93.45,
+      "implied_probability_pct": 93.25,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -987,14 +947,54 @@
     {
       "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
       "outcome": "No",
-      "market_price": 0.0655,
-      "volume_24h": 127861.01,
-      "liquidity": 17597.87,
-      "spread": 0.023,
+      "market_price": 0.0675,
+      "volume_24h": 126679.78,
+      "liquidity": 16635.18,
+      "spread": 0.029,
       "end_date": "2026-12-20T12:00:00Z",
       "market_id": "7491736",
-      "implied_probability_pct": 6.55,
+      "implied_probability_pct": 6.75,
       "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Marco Rubio win the 2028 US Presidential Election?",
+      "outcome": "Yes",
+      "market_price": 0.0935,
+      "volume_24h": 125908.11,
+      "liquidity": 335755.66,
+      "spread": 0.001,
+      "end_date": "2028-11-08T04:59:00Z",
+      "market_id": "561234",
+      "implied_probability_pct": 9.35,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Marco Rubio win the 2028 US Presidential Election?",
+      "outcome": "No",
+      "market_price": 0.9065,
+      "volume_24h": 125908.11,
+      "liquidity": 335755.66,
+      "spread": 0.001,
+      "end_date": "2028-11-08T04:59:00Z",
+      "market_id": "561234",
+      "implied_probability_pct": 90.65,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -1007,19 +1007,19 @@
   ],
   "logs": [
     {
-      "timestamp": "2026-12-18T18:00:41.585564+00:00",
-      "message": "公开市场扫描完成：获取 100 个市场，整理 148 个二元结果，展示成交量靠前的 50 项。"
+      "timestamp": "2026-12-18T18:43:50.192615+00:00",
+      "message": "公开市场扫描完成：获取 100 个市场，整理 140 个二元结果，展示成交量靠前的 50 项。"
     },
     {
-      "timestamp": "2026-12-18T18:00:41.585564+00:00",
+      "timestamp": "2026-12-18T18:43:50.192615+00:00",
       "message": "已运行流动性与风险标记；独立概率模型尚未校准，因此所有市场均为观察，不产生自动买卖信号。"
     },
     {
-      "timestamp": "2026-12-18T18:00:41.585564+00:00",
+      "timestamp": "2026-12-18T18:43:50.192615+00:00",
       "message": "模拟风控引擎已加入：单笔上限为初始资金 6%，最多 5 个持仓，模拟手续费按 2% 保守估算；本轮未生成模拟成交。"
     },
     {
-      "timestamp": "2026-12-18T18:00:41.585564+00:00",
+      "timestamp": "2026-12-18T18:43:50.192615+00:00",
       "message": "真实钱包连接、私钥访问和真实订单执行均关闭。"
     }
   ],
