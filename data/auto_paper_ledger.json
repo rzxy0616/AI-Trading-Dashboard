@@ -1,90 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-18T11:29:46.788722+00:00",
+  "updated_at": "2026-12-18T12:09:01.602228+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.628662,
-    "realized_pnl": -0.170738,
+    "cash": 49.735519,
+    "realized_pnl": -0.164181,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0006,
-    "equity": 49.828662
+    "unrealized_pnl": -0.0003,
+    "equity": 49.835519
   },
   "positions": [
     {
-      "id": "base:0x6b2504a03ca4d43d0d73776f6ad46dab2f2a4cfd",
-      "chain": "base",
-      "address": "0x6b2504a03ca4d43d0d73776f6ad46dab2f2a4cfd",
-      "symbol": "REI",
-      "question": "Unit 00 - Rei",
-      "quantity": 14.786692112093,
-      "entry_price": 0.00676283777615244,
-      "current_price": 0.00676283777615244,
+      "id": "solana:6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "chain": "solana",
+      "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "question": "STONK",
+      "quantity": 1.677030800478,
+      "entry_price": 0.059629197013846655,
+      "current_price": 0.059629197013846655,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-18T11:29:46.788722+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "base:0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
-      "chain": "base",
-      "address": "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
-      "symbol": "O",
-      "question": "o1.exchange",
-      "quantity": 0.121467483175,
-      "entry_price": 0.823265596572632,
-      "current_price": 0.823265596572632,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-18T11:29:46.788722+00:00",
+      "opened_at": "2026-12-18T12:09:01.602228+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-15T13:25:26.695984+00:00",
-      "id": "solana:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
-      "symbol": "SANTAHAT",
-      "chain": "solana",
-      "side": "PAPER_BUY",
-      "price": 0.0001465778348632953,
-      "quantity": 682.23138985007,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-15T15:10:26.793840+00:00",
-      "id": "solana:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
-      "symbol": "SANTAHAT",
-      "chain": "solana",
-      "side": "PAPER_SELL",
-      "price": 0.0001465778348632953,
-      "quantity": 682.23138985007,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-15T15:10:26.793840+00:00",
-      "id": "bsc:0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4",
-      "symbol": "O",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 1.08867460403605,
-      "quantity": 0.091854811005,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-15T15:10:26.793840+00:00",
       "id": "solana:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
@@ -7290,12 +7233,56 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-18T12:09:01.602228+00:00",
+      "id": "base:0x6b2504a03ca4d43d0d73776f6ad46dab2f2a4cfd",
+      "symbol": "REI",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.00741480210919541,
+      "quantity": 14.786692112093,
+      "notional": 0.10964,
+      "fee": 0.000329,
+      "realized_pnl": 0.009011,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-18T12:09:01.602228+00:00",
+      "id": "base:0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
+      "symbol": "O",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.807951826448969,
+      "quantity": 0.121467483175,
+      "notional": 0.09814,
+      "fee": 0.000294,
+      "realized_pnl": -0.002454,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-18T12:09:01.602228+00:00",
+      "id": "solana:6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "symbol": "STONK",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.059629197013846655,
+      "quantity": 1.677030800478,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 272,
-    "buys": 732,
-    "sells": 730,
+    "cycles": 273,
+    "buys": 733,
+    "sells": 732,
     "skipped": 0
   },
   "rules": {
@@ -7308,11 +7295,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-18T11:29:45.864203+00:00",
+  "source_timestamp": "2026-12-18T12:09:00.309799+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-18T11:29:46.788722+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 732 次、卖出 730 次。真实交易始终关闭。"
+      "timestamp": "2026-12-18T12:09:01.602228+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 733 次、卖出 732 次。真实交易始终关闭。"
     }
   ]
 }
