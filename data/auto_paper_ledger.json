@@ -1,90 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-18T04:49:21.322302+00:00",
+  "updated_at": "2026-12-18T05:27:06.445753+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.708071,
-    "realized_pnl": -0.091329,
+    "cash": 49.80643,
+    "realized_pnl": -0.09327,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0006,
-    "equity": 49.908071
+    "unrealized_pnl": -0.0003,
+    "equity": 49.90643
   },
   "positions": [
     {
-      "id": "bsc:0x1d28d989f9e3ccb8b15d0cec601734514f958e4d",
-      "chain": "bsc",
-      "address": "0x1d28d989f9e3ccb8b15d0cec601734514f958e4d",
-      "symbol": "BASED",
-      "question": "Based Token",
-      "quantity": 1.811464423892,
-      "entry_price": 0.0552039547015559,
-      "current_price": 0.0552039547015559,
+      "id": "base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+      "chain": "base",
+      "address": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+      "symbol": "VVV",
+      "question": "Venice Token",
+      "quantity": 0.003852070096,
+      "entry_price": 25.9600675744119,
+      "current_price": 25.9600675744119,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-18T04:49:21.322302+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "chain": "robinhood",
-      "address": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "symbol": "CASHCAT",
-      "question": "Cash Cat",
-      "quantity": 2.070945733494,
-      "entry_price": 0.0482871175147973,
-      "current_price": 0.0482871175147973,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-18T04:49:21.322302+00:00",
+      "opened_at": "2026-12-18T05:27:06.445753+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-14T20:30:12.880886+00:00",
-      "id": "robinhood:0x0e0d2c89a5a019fe1cf762e5e33187631dacc21b",
-      "symbol": "CHUMP",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.00257464793398155,
-      "quantity": 38.840261878196,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-14T21:38:31.049583+00:00",
-      "id": "robinhood:0x0e0d2c89a5a019fe1cf762e5e33187631dacc21b",
-      "symbol": "CHUMP",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 0.00257464793398155,
-      "quantity": 38.840261878196,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-14T21:38:31.049583+00:00",
-      "id": "bsc:0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
-      "symbol": "FXIon",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 31.098287757582,
-      "quantity": 0.003215611122,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-14T21:38:31.049583+00:00",
       "id": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
@@ -7290,12 +7233,56 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-18T05:27:06.445753+00:00",
+      "id": "bsc:0x1d28d989f9e3ccb8b15d0cec601734514f958e4d",
+      "symbol": "BASED",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 0.0552039547015559,
+      "quantity": 1.811464423892,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-18T05:27:06.445753+00:00",
+      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "symbol": "CASHCAT",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.0479283753178858,
+      "quantity": 2.070945733494,
+      "notional": 0.099257,
+      "fee": 0.000298,
+      "realized_pnl": -0.001341,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-18T05:27:06.445753+00:00",
+      "id": "base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+      "symbol": "VVV",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 25.9600675744119,
+      "quantity": 0.003852070096,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 263,
-    "buys": 701,
-    "sells": 699,
+    "cycles": 264,
+    "buys": 702,
+    "sells": 701,
     "skipped": 0
   },
   "rules": {
@@ -7308,11 +7295,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-18T04:49:20.338112+00:00",
+  "source_timestamp": "2026-12-18T05:27:05.036198+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-18T04:49:21.322302+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 701 次、卖出 699 次。真实交易始终关闭。"
+      "timestamp": "2026-12-18T05:27:06.445753+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 702 次、卖出 701 次。真实交易始终关闭。"
     }
   ]
 }
