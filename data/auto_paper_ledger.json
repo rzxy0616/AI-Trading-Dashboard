@@ -1,76 +1,47 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-18T01:47:15.080236+00:00",
+  "updated_at": "2026-12-18T02:29:37.011447+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.857723,
-    "realized_pnl": -0.041977,
+    "cash": 49.756823,
+    "realized_pnl": -0.042577,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.957723
+    "unrealized_pnl": -0.0006,
+    "equity": 49.956823
   },
   "positions": [
     {
-      "id": "solana:CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU",
-      "chain": "solana",
-      "address": "CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU",
-      "symbol": "e/acc",
-      "question": "Effective Accelerationism",
-      "quantity": 365.005371075486,
-      "entry_price": 0.00027396857121677573,
-      "current_price": 0.00027396857121677573,
+      "id": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "chain": "bsc",
+      "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "symbol": "FIGHT",
+      "question": "FIGHT",
+      "quantity": 2.601442508902,
+      "entry_price": 0.03844021140494,
+      "current_price": 0.03844021140494,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-18T01:47:15.080236+00:00",
+      "opened_at": "2026-12-18T02:29:37.011447+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "eth:0x2bd68f8d10a6d2da6438f452aee034c0b3c89051",
+      "chain": "eth",
+      "address": "0x2bd68f8d10a6d2da6438f452aee034c0b3c89051",
+      "symbol": "LIZ",
+      "question": "Lizardcoin",
+      "quantity": 17.168796990993,
+      "entry_price": 0.00582451991554577,
+      "current_price": 0.00582451991554577,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-18T02:29:37.011447+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-14T14:36:09.933781+00:00",
-      "id": "bsc:0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
-      "symbol": "AGT",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.0349518974492735,
-      "quantity": 2.861075000152,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-14T14:36:09.933781+00:00",
-      "id": "bsc:0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
-      "symbol": "POWER",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.121155038288553,
-      "quantity": 0.825388703702,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-14T16:17:46.476436+00:00",
-      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
-      "symbol": "NVDAc",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 128.477272189773,
-      "quantity": 0.000775131855,
-      "notional": 0.099587,
-      "fee": 0.000299,
-      "realized_pnl": -0.001012,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-14T16:17:46.476436+00:00",
       "id": "bsc:0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
@@ -7277,12 +7248,55 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-18T02:29:37.011447+00:00",
+      "id": "solana:CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU",
+      "symbol": "e/acc",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.00027396857121677573,
+      "quantity": 365.005371075486,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-18T02:29:37.011447+00:00",
+      "id": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "symbol": "FIGHT",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.03844021140494,
+      "quantity": 2.601442508902,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-18T02:29:37.011447+00:00",
+      "id": "eth:0x2bd68f8d10a6d2da6438f452aee034c0b3c89051",
+      "symbol": "LIZ",
+      "chain": "eth",
+      "side": "PAPER_BUY",
+      "price": 0.00582451991554577,
+      "quantity": 17.168796990993,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 259,
-    "buys": 691,
-    "sells": 690,
+    "cycles": 260,
+    "buys": 693,
+    "sells": 691,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7309,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-18T01:47:13.362942+00:00",
+  "source_timestamp": "2026-12-18T02:29:35.835929+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-18T01:47:15.080236+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 691 次、卖出 690 次。真实交易始终关闭。"
+      "timestamp": "2026-12-18T02:29:37.011447+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 693 次、卖出 691 次。真实交易始终关闭。"
     }
   ]
 }
