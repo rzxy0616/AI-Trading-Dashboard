@@ -1,15 +1,15 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-18T22:49:49.619344+00:00",
+  "updated_at": "2026-12-18T23:14:55.213413+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.590719,
+    "cash": 49.490419,
     "realized_pnl": -0.208681,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0006,
-    "equity": 49.790719
+    "unrealized_pnl": -0.001794,
+    "equity": 49.789524
   },
   "positions": [
     {
@@ -20,9 +20,9 @@
       "question": "NVIDIA Corporation",
       "quantity": 0.000709856009,
       "entry_price": 140.873640287212,
-      "current_price": 140.873640287212,
+      "current_price": 141.018192605993,
       "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
+      "unrealized_pnl": -0.000197,
       "opened_at": "2026-12-18T22:49:49.619344+00:00",
       "paper_only": true
     },
@@ -34,29 +34,28 @@
       "question": "Yei Finance",
       "quantity": 2.178046491379,
       "entry_price": 0.0459127022291915,
-      "current_price": 0.0459127022291915,
+      "current_price": 0.0454548861030012,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.001297,
+      "opened_at": "2026-12-18T22:49:49.619344+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "solana:7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+      "chain": "solana",
+      "address": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+      "symbol": "Pikku",
+      "question": "Pikku",
+      "quantity": 351.853892853732,
+      "entry_price": 0.0002842088776933628,
+      "current_price": 0.0002842088776933628,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-18T22:49:49.619344+00:00",
+      "opened_at": "2026-12-18T23:14:55.213413+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-16T09:16:54.270952+00:00",
-      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-      "symbol": "xdp",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 0.0110083887890882,
-      "quantity": 8.872046087772,
-      "notional": 0.097667,
-      "fee": 0.000293,
-      "realized_pnl": -0.002926,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-16T09:16:54.270952+00:00",
       "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
@@ -7293,11 +7292,25 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-18T23:14:55.213413+00:00",
+      "id": "solana:7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+      "symbol": "Pikku",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.0002842088776933628,
+      "quantity": 351.853892853732,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 290,
-    "buys": 784,
+    "cycles": 291,
+    "buys": 785,
     "sells": 782,
     "skipped": 0
   },
@@ -7311,11 +7324,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-18T22:49:48.538015+00:00",
+  "source_timestamp": "2026-12-18T23:14:54.107088+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-18T22:49:49.619344+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 784 次、卖出 782 次。真实交易始终关闭。"
+      "timestamp": "2026-12-18T23:14:55.213413+00:00",
+      "message": "自动模拟周期完成：持仓 3 个，累计买入 785 次、卖出 782 次。真实交易始终关闭。"
     }
   ]
 }
