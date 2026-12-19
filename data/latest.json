@@ -1,19 +1,19 @@
 {
   "mode": "PAPER_ONLY_NO_ORDER_EXECUTION",
-  "timestamp": "2026-12-19T18:06:26.479753+00:00",
+  "timestamp": "2026-12-19T18:42:32.246087+00:00",
   "markets_received": 100,
-  "binary_outcomes_normalized": 132,
+  "binary_outcomes_normalized": 134,
   "markets": [
     {
       "question": "Iowa vs. Tennessee",
       "outcome": "Iowa",
-      "market_price": 0.815,
-      "volume_24h": 1014446.43,
-      "liquidity": 314826.35,
+      "market_price": 0.565,
+      "volume_24h": 1036138.34,
+      "liquidity": 215705.94,
       "spread": 0.01,
       "end_date": "2026-12-19T17:00:00Z",
       "market_id": "7668969",
-      "implied_probability_pct": 81.5,
+      "implied_probability_pct": 56.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -27,13 +27,13 @@
     {
       "question": "Iowa vs. Tennessee",
       "outcome": "Tennessee",
-      "market_price": 0.185,
-      "volume_24h": 1014446.43,
-      "liquidity": 314826.35,
+      "market_price": 0.435,
+      "volume_24h": 1036138.34,
+      "liquidity": 215705.94,
       "spread": 0.01,
       "end_date": "2026-12-19T17:00:00Z",
       "market_id": "7668969",
-      "implied_probability_pct": 18.5,
+      "implied_probability_pct": 43.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -47,13 +47,13 @@
     {
       "question": "Iowa vs. Tennessee: O/U 38.5",
       "outcome": "Over",
-      "market_price": 0.675,
-      "volume_24h": 905893.29,
-      "liquidity": 86245.27,
+      "market_price": 0.765,
+      "volume_24h": 906167.73,
+      "liquidity": 38343.69,
       "spread": 0.01,
       "end_date": "2026-12-19T17:00:00Z",
       "market_id": "7669011",
-      "implied_probability_pct": 67.5,
+      "implied_probability_pct": 76.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -67,14 +67,54 @@
     {
       "question": "Iowa vs. Tennessee: O/U 38.5",
       "outcome": "Under",
-      "market_price": 0.325,
-      "volume_24h": 905893.29,
-      "liquidity": 86245.27,
+      "market_price": 0.235,
+      "volume_24h": 906167.73,
+      "liquidity": 38343.69,
       "spread": 0.01,
       "end_date": "2026-12-19T17:00:00Z",
       "market_id": "7669011",
-      "implied_probability_pct": 32.5,
+      "implied_probability_pct": 23.5,
       "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Liverpool FC win on 2026-12-19?",
+      "outcome": "Yes",
+      "market_price": 0.405,
+      "volume_24h": 707388.85,
+      "liquidity": 157196.35,
+      "spread": 0.01,
+      "end_date": "2026-12-19T17:30:00Z",
+      "market_id": "7748172",
+      "implied_probability_pct": 40.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Liverpool FC win on 2026-12-19?",
+      "outcome": "No",
+      "market_price": 0.595,
+      "volume_24h": 707388.85,
+      "liquidity": 157196.35,
+      "spread": 0.01,
+      "end_date": "2026-12-19T17:30:00Z",
+      "market_id": "7748172",
+      "implied_probability_pct": 59.5,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -88,8 +128,8 @@
       "question": "Bears vs. Bills",
       "outcome": "Bears",
       "market_price": 0.375,
-      "volume_24h": 683646.26,
-      "liquidity": 1132569.33,
+      "volume_24h": 684788.16,
+      "liquidity": 1112029.72,
       "spread": 0.01,
       "end_date": "2026-12-20T01:20:00Z",
       "market_id": "7597094",
@@ -108,8 +148,8 @@
       "question": "Bears vs. Bills",
       "outcome": "Bills",
       "market_price": 0.625,
-      "volume_24h": 683646.26,
-      "liquidity": 1132569.33,
+      "volume_24h": 684788.16,
+      "liquidity": 1112029.72,
       "spread": 0.01,
       "end_date": "2026-12-20T01:20:00Z",
       "market_id": "7597094",
@@ -125,15 +165,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will Liverpool FC win on 2026-12-19?",
+      "question": "Will RB Leipzig win on 2026-12-19?",
       "outcome": "Yes",
-      "market_price": 0.495,
-      "volume_24h": 615217.96,
-      "liquidity": 259791.68,
+      "market_price": 0.895,
+      "volume_24h": 590287.86,
+      "liquidity": 244566.03,
       "spread": 0.01,
       "end_date": "2026-12-19T17:30:00Z",
-      "market_id": "7748172",
-      "implied_probability_pct": 49.5,
+      "market_id": "7748244",
+      "implied_probability_pct": 89.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -145,16 +185,56 @@
       "order_authorized": false
     },
     {
-      "question": "Will Liverpool FC win on 2026-12-19?",
+      "question": "Will RB Leipzig win on 2026-12-19?",
       "outcome": "No",
-      "market_price": 0.505,
-      "volume_24h": 615217.96,
-      "liquidity": 259791.68,
+      "market_price": 0.105,
+      "volume_24h": 590287.86,
+      "liquidity": 244566.03,
       "spread": 0.01,
       "end_date": "2026-12-19T17:30:00Z",
-      "market_id": "7748172",
-      "implied_probability_pct": 50.5,
+      "market_id": "7748244",
+      "implied_probability_pct": 10.5,
       "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "AC Milan vs. Como 1907: O/U 2.5",
+      "outcome": "Over",
+      "market_price": 0.48,
+      "volume_24h": 487333.65,
+      "liquidity": 33232.81,
+      "spread": 0.02,
+      "end_date": "2026-12-19T17:00:00Z",
+      "market_id": "7748205",
+      "implied_probability_pct": 48.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "AC Milan vs. Como 1907: O/U 2.5",
+      "outcome": "Under",
+      "market_price": 0.52,
+      "volume_24h": 487333.65,
+      "liquidity": 33232.81,
+      "spread": 0.02,
+      "end_date": "2026-12-19T17:00:00Z",
+      "market_id": "7748205",
+      "implied_probability_pct": 52.0,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -167,13 +247,13 @@
     {
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "outcome": "Yes",
-      "market_price": 0.815,
-      "volume_24h": 473794.75,
-      "liquidity": 1094757.1,
+      "market_price": 0.825,
+      "volume_24h": 463956.07,
+      "liquidity": 1185022.35,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215013",
-      "implied_probability_pct": 81.5,
+      "implied_probability_pct": 82.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -187,13 +267,13 @@
     {
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "outcome": "No",
-      "market_price": 0.185,
-      "volume_24h": 473794.75,
-      "liquidity": 1094757.1,
+      "market_price": 0.175,
+      "volume_24h": 463956.07,
+      "liquidity": 1185022.35,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215013",
-      "implied_probability_pct": 18.5,
+      "implied_probability_pct": 17.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -207,14 +287,14 @@
     {
       "question": "Will AC Milan win on 2026-12-19?",
       "outcome": "Yes",
-      "market_price": 0.575,
-      "volume_24h": 332297.97,
-      "liquidity": 215974.65,
+      "market_price": 0.255,
+      "volume_24h": 437533.65,
+      "liquidity": 60816.07,
       "spread": 0.01,
       "end_date": "2026-12-19T17:00:00Z",
       "market_id": "7747975",
-      "implied_probability_pct": 57.5,
-      "liquidity_tier": "高",
+      "implied_probability_pct": 25.5,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -227,14 +307,54 @@
     {
       "question": "Will AC Milan win on 2026-12-19?",
       "outcome": "No",
-      "market_price": 0.425,
-      "volume_24h": 332297.97,
-      "liquidity": 215974.65,
+      "market_price": 0.745,
+      "volume_24h": 437533.65,
+      "liquidity": 60816.07,
       "spread": 0.01,
       "end_date": "2026-12-19T17:00:00Z",
       "market_id": "7747975",
-      "implied_probability_pct": 42.5,
-      "liquidity_tier": "高",
+      "implied_probability_pct": 74.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5",
+      "outcome": "Over",
+      "market_price": 0.795,
+      "volume_24h": 421709.51,
+      "liquidity": 56750.11,
+      "spread": 0.01,
+      "end_date": "2026-12-19T17:30:00Z",
+      "market_id": "7748462",
+      "implied_probability_pct": 79.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5",
+      "outcome": "Under",
+      "market_price": 0.205,
+      "volume_24h": 421709.51,
+      "liquidity": 56750.11,
+      "spread": 0.01,
+      "end_date": "2026-12-19T17:30:00Z",
+      "market_id": "7748462",
+      "implied_probability_pct": 20.5,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -247,13 +367,13 @@
     {
       "question": "Spread: Tennessee (-3.5)",
       "outcome": "Tennessee",
-      "market_price": 0.105,
-      "volume_24h": 285893.14,
-      "liquidity": 65060.33,
+      "market_price": 0.275,
+      "volume_24h": 285899.8,
+      "liquidity": 45431.0,
       "spread": 0.01,
       "end_date": "2026-12-19T17:00:00Z",
       "market_id": "7668984",
-      "implied_probability_pct": 10.5,
+      "implied_probability_pct": 27.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -267,32 +387,12 @@
     {
       "question": "Spread: Tennessee (-3.5)",
       "outcome": "Iowa",
-      "market_price": 0.895,
-      "volume_24h": 285893.14,
-      "liquidity": 65060.33,
+      "market_price": 0.725,
+      "volume_24h": 285899.8,
+      "liquidity": 45431.0,
       "spread": 0.01,
       "end_date": "2026-12-19T17:00:00Z",
       "market_id": "7668984",
-      "implied_probability_pct": 89.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Iowa vs. Tennessee: O/U 36.5",
-      "outcome": "Over",
-      "market_price": 0.725,
-      "volume_24h": 275141.79,
-      "liquidity": 55481.92,
-      "spread": 0.01,
-      "end_date": "2026-12-19T17:00:00Z",
-      "market_id": "7669010",
       "implied_probability_pct": 72.5,
       "liquidity_tier": "中",
       "risk_flags": [
@@ -305,35 +405,15 @@
       "order_authorized": false
     },
     {
-      "question": "Iowa vs. Tennessee: O/U 36.5",
-      "outcome": "Under",
-      "market_price": 0.275,
-      "volume_24h": 275141.79,
-      "liquidity": 55481.92,
-      "spread": 0.01,
-      "end_date": "2026-12-19T17:00:00Z",
-      "market_id": "7669010",
-      "implied_probability_pct": 27.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
       "question": "Liverpool FC vs. Tottenham Hotspur FC: O/U 3.5",
       "outcome": "Over",
-      "market_price": 0.215,
-      "volume_24h": 272303.96,
-      "liquidity": 89644.73,
-      "spread": 0.01,
+      "market_price": 0.44,
+      "volume_24h": 282816.07,
+      "liquidity": 37540.9,
+      "spread": 0.02,
       "end_date": "2026-12-19T17:30:00Z",
       "market_id": "7748463",
-      "implied_probability_pct": 21.5,
+      "implied_probability_pct": 44.0,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -347,94 +427,14 @@
     {
       "question": "Liverpool FC vs. Tottenham Hotspur FC: O/U 3.5",
       "outcome": "Under",
-      "market_price": 0.785,
-      "volume_24h": 272303.96,
-      "liquidity": 89644.73,
-      "spread": 0.01,
+      "market_price": 0.56,
+      "volume_24h": 282816.07,
+      "liquidity": 37540.9,
+      "spread": 0.02,
       "end_date": "2026-12-19T17:30:00Z",
       "market_id": "7748463",
-      "implied_probability_pct": 78.5,
+      "implied_probability_pct": 56.0,
       "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5",
-      "outcome": "Over",
-      "market_price": 0.425,
-      "volume_24h": 255146.95,
-      "liquidity": 110807.77,
-      "spread": 0.01,
-      "end_date": "2026-12-19T17:30:00Z",
-      "market_id": "7748462",
-      "implied_probability_pct": 42.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5",
-      "outcome": "Under",
-      "market_price": 0.575,
-      "volume_24h": 255146.95,
-      "liquidity": 110807.77,
-      "spread": 0.01,
-      "end_date": "2026-12-19T17:30:00Z",
-      "market_id": "7748462",
-      "implied_probability_pct": 57.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "AC Milan vs. Como 1907: O/U 2.5",
-      "outcome": "Over",
-      "market_price": 0.475,
-      "volume_24h": 230675.01,
-      "liquidity": 186064.05,
-      "spread": 0.01,
-      "end_date": "2026-12-19T17:00:00Z",
-      "market_id": "7748205",
-      "implied_probability_pct": 47.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "AC Milan vs. Como 1907: O/U 2.5",
-      "outcome": "Under",
-      "market_price": 0.525,
-      "volume_24h": 230675.01,
-      "liquidity": 186064.05,
-      "spread": 0.01,
-      "end_date": "2026-12-19T17:00:00Z",
-      "market_id": "7748205",
-      "implied_probability_pct": 52.5,
-      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -447,13 +447,13 @@
     {
       "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.1635,
-      "volume_24h": 227368.35,
-      "liquidity": 64144.96,
-      "spread": 0.033,
+      "market_price": 0.128,
+      "volume_24h": 276490.85,
+      "liquidity": 96808.76,
+      "spread": 0.014,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "3860600",
-      "implied_probability_pct": 16.35,
+      "implied_probability_pct": 12.8,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -467,14 +467,94 @@
     {
       "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.8365,
-      "volume_24h": 227368.35,
-      "liquidity": 64144.96,
-      "spread": 0.033,
+      "market_price": 0.872,
+      "volume_24h": 276490.85,
+      "liquidity": 96808.76,
+      "spread": 0.014,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "3860600",
-      "implied_probability_pct": 83.65,
+      "implied_probability_pct": 87.2,
       "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Iowa vs. Tennessee: O/U 36.5",
+      "outcome": "Over",
+      "market_price": 0.815,
+      "volume_24h": 275142.94,
+      "liquidity": 45086.11,
+      "spread": 0.01,
+      "end_date": "2026-12-19T17:00:00Z",
+      "market_id": "7669010",
+      "implied_probability_pct": 81.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Iowa vs. Tennessee: O/U 36.5",
+      "outcome": "Under",
+      "market_price": 0.185,
+      "volume_24h": 275142.94,
+      "liquidity": 45086.11,
+      "spread": 0.01,
+      "end_date": "2026-12-19T17:00:00Z",
+      "market_id": "7669010",
+      "implied_probability_pct": 18.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Seahawks (-10.5)",
+      "outcome": "Seahawks",
+      "market_price": 0.535,
+      "volume_24h": 229910.39,
+      "liquidity": 802311.75,
+      "spread": 0.01,
+      "end_date": "2026-12-19T22:00:00Z",
+      "market_id": "7681975",
+      "implied_probability_pct": 53.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Seahawks (-10.5)",
+      "outcome": "Eagles",
+      "market_price": 0.465,
+      "volume_24h": 229910.39,
+      "liquidity": 802311.75,
+      "spread": 0.01,
+      "end_date": "2026-12-19T22:00:00Z",
+      "market_id": "7681975",
+      "implied_probability_pct": 46.5,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -487,13 +567,13 @@
     {
       "question": "Lakers vs. Nuggets",
       "outcome": "Lakers",
-      "market_price": 0.355,
-      "volume_24h": 198635.27,
-      "liquidity": 87266.45,
+      "market_price": 0.345,
+      "volume_24h": 214113.63,
+      "liquidity": 77228.45,
       "spread": 0.01,
       "end_date": "2026-12-20T02:00:00Z",
       "market_id": "7597024",
-      "implied_probability_pct": 35.5,
+      "implied_probability_pct": 34.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -507,13 +587,13 @@
     {
       "question": "Lakers vs. Nuggets",
       "outcome": "Nuggets",
-      "market_price": 0.645,
-      "volume_24h": 198635.27,
-      "liquidity": 87266.45,
+      "market_price": 0.655,
+      "volume_24h": 214113.63,
+      "liquidity": 77228.45,
       "spread": 0.01,
       "end_date": "2026-12-20T02:00:00Z",
       "market_id": "7597024",
-      "implied_probability_pct": 64.5,
+      "implied_probability_pct": 65.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -525,16 +605,16 @@
       "order_authorized": false
     },
     {
-      "question": "Brie Larson as Captain Marvel?",
+      "question": "Will Villarreal CF win on 2026-12-19?",
       "outcome": "Yes",
-      "market_price": 0.86,
-      "volume_24h": 163707.57,
-      "liquidity": 17432.02,
-      "spread": 0.02,
-      "end_date": "2027-07-01T03:59:00Z",
-      "market_id": "1818699",
-      "implied_probability_pct": 86.0,
-      "liquidity_tier": "中",
+      "market_price": 0.9675,
+      "volume_24h": 191548.91,
+      "liquidity": 256354.57,
+      "spread": 0.001,
+      "end_date": "2026-12-19T17:30:00Z",
+      "market_id": "7748506",
+      "implied_probability_pct": 96.75,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -545,96 +625,16 @@
       "order_authorized": false
     },
     {
-      "question": "Brie Larson as Captain Marvel?",
+      "question": "Will Villarreal CF win on 2026-12-19?",
       "outcome": "No",
-      "market_price": 0.14,
-      "volume_24h": 163707.57,
-      "liquidity": 17432.02,
-      "spread": 0.02,
-      "end_date": "2027-07-01T03:59:00Z",
-      "market_id": "1818699",
-      "implied_probability_pct": 14.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Spread: Texas (-17.5)",
-      "outcome": "Texas",
-      "market_price": 0.525,
-      "volume_24h": 162856.3,
-      "liquidity": 233412.81,
-      "spread": 0.01,
-      "end_date": "2026-12-19T20:30:00Z",
-      "market_id": "7669035",
-      "implied_probability_pct": 52.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Spread: Texas (-17.5)",
-      "outcome": "Boise State",
-      "market_price": 0.475,
-      "volume_24h": 162856.3,
-      "liquidity": 233412.81,
-      "spread": 0.01,
-      "end_date": "2026-12-19T20:30:00Z",
-      "market_id": "7669035",
-      "implied_probability_pct": 47.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Spread: Tottenham Hotspur FC (-3.5)",
-      "outcome": "Tottenham Hotspur FC",
-      "market_price": 0.014,
-      "volume_24h": 158567.2,
-      "liquidity": 38187.73,
-      "spread": 0.026,
+      "market_price": 0.0325,
+      "volume_24h": 191548.91,
+      "liquidity": 256354.57,
+      "spread": 0.001,
       "end_date": "2026-12-19T17:30:00Z",
-      "market_id": "7748455",
-      "implied_probability_pct": 1.4,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Spread: Tottenham Hotspur FC (-3.5)",
-      "outcome": "Liverpool FC",
-      "market_price": 0.986,
-      "volume_24h": 158567.2,
-      "liquidity": 38187.73,
-      "spread": 0.026,
-      "end_date": "2026-12-19T17:30:00Z",
-      "market_id": "7748455",
-      "implied_probability_pct": 98.6,
-      "liquidity_tier": "中",
+      "market_id": "7748506",
+      "implied_probability_pct": 3.25,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -648,8 +648,8 @@
       "question": "Boise State vs. Texas",
       "outcome": "Boise State",
       "market_price": 0.125,
-      "volume_24h": 157922.33,
-      "liquidity": 813672.66,
+      "volume_24h": 163807.17,
+      "liquidity": 958952.36,
       "spread": 0.01,
       "end_date": "2026-12-19T20:30:00Z",
       "market_id": "7669021",
@@ -668,8 +668,8 @@
       "question": "Boise State vs. Texas",
       "outcome": "Texas",
       "market_price": 0.875,
-      "volume_24h": 157922.33,
-      "liquidity": 813672.66,
+      "volume_24h": 163807.17,
+      "liquidity": 958952.36,
       "spread": 0.01,
       "end_date": "2026-12-19T20:30:00Z",
       "market_id": "7669021",
@@ -685,15 +685,95 @@
       "order_authorized": false
     },
     {
+      "question": "Spread: Texas (-17.5)",
+      "outcome": "Texas",
+      "market_price": 0.525,
+      "volume_24h": 162815.38,
+      "liquidity": 357694.63,
+      "spread": 0.01,
+      "end_date": "2026-12-19T20:30:00Z",
+      "market_id": "7669035",
+      "implied_probability_pct": 52.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Texas (-17.5)",
+      "outcome": "Boise State",
+      "market_price": 0.475,
+      "volume_24h": 162815.38,
+      "liquidity": 357694.63,
+      "spread": 0.01,
+      "end_date": "2026-12-19T20:30:00Z",
+      "market_id": "7669035",
+      "implied_probability_pct": 47.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Brie Larson as Captain Marvel?",
+      "outcome": "Yes",
+      "market_price": 0.875,
+      "volume_24h": 160832.64,
+      "liquidity": 29051.32,
+      "spread": 0.03,
+      "end_date": "2027-07-01T03:59:00Z",
+      "market_id": "1818699",
+      "implied_probability_pct": 87.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Brie Larson as Captain Marvel?",
+      "outcome": "No",
+      "market_price": 0.125,
+      "volume_24h": 160832.64,
+      "liquidity": 29051.32,
+      "spread": 0.03,
+      "end_date": "2027-07-01T03:59:00Z",
+      "market_id": "1818699",
+      "implied_probability_pct": 12.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
       "question": "Spread: FC Barcelona (-2.5)",
       "outcome": "FC Barcelona",
-      "market_price": 0.495,
-      "volume_24h": 156242.03,
-      "liquidity": 224610.53,
+      "market_price": 0.485,
+      "volume_24h": 159318.15,
+      "liquidity": 245733.21,
       "spread": 0.01,
       "end_date": "2026-12-19T20:00:00Z",
       "market_id": "7751502",
-      "implied_probability_pct": 49.5,
+      "implied_probability_pct": 48.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -707,13 +787,13 @@
     {
       "question": "Spread: FC Barcelona (-2.5)",
       "outcome": "Real Sociedad de Fútbol",
-      "market_price": 0.505,
-      "volume_24h": 156242.03,
-      "liquidity": 224610.53,
+      "market_price": 0.515,
+      "volume_24h": 159318.15,
+      "liquidity": 245733.21,
       "spread": 0.01,
       "end_date": "2026-12-19T20:00:00Z",
       "market_id": "7751502",
-      "implied_probability_pct": 50.5,
+      "implied_probability_pct": 51.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -725,18 +805,18 @@
       "order_authorized": false
     },
     {
-      "question": "Valorant: Team Liquid vs Gentle Mates (BO3) - Project Blender Phase 3 Playoffs",
-      "outcome": "Team Liquid",
-      "market_price": 0.655,
-      "volume_24h": 151025.38,
-      "liquidity": 6476.48,
-      "spread": 0.05,
-      "end_date": "2026-12-19T21:35:00Z",
-      "market_id": "7908445",
-      "implied_probability_pct": 65.5,
-      "liquidity_tier": "低",
+      "question": "Spread: Tottenham Hotspur FC (-3.5)",
+      "outcome": "Tottenham Hotspur FC",
+      "market_price": 0.0495,
+      "volume_24h": 158567.2,
+      "liquidity": 18094.47,
+      "spread": 0.099,
+      "end_date": "2026-12-19T17:30:00Z",
+      "market_id": "7748455",
+      "implied_probability_pct": 4.95,
+      "liquidity_tier": "中",
       "risk_flags": [
-        "基础流动性条件通过"
+        "买卖价差偏大"
       ],
       "analysis_status": "观察",
       "decision": "不自动交易",
@@ -745,58 +825,18 @@
       "order_authorized": false
     },
     {
-      "question": "Valorant: Team Liquid vs Gentle Mates (BO3) - Project Blender Phase 3 Playoffs",
-      "outcome": "Gentle Mates",
-      "market_price": 0.345,
-      "volume_24h": 151025.38,
-      "liquidity": 6476.48,
-      "spread": 0.05,
-      "end_date": "2026-12-19T21:35:00Z",
-      "market_id": "7908445",
-      "implied_probability_pct": 34.5,
-      "liquidity_tier": "低",
+      "question": "Spread: Tottenham Hotspur FC (-3.5)",
+      "outcome": "Liverpool FC",
+      "market_price": 0.9505,
+      "volume_24h": 158567.2,
+      "liquidity": 18094.47,
+      "spread": 0.099,
+      "end_date": "2026-12-19T17:30:00Z",
+      "market_id": "7748455",
+      "implied_probability_pct": 95.05,
+      "liquidity_tier": "中",
       "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Teyonah Parris as Monica Rambeau?",
-      "outcome": "Yes",
-      "market_price": 0.245,
-      "volume_24h": 128008.35,
-      "liquidity": 6141.02,
-      "spread": 0.01,
-      "end_date": "2027-07-01T03:59:00Z",
-      "market_id": "1818695",
-      "implied_probability_pct": 24.5,
-      "liquidity_tier": "低",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Teyonah Parris as Monica Rambeau?",
-      "outcome": "No",
-      "market_price": 0.755,
-      "volume_24h": 128008.35,
-      "liquidity": 6141.02,
-      "spread": 0.01,
-      "end_date": "2027-07-01T03:59:00Z",
-      "market_id": "1818695",
-      "implied_probability_pct": 75.5,
-      "liquidity_tier": "低",
-      "risk_flags": [
-        "基础流动性条件通过"
+        "买卖价差偏大"
       ],
       "analysis_status": "观察",
       "decision": "不自动交易",
@@ -808,8 +848,8 @@
       "question": "Will FC Barcelona win on 2026-12-19?",
       "outcome": "Yes",
       "market_price": 0.865,
-      "volume_24h": 127720.41,
-      "liquidity": 381445.09,
+      "volume_24h": 130991.82,
+      "liquidity": 331880.94,
       "spread": 0.01,
       "end_date": "2026-12-19T20:00:00Z",
       "market_id": "7751356",
@@ -828,8 +868,8 @@
       "question": "Will FC Barcelona win on 2026-12-19?",
       "outcome": "No",
       "market_price": 0.135,
-      "volume_24h": 127720.41,
-      "liquidity": 381445.09,
+      "volume_24h": 130991.82,
+      "liquidity": 331880.94,
       "spread": 0.01,
       "end_date": "2026-12-19T20:00:00Z",
       "market_id": "7751356",
@@ -845,11 +885,51 @@
       "order_authorized": false
     },
     {
+      "question": "CA Osasuna vs. Villarreal CF: O/U 5.5",
+      "outcome": "Over",
+      "market_price": 0.525,
+      "volume_24h": 130399.37,
+      "liquidity": 92863.0,
+      "spread": 0.01,
+      "end_date": "2026-12-19T17:30:00Z",
+      "market_id": "7748704",
+      "implied_probability_pct": 52.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "CA Osasuna vs. Villarreal CF: O/U 5.5",
+      "outcome": "Under",
+      "market_price": 0.475,
+      "volume_24h": 130399.37,
+      "liquidity": 92863.0,
+      "spread": 0.01,
+      "end_date": "2026-12-19T17:30:00Z",
+      "market_id": "7748704",
+      "implied_probability_pct": 47.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
       "question": "Will AS Roma win on 2026-12-19?",
       "outcome": "Yes",
       "market_price": 0.455,
-      "volume_24h": 126173.09,
-      "liquidity": 380399.23,
+      "volume_24h": 130287.29,
+      "liquidity": 373314.44,
       "spread": 0.01,
       "end_date": "2026-12-19T19:45:00Z",
       "market_id": "7751808",
@@ -868,8 +948,8 @@
       "question": "Will AS Roma win on 2026-12-19?",
       "outcome": "No",
       "market_price": 0.545,
-      "volume_24h": 126173.09,
-      "liquidity": 380399.23,
+      "volume_24h": 130287.29,
+      "liquidity": 373314.44,
       "spread": 0.01,
       "end_date": "2026-12-19T19:45:00Z",
       "market_id": "7751808",
@@ -885,95 +965,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-      "outcome": "Yes",
-      "market_price": 0.0655,
-      "volume_24h": 126116.38,
-      "liquidity": 158667.24,
-      "spread": 0.001,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "701503",
-      "implied_probability_pct": 6.55,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-      "outcome": "No",
-      "market_price": 0.9345,
-      "volume_24h": 126116.38,
-      "liquidity": 158667.24,
-      "spread": 0.001,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "701503",
-      "implied_probability_pct": 93.45,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "outcome": "Yes",
-      "market_price": 0.155,
-      "volume_24h": 119645.66,
-      "liquidity": 1172353.52,
-      "spread": 0.01,
-      "end_date": "2027-01-28T04:59:00Z",
-      "market_id": "3215012",
-      "implied_probability_pct": 15.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "outcome": "No",
-      "market_price": 0.845,
-      "volume_24h": 119645.66,
-      "liquidity": 1172353.52,
-      "spread": 0.01,
-      "end_date": "2027-01-28T04:59:00Z",
-      "market_id": "3215012",
-      "implied_probability_pct": 84.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
       "question": "RB Leipzig vs. BV Borussia 09 Dortmund: O/U 3.5",
       "outcome": "Over",
-      "market_price": 0.575,
-      "volume_24h": 112835.61,
-      "liquidity": 59428.47,
-      "spread": 0.03,
+      "market_price": 0.375,
+      "volume_24h": 129825.25,
+      "liquidity": 94210.81,
+      "spread": 0.01,
       "end_date": "2026-12-19T17:30:00Z",
       "market_id": "7748593",
-      "implied_probability_pct": 57.5,
+      "implied_probability_pct": 37.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -987,13 +987,13 @@
     {
       "question": "RB Leipzig vs. BV Borussia 09 Dortmund: O/U 3.5",
       "outcome": "Under",
-      "market_price": 0.425,
-      "volume_24h": 112835.61,
-      "liquidity": 59428.47,
-      "spread": 0.03,
+      "market_price": 0.625,
+      "volume_24h": 129825.25,
+      "liquidity": 94210.81,
+      "spread": 0.01,
       "end_date": "2026-12-19T17:30:00Z",
       "market_id": "7748593",
-      "implied_probability_pct": 42.5,
+      "implied_probability_pct": 62.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -1007,19 +1007,19 @@
   ],
   "logs": [
     {
-      "timestamp": "2026-12-19T18:06:26.479753+00:00",
-      "message": "公开市场扫描完成：获取 100 个市场，整理 132 个二元结果，展示成交量靠前的 50 项。"
+      "timestamp": "2026-12-19T18:42:32.246087+00:00",
+      "message": "公开市场扫描完成：获取 100 个市场，整理 134 个二元结果，展示成交量靠前的 50 项。"
     },
     {
-      "timestamp": "2026-12-19T18:06:26.479753+00:00",
+      "timestamp": "2026-12-19T18:42:32.246087+00:00",
       "message": "已运行流动性与风险标记；独立概率模型尚未校准，因此所有市场均为观察，不产生自动买卖信号。"
     },
     {
-      "timestamp": "2026-12-19T18:06:26.479753+00:00",
+      "timestamp": "2026-12-19T18:42:32.246087+00:00",
       "message": "模拟风控引擎已加入：单笔上限为初始资金 6%，最多 5 个持仓，模拟手续费按 2% 保守估算；本轮未生成模拟成交。"
     },
     {
-      "timestamp": "2026-12-19T18:06:26.479753+00:00",
+      "timestamp": "2026-12-19T18:42:32.246087+00:00",
       "message": "真实钱包连接、私钥访问和真实订单执行均关闭。"
     }
   ],
