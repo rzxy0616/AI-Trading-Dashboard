@@ -1,32 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-19T10:44:18.521798+00:00",
+  "updated_at": "2026-12-19T11:13:01.219905+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.828314,
+    "cash": 49.728014,
     "realized_pnl": -0.171686,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": 0,
-    "equity": 49.828314
+    "unrealized_pnl": -0.0003,
+    "equity": 49.828014
   },
-  "positions": [],
-  "trades": [
+  "positions": [
     {
-      "timestamp": "2026-12-16T21:17:28.252179+00:00",
-      "id": "solana:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
-      "symbol": "AgenC",
-      "chain": "solana",
-      "side": "PAPER_BUY",
-      "price": 0.004510636049143968,
-      "quantity": 22.169822373272,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
+      "id": "robinhood:0x5cb6f181081301b44905f3ae15419112ecabd8a6",
+      "chain": "robinhood",
+      "address": "0x5cb6f181081301b44905f3ae15419112ecabd8a6",
+      "symbol": "PIPEDOG",
+      "question": "pipedog",
+      "quantity": 1078.108050424817,
+      "entry_price": 9.27550814230504e-05,
+      "current_price": 9.27550814230504e-05,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-19T11:13:01.219905+00:00",
       "paper_only": true
-    },
+    }
+  ],
+  "trades": [
     {
       "timestamp": "2026-12-16T21:57:29.419824+00:00",
       "id": "solana:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
@@ -7262,11 +7263,25 @@
       "reason": "净利润为正，自动止盈",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-19T11:13:01.219905+00:00",
+      "id": "robinhood:0x5cb6f181081301b44905f3ae15419112ecabd8a6",
+      "symbol": "PIPEDOG",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 9.27550814230504e-05,
+      "quantity": 1078.108050424817,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 309,
-    "buys": 827,
+    "cycles": 310,
+    "buys": 828,
     "sells": 827,
     "skipped": 0
   },
@@ -7280,11 +7295,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-19T10:44:17.402137+00:00",
+  "source_timestamp": "2026-12-19T11:13:00.250958+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-19T10:44:18.521798+00:00",
-      "message": "自动模拟周期完成：持仓 0 个，累计买入 827 次、卖出 827 次。真实交易始终关闭。"
+      "timestamp": "2026-12-19T11:13:01.219905+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 828 次、卖出 827 次。真实交易始终关闭。"
     }
   ]
 }
