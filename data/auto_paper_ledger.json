@@ -1,105 +1,75 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-19T12:58:47.350322+00:00",
+  "updated_at": "2026-12-19T13:36:19.388898+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.727022,
-    "realized_pnl": -0.172678,
+    "cash": 49.417478,
+    "realized_pnl": -0.181322,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.827022
+    "unrealized_pnl": -0.0012,
+    "equity": 49.817478
   },
   "positions": [
     {
-      "id": "eth:0xc61d0af7ab4db058070915b7ef53d84f42ed6daf",
-      "chain": "eth",
-      "address": "0xc61d0af7ab4db058070915b7ef53d84f42ed6daf",
-      "symbol": "LAURA",
-      "question": "Laura Sats",
-      "quantity": 14.364352856971,
-      "entry_price": 0.00696167805091679,
-      "current_price": 0.00696167805091679,
+      "id": "robinhood:0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
+      "chain": "robinhood",
+      "address": "0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
+      "symbol": "MOW",
+      "question": "MowCat",
+      "quantity": 0.340414294427,
+      "entry_price": 0.29375969704298,
+      "current_price": 0.29375969704298,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-19T12:58:47.350322+00:00",
+      "opened_at": "2026-12-19T13:36:19.388898+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "chain": "bsc",
+      "address": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "symbol": "SKYAI",
+      "question": "SKYAI",
+      "quantity": 1.430316922305,
+      "entry_price": 0.0699145751829792,
+      "current_price": 0.0699145751829792,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-19T13:36:19.388898+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "bsc:0x1d28d989f9e3ccb8b15d0cec601734514f958e4d",
+      "chain": "bsc",
+      "address": "0x1d28d989f9e3ccb8b15d0cec601734514f958e4d",
+      "symbol": "BASED",
+      "question": "Based Token",
+      "quantity": 1.701479234968,
+      "entry_price": 0.058772389309747,
+      "current_price": 0.058772389309747,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-19T13:36:19.388898+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "solana:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "chain": "solana",
+      "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "symbol": "three",
+      "question": "three.ws",
+      "quantity": 116.17743863738,
+      "entry_price": 0.0008607523213876837,
+      "current_price": 0.0008607523213876837,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-19T13:36:19.388898+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-16T22:27:41.911559+00:00",
-      "id": "eth:0xaaee1a9723aadb7afa2810263653a34ba2c21c7a",
-      "symbol": "Mog",
-      "chain": "eth",
-      "side": "PAPER_SELL",
-      "price": 5.18155780333762e-08,
-      "quantity": 1929921.5370247643,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-16T22:27:41.911559+00:00",
-      "id": "base:0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
-      "symbol": "SOL",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 54.1387455718339,
-      "quantity": 0.001847105967,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-16T22:59:36.716174+00:00",
-      "id": "base:0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
-      "symbol": "SOL",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 54.3968801338975,
-      "quantity": 0.001847105967,
-      "notional": 0.100477,
-      "fee": 0.000301,
-      "realized_pnl": -0.000124,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-16T22:59:36.716174+00:00",
-      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
-      "symbol": "NVDAc",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 125.609807507949,
-      "quantity": 0.000796116179,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-16T22:59:36.716174+00:00",
-      "id": "bsc:0x81d3a238b02827f62b9f390f947d36d4a5bf89d2",
-      "symbol": "CLO",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.0659616808728949,
-      "quantity": 1.516031712301,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-16T22:59:36.716174+00:00",
       "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
@@ -7277,12 +7247,83 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-19T13:36:19.388898+00:00",
+      "id": "eth:0xc61d0af7ab4db058070915b7ef53d84f42ed6daf",
+      "symbol": "LAURA",
+      "chain": "eth",
+      "side": "PAPER_SELL",
+      "price": 0.00640004226013934,
+      "quantity": 14.364352856971,
+      "notional": 0.091932,
+      "fee": 0.000276,
+      "realized_pnl": -0.008644,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-19T13:36:19.388898+00:00",
+      "id": "robinhood:0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
+      "symbol": "MOW",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 0.29375969704298,
+      "quantity": 0.340414294427,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-19T13:36:19.388898+00:00",
+      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "symbol": "SKYAI",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.0699145751829792,
+      "quantity": 1.430316922305,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-19T13:36:19.388898+00:00",
+      "id": "bsc:0x1d28d989f9e3ccb8b15d0cec601734514f958e4d",
+      "symbol": "BASED",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.058772389309747,
+      "quantity": 1.701479234968,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-19T13:36:19.388898+00:00",
+      "id": "solana:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "symbol": "three",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.0008607523213876837,
+      "quantity": 116.17743863738,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 312,
-    "buys": 833,
-    "sells": 832,
+    "cycles": 313,
+    "buys": 837,
+    "sells": 833,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7336,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-19T12:58:46.306146+00:00",
+  "source_timestamp": "2026-12-19T13:36:18.297457+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-19T12:58:47.350322+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 833 次、卖出 832 次。真实交易始终关闭。"
+      "timestamp": "2026-12-19T13:36:19.388898+00:00",
+      "message": "自动模拟周期完成：持仓 4 个，累计买入 837 次、卖出 833 次。真实交易始终关闭。"
     }
   ]
 }
