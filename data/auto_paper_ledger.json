@@ -1,62 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-21T10:42:10.574061+00:00",
+  "updated_at": "2026-12-21T11:29:22.100966+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.684122,
-    "realized_pnl": -0.215578,
+    "cash": 49.691712,
+    "realized_pnl": -0.207988,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
     "unrealized_pnl": -0.0003,
-    "equity": 49.784122
+    "equity": 49.791712
   },
   "positions": [
     {
-      "id": "eth:0x91dcda9e867b6e63cfea084e8920a2084b1f11cd",
-      "chain": "eth",
-      "address": "0x91dcda9e867b6e63cfea084e8920a2084b1f11cd",
-      "symbol": "WORK",
-      "question": "WojakFork",
-      "quantity": 21.640845992488,
-      "entry_price": 0.0046208914399517,
-      "current_price": 0.0046208914399517,
+      "id": "base:0x19640000000ba88d36206beb10d0e86011c8d08c",
+      "chain": "base",
+      "address": "0x19640000000ba88d36206beb10d0e86011c8d08c",
+      "symbol": "RALLY",
+      "question": "Rally",
+      "quantity": 2.489917219054,
+      "entry_price": 0.0401619777696906,
+      "current_price": 0.0401619777696906,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-21T10:42:10.574061+00:00",
+      "opened_at": "2026-12-21T11:29:22.100966+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-18T16:58:45.513530+00:00",
-      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "symbol": "CASHCAT",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.048798758262596,
-      "quantity": 2.049232471488,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-18T17:30:31.104227+00:00",
-      "id": "base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-      "symbol": "VVV",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 28.0924595424436,
-      "quantity": 0.003559674077,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-18T17:30:31.104227+00:00",
       "id": "solana:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
@@ -7278,12 +7249,41 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-21T11:29:22.100966+00:00",
+      "id": "eth:0x91dcda9e867b6e63cfea084e8920a2084b1f11cd",
+      "symbol": "WORK",
+      "chain": "eth",
+      "side": "PAPER_SELL",
+      "price": 0.00500051708578678,
+      "quantity": 21.640845992488,
+      "notional": 0.108215,
+      "fee": 0.000325,
+      "realized_pnl": 0.00759,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-21T11:29:22.100966+00:00",
+      "id": "base:0x19640000000ba88d36206beb10d0e86011c8d08c",
+      "symbol": "RALLY",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 0.0401619777696906,
+      "quantity": 2.489917219054,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 381,
-    "buys": 1001,
-    "sells": 1000,
+    "cycles": 382,
+    "buys": 1002,
+    "sells": 1001,
     "skipped": 0
   },
   "rules": {
@@ -7296,11 +7296,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-21T10:42:09.677955+00:00",
+  "source_timestamp": "2026-12-21T11:29:21.100412+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-21T10:42:10.574061+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 1001 次、卖出 1000 次。真实交易始终关闭。"
+      "timestamp": "2026-12-21T11:29:22.100966+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 1002 次、卖出 1001 次。真实交易始终关闭。"
     }
   ]
 }
