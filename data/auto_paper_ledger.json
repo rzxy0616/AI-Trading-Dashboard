@@ -1,119 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-21T12:15:54.478572+00:00",
+  "updated_at": "2026-12-21T13:24:06.553259+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.490512,
-    "realized_pnl": -0.208588,
+    "cash": 49.690146,
+    "realized_pnl": -0.209554,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0009,
-    "equity": 49.790512
+    "unrealized_pnl": -0.0003,
+    "equity": 49.790146
   },
   "positions": [
     {
-      "id": "base:0xb2000000000000000000008bc8786b856e61707c",
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
       "chain": "base",
-      "address": "0xb2000000000000000000008bc8786b856e61707c",
-      "symbol": "METAc",
-      "question": "Meta Platforms Inc.",
-      "quantity": 0.000137219059,
-      "entry_price": 728.761740993135,
-      "current_price": 728.761740993135,
+      "address": "0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "question": "NVIDIA Corporation",
+      "quantity": 0.00069684528,
+      "entry_price": 143.503877902383,
+      "current_price": 143.503877902383,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-21T12:15:54.478572+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "chain": "bsc",
-      "address": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "question": "SKYAI",
-      "quantity": 1.19040495846,
-      "entry_price": 0.0840050264317877,
-      "current_price": 0.0840050264317877,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-21T12:15:54.478572+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "eth:0x91dcda9e867b6e63cfea084e8920a2084b1f11cd",
-      "chain": "eth",
-      "address": "0x91dcda9e867b6e63cfea084e8920a2084b1f11cd",
-      "symbol": "WORK",
-      "question": "WojakFork",
-      "quantity": 20.860828786492,
-      "entry_price": 0.00479367339732694,
-      "current_price": 0.00479367339732694,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-21T12:15:54.478572+00:00",
+      "opened_at": "2026-12-21T13:24:06.553259+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-18T17:30:31.104227+00:00",
-      "id": "robinhood:0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
-      "symbol": "AI",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.0317874786496705,
-      "quantity": 3.145892793263,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-18T18:00:41.711663+00:00",
-      "id": "robinhood:0x0e0d2c89a5a019fe1cf762e5e33187631dacc21b",
-      "symbol": "CHUMP",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 0.00178560721463714,
-      "quantity": 56.003357950321,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-18T18:00:41.711663+00:00",
-      "id": "robinhood:0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
-      "symbol": "AI",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 0.0317874786496705,
-      "quantity": 3.145892793263,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-18T18:43:51.634221+00:00",
-      "id": "bsc:0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
-      "symbol": "POWER",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.130290795486821,
-      "quantity": 0.767513926263,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-18T18:43:51.634221+00:00",
       "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
@@ -7304,12 +7218,71 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-21T13:24:06.553259+00:00",
+      "id": "base:0xb2000000000000000000008bc8786b856e61707c",
+      "symbol": "METAc",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 728.761740993135,
+      "quantity": 0.000137219059,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-21T13:24:06.553259+00:00",
+      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "symbol": "SKYAI",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 0.0847084752335996,
+      "quantity": 1.19040495846,
+      "notional": 0.100837,
+      "fee": 0.000303,
+      "realized_pnl": 0.000234,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-21T13:24:06.553259+00:00",
+      "id": "eth:0x91dcda9e867b6e63cfea084e8920a2084b1f11cd",
+      "symbol": "WORK",
+      "chain": "eth",
+      "side": "PAPER_SELL",
+      "price": 0.00479367339732694,
+      "quantity": 20.860828786492,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-21T13:24:06.553259+00:00",
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 143.503877902383,
+      "quantity": 0.00069684528,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 383,
-    "buys": 1005,
-    "sells": 1002,
+    "cycles": 384,
+    "buys": 1006,
+    "sells": 1005,
     "skipped": 0
   },
   "rules": {
@@ -7322,11 +7295,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-21T12:15:53.189625+00:00",
+  "source_timestamp": "2026-12-21T13:24:05.350735+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-21T12:15:54.478572+00:00",
-      "message": "自动模拟周期完成：持仓 3 个，累计买入 1005 次、卖出 1002 次。真实交易始终关闭。"
+      "timestamp": "2026-12-21T13:24:06.553259+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 1006 次、卖出 1005 次。真实交易始终关闭。"
     }
   ]
 }
