@@ -1,77 +1,47 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-21T08:04:06.576964+00:00",
+  "updated_at": "2026-12-21T09:00:01.927659+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.69059,
-    "realized_pnl": -0.20911,
+    "cash": 49.58969,
+    "realized_pnl": -0.20971,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.79059
+    "unrealized_pnl": -0.0006,
+    "equity": 49.78969
   },
   "positions": [
     {
-      "id": "solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-      "chain": "solana",
-      "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-      "symbol": "USELESS",
-      "question": "USELESS COIN",
-      "quantity": 0.798899528872,
-      "entry_price": 0.12517218547014558,
-      "current_price": 0.12517218547014558,
+      "id": "base:0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
+      "chain": "base",
+      "address": "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
+      "symbol": "O",
+      "question": "o1.exchange",
+      "quantity": 0.253104185222,
+      "entry_price": 0.395094217475114,
+      "current_price": 0.395094217475114,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-21T08:04:06.576964+00:00",
+      "opened_at": "2026-12-21T09:00:01.927659+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "base:0xb200000000000000000000bdb78b7b145fb15d7f",
+      "chain": "base",
+      "address": "0xb200000000000000000000bdb78b7b145fb15d7f",
+      "symbol": "QUADRA",
+      "question": "Quadra",
+      "quantity": 26.914594841141,
+      "entry_price": 0.00371545626416571,
+      "current_price": 0.00371545626416571,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-21T09:00:01.927659+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-18T15:16:03.991558+00:00",
-      "id": "base:0x6b2504a03ca4d43d0d73776f6ad46dab2f2a4cfd",
-      "symbol": "REI",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.00739391127017495,
-      "quantity": 13.524641606584,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-18T15:52:41.886673+00:00",
-      "id": "robinhood:0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
-      "symbol": "cbBTC",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 44849.4015614255,
-      "quantity": 2.229684e-06,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-18T15:52:41.886673+00:00",
-      "id": "base:0x6b2504a03ca4d43d0d73776f6ad46dab2f2a4cfd",
-      "symbol": "REI",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 0.00730936955145975,
-      "quantity": 13.524641606584,
-      "notional": 0.098857,
-      "fee": 0.000297,
-      "realized_pnl": -0.00174,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-18T15:52:41.886673+00:00",
       "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
@@ -7277,12 +7247,55 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-21T09:00:01.927659+00:00",
+      "id": "solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.12517218547014558,
+      "quantity": 0.798899528872,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-21T09:00:01.927659+00:00",
+      "id": "base:0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
+      "symbol": "O",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 0.395094217475114,
+      "quantity": 0.253104185222,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-21T09:00:01.927659+00:00",
+      "id": "base:0xb200000000000000000000bdb78b7b145fb15d7f",
+      "symbol": "QUADRA",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 0.00371545626416571,
+      "quantity": 26.914594841141,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 378,
-    "buys": 994,
-    "sells": 993,
+    "cycles": 379,
+    "buys": 996,
+    "sells": 994,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7308,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-21T08:04:05.515849+00:00",
+  "source_timestamp": "2026-12-21T09:00:00.720929+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-21T08:04:06.576964+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 994 次、卖出 993 次。真实交易始终关闭。"
+      "timestamp": "2026-12-21T09:00:01.927659+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 996 次、卖出 994 次。真实交易始终关闭。"
     }
   ]
 }
