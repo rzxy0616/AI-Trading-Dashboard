@@ -1,91 +1,61 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-22T17:52:51.227012+00:00",
+  "updated_at": "2026-12-22T18:26:49.231529+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.608385,
-    "realized_pnl": -0.291315,
+    "cash": 49.40914,
+    "realized_pnl": -0.28996,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.708385
+    "unrealized_pnl": -0.0009,
+    "equity": 49.70914
   },
   "positions": [
     {
-      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
       "chain": "base",
-      "address": "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
-      "symbol": "GEN",
-      "question": "GenLayer",
-      "quantity": 2.908997980538,
-      "entry_price": 0.0343760981166123,
-      "current_price": 0.0343760981166123,
+      "address": "0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "question": "NVIDIA Corporation",
+      "quantity": 0.000736882036,
+      "entry_price": 135.706931563862,
+      "current_price": 135.706931563862,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-22T17:52:51.227012+00:00",
+      "opened_at": "2026-12-22T18:26:49.231529+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "chain": "bsc",
+      "address": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "symbol": "SKYAI",
+      "question": "SKYAI",
+      "quantity": 0.881809366836,
+      "entry_price": 0.113403195476143,
+      "current_price": 0.113403195476143,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-22T18:26:49.231529+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "chain": "solana",
+      "address": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": "SOLC",
+      "question": "Solana Classic",
+      "quantity": 39.614423023152,
+      "entry_price": 0.002524333118307885,
+      "current_price": 0.002524333118307885,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-22T18:26:49.231529+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-19T14:08:10.630997+00:00",
-      "id": "solana:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "symbol": "three",
-      "chain": "solana",
-      "side": "PAPER_SELL",
-      "price": 0.0008607523213876837,
-      "quantity": 116.17743863738,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-19T14:08:10.630997+00:00",
-      "id": "bsc:0x8888cef3923385c7f90ade66d09f41fb16668888",
-      "symbol": "predict",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.77205364710188,
-      "quantity": 0.129524677949,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-19T14:08:10.630997+00:00",
-      "id": "solana:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-      "symbol": "CATE",
-      "chain": "solana",
-      "side": "PAPER_BUY",
-      "price": 0.019447511568967516,
-      "quantity": 5.142046047658,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-19T14:39:14.305154+00:00",
-      "id": "bsc:0x8888cef3923385c7f90ade66d09f41fb16668888",
-      "symbol": "predict",
-      "chain": "bsc",
-      "side": "PAPER_SELL",
-      "price": 0.77205364710188,
-      "quantity": 0.129524677949,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-19T14:39:14.305154+00:00",
       "id": "solana:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
@@ -7277,12 +7247,69 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-22T18:26:49.231529+00:00",
+      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
+      "symbol": "GEN",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.0350501902137793,
+      "quantity": 2.908997980538,
+      "notional": 0.101961,
+      "fee": 0.000306,
+      "realized_pnl": 0.001355,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-22T18:26:49.231529+00:00",
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 135.706931563862,
+      "quantity": 0.000736882036,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-22T18:26:49.231529+00:00",
+      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "symbol": "SKYAI",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.113403195476143,
+      "quantity": 0.881809366836,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-22T18:26:49.231529+00:00",
+      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": "SOLC",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.002524333118307885,
+      "quantity": 39.614423023152,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 421,
-    "buys": 1087,
-    "sells": 1086,
+    "cycles": 422,
+    "buys": 1090,
+    "sells": 1087,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7322,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-22T17:52:50.228207+00:00",
+  "source_timestamp": "2026-12-22T18:26:48.201147+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-22T17:52:51.227012+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 1087 次、卖出 1086 次。真实交易始终关闭。"
+      "timestamp": "2026-12-22T18:26:49.231529+00:00",
+      "message": "自动模拟周期完成：持仓 3 个，累计买入 1090 次、卖出 1087 次。真实交易始终关闭。"
     }
   ]
 }
