@@ -1,75 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-22T11:28:04.931393+00:00",
+  "updated_at": "2026-12-22T12:09:42.208510+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.504904,
-    "realized_pnl": -0.294496,
+    "cash": 49.69226,
+    "realized_pnl": -0.30774,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0006,
-    "equity": 49.704904
+    "unrealized_pnl": 0,
+    "equity": 49.69226
   },
-  "positions": [
-    {
-      "id": "base:0x29cc30f9d113b356ce408667aa6433589cecbdca",
-      "chain": "base",
-      "address": "0x29cc30f9d113b356ce408667aa6433589cecbdca",
-      "symbol": "ELSA",
-      "question": "Elsa",
-      "quantity": 1.144949813865,
-      "entry_price": 0.0873400727167853,
-      "current_price": 0.0873400727167853,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-22T11:28:04.931393+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "chain": "solana",
-      "address": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "symbol": "SOLC",
-      "question": "Solana Classic",
-      "quantity": 52.087564798833,
-      "entry_price": 0.0019198440239279523,
-      "current_price": 0.0019198440239279523,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-22T11:28:04.931393+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-19T10:13:27.648851+00:00",
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.0682693177626702,
-      "quantity": 1.46478686586,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-19T10:13:27.648851+00:00",
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.0689403716930011,
-      "quantity": 1.450528877989,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-19T10:13:27.648851+00:00",
       "id": "solana:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -7290,12 +7233,42 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-22T12:09:42.208510+00:00",
+      "id": "base:0x29cc30f9d113b356ce408667aa6433589cecbdca",
+      "symbol": "ELSA",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.0873400727167853,
+      "quantity": 1.144949813865,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-22T12:09:42.208510+00:00",
+      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": "SOLC",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.001687919048922521,
+      "quantity": 52.087564798833,
+      "notional": 0.08792,
+      "fee": 0.000264,
+      "realized_pnl": -0.012644,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 413,
+    "cycles": 414,
     "buys": 1074,
-    "sells": 1072,
+    "sells": 1074,
     "skipped": 0
   },
   "rules": {
@@ -7308,11 +7281,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-22T11:28:04.759107+00:00",
+  "source_timestamp": "2026-12-22T12:09:41.176081+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-22T11:28:04.931393+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 1074 次、卖出 1072 次。真实交易始终关闭。"
+      "timestamp": "2026-12-22T12:09:42.208510+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 1074 次、卖出 1074 次。真实交易始终关闭。"
     }
   ]
 }
