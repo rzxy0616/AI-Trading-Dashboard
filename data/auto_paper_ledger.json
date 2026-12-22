@@ -1,61 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-22T05:36:03.651245+00:00",
+  "updated_at": "2026-12-22T06:24:26.252069+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.616736,
-    "realized_pnl": -0.282964,
+    "cash": 49.617183,
+    "realized_pnl": -0.282517,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
     "unrealized_pnl": -0.0003,
-    "equity": 49.716736
+    "equity": 49.717183
   },
   "positions": [
     {
-      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-      "chain": "base",
-      "address": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-      "symbol": "xdp",
-      "question": "Doppler Finance",
-      "quantity": 7.654092379073,
-      "entry_price": 0.0130649063334294,
-      "current_price": 0.0130649063334294,
+      "id": "eth:0x0d223c6794047c1dedd92c57bf67ea3283880d7b",
+      "chain": "eth",
+      "address": "0x0d223c6794047c1dedd92c57bf67ea3283880d7b",
+      "symbol": "PEPEMAS",
+      "question": "Pepe's Christmas",
+      "quantity": 11.289414985677,
+      "entry_price": 0.00885785491337441,
+      "current_price": 0.00885785491337441,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-22T05:36:03.651245+00:00",
+      "opened_at": "2026-12-22T06:24:26.252069+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-19T07:56:33.137159+00:00",
-      "id": "eth:0xc61d0af7ab4db058070915b7ef53d84f42ed6daf",
-      "symbol": "LAURA",
-      "chain": "eth",
-      "side": "PAPER_BUY",
-      "price": 0.0103803676915258,
-      "quantity": 9.633570117332,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-19T07:56:33.137159+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.162112485796846,
-      "quantity": 0.616855632732,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-19T07:56:33.137159+00:00",
       "id": "eth:0xf35894f2ae1396a1ec0d5d240ff34e14f637f268",
@@ -7277,12 +7249,41 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-22T06:24:26.252069+00:00",
+      "id": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+      "symbol": "xdp",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.013202030912738,
+      "quantity": 7.654092379073,
+      "notional": 0.10105,
+      "fee": 0.000303,
+      "realized_pnl": 0.000447,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-22T06:24:26.252069+00:00",
+      "id": "eth:0x0d223c6794047c1dedd92c57bf67ea3283880d7b",
+      "symbol": "PEPEMAS",
+      "chain": "eth",
+      "side": "PAPER_BUY",
+      "price": 0.00885785491337441,
+      "quantity": 11.289414985677,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 406,
-    "buys": 1060,
-    "sells": 1059,
+    "cycles": 407,
+    "buys": 1061,
+    "sells": 1060,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7296,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-22T05:36:02.817240+00:00",
+  "source_timestamp": "2026-12-22T06:24:26.129889+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-22T05:36:03.651245+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 1060 次、卖出 1059 次。真实交易始终关闭。"
+      "timestamp": "2026-12-22T06:24:26.252069+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 1061 次、卖出 1060 次。真实交易始终关闭。"
     }
   ]
 }
