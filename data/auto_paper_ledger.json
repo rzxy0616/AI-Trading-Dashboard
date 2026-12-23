@@ -1,105 +1,75 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-23T08:31:28.728743+00:00",
+  "updated_at": "2026-12-23T09:21:08.205696+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.577801,
-    "realized_pnl": -0.321899,
+    "cash": 49.27486,
+    "realized_pnl": -0.32394,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.677801
+    "unrealized_pnl": -0.0012,
+    "equity": 49.67486
   },
   "positions": [
     {
-      "id": "bsc:0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
-      "chain": "bsc",
-      "address": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
-      "symbol": "POWER",
-      "question": "Power",
-      "quantity": 0.632102836925,
-      "entry_price": 0.158202105983925,
-      "current_price": 0.158202105983925,
+      "id": "solana:A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "chain": "solana",
+      "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "symbol": "ZEC",
+      "question": "Zcash",
+      "quantity": 0.000139676476,
+      "entry_price": 715.9401685979448,
+      "current_price": 715.9401685979448,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-23T08:31:28.728743+00:00",
+      "opened_at": "2026-12-23T09:21:08.205696+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "eth:0x30267ecfe5cab034fca49dfe089c33c421fb6fb4",
+      "chain": "eth",
+      "address": "0x30267ecfe5cab034fca49dfe089c33c421fb6fb4",
+      "symbol": "SANTAPEPE",
+      "question": "Santa Pepe",
+      "quantity": 14.626147841306,
+      "entry_price": 0.00683707023099991,
+      "current_price": 0.00683707023099991,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-23T09:21:08.205696+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "eth:0x2bfdc4da0a803431259421255324c13661f65472",
+      "chain": "eth",
+      "address": "0x2bfdc4da0a803431259421255324c13661f65472",
+      "symbol": "wojak",
+      "question": "wojak coin",
+      "quantity": 21.669332104396,
+      "entry_price": 0.00461481689967328,
+      "current_price": 0.00461481689967328,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-23T09:21:08.205696+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "chain": "solana",
+      "address": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": "SOLC",
+      "question": "Solana Classic",
+      "quantity": 54.308632770745,
+      "entry_price": 0.0018413278865283464,
+      "current_price": 0.0018413278865283464,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-23T09:21:08.205696+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-20T03:59:40.177604+00:00",
-      "id": "eth:0xfa6c0088f99b8a5394363b1f9f9a7c0cb337f9d8",
-      "symbol": "FLOKIMAS",
-      "chain": "eth",
-      "side": "PAPER_SELL",
-      "price": 0.00562840477971219,
-      "quantity": 17.570489648366,
-      "notional": 0.098894,
-      "fee": 0.000297,
-      "realized_pnl": -0.001703,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-20T03:59:40.177604+00:00",
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.0740698496340082,
-      "quantity": 1.350076994811,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-20T03:59:40.177604+00:00",
-      "id": "eth:0x244c8f3638815f31dba7f5a2e34a00ccffed81b8",
-      "symbol": "MEH",
-      "chain": "eth",
-      "side": "PAPER_BUY",
-      "price": 0.00659281989393907,
-      "quantity": 15.168016358513,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-20T03:59:40.177604+00:00",
-      "id": "base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-      "symbol": "VVV",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 29.7519980080916,
-      "quantity": 0.003361118805,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-20T04:37:05.053935+00:00",
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "chain": "bsc",
-      "side": "PAPER_SELL",
-      "price": 0.0740698496340082,
-      "quantity": 1.350076994811,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-20T04:37:05.053935+00:00",
       "id": "eth:0x244c8f3638815f31dba7f5a2e34a00ccffed81b8",
@@ -7277,12 +7247,83 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-23T09:21:08.205696+00:00",
+      "id": "bsc:0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+      "symbol": "POWER",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 0.155916396018673,
+      "quantity": 0.632102836925,
+      "notional": 0.098555,
+      "fee": 0.000296,
+      "realized_pnl": -0.002041,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-23T09:21:08.205696+00:00",
+      "id": "solana:A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "symbol": "ZEC",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 715.9401685979448,
+      "quantity": 0.000139676476,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-23T09:21:08.205696+00:00",
+      "id": "eth:0x30267ecfe5cab034fca49dfe089c33c421fb6fb4",
+      "symbol": "SANTAPEPE",
+      "chain": "eth",
+      "side": "PAPER_BUY",
+      "price": 0.00683707023099991,
+      "quantity": 14.626147841306,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-23T09:21:08.205696+00:00",
+      "id": "eth:0x2bfdc4da0a803431259421255324c13661f65472",
+      "symbol": "wojak",
+      "chain": "eth",
+      "side": "PAPER_BUY",
+      "price": 0.00461481689967328,
+      "quantity": 21.669332104396,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-23T09:21:08.205696+00:00",
+      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": "SOLC",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.0018413278865283464,
+      "quantity": 54.308632770745,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 440,
-    "buys": 1146,
-    "sells": 1145,
+    "cycles": 441,
+    "buys": 1150,
+    "sells": 1146,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7336,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-23T08:31:27.224548+00:00",
+  "source_timestamp": "2026-12-23T09:21:06.950373+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-23T08:31:28.728743+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 1146 次、卖出 1145 次。真实交易始终关闭。"
+      "timestamp": "2026-12-23T09:21:08.205696+00:00",
+      "message": "自动模拟周期完成：持仓 4 个，累计买入 1150 次、卖出 1146 次。真实交易始终关闭。"
     }
   ]
 }
