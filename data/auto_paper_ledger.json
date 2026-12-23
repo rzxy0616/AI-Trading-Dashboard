@@ -1,106 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-22T23:50:16.648153+00:00",
+  "updated_at": "2026-12-23T00:20:41.918100+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.416418,
-    "realized_pnl": -0.282682,
+    "cash": 49.697436,
+    "realized_pnl": -0.302564,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0009,
-    "equity": 49.716418
+    "unrealized_pnl": 0,
+    "equity": 49.697436
   },
-  "positions": [
-    {
-      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-      "chain": "robinhood",
-      "address": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-      "symbol": "ANT",
-      "question": "Anthropic, PBC Class A Common Stock • Robinhood Token",
-      "quantity": 0.000714249219,
-      "entry_price": 140.007153502605,
-      "current_price": 140.007153502605,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-22T23:50:16.648153+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "chain": "solana",
-      "address": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "symbol": "SOLC",
-      "question": "Solana Classic",
-      "quantity": 48.670050340516,
-      "entry_price": 0.0020546516656621116,
-      "current_price": 0.0020546516656621116,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-22T23:50:16.648153+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "eth:0xbf86a14961cb41bd1b98a00b860dda7902cd85fe",
-      "chain": "eth",
-      "address": "0xbf86a14961cb41bd1b98a00b860dda7902cd85fe",
-      "symbol": "ETHC",
-      "question": "Ethereum Classic",
-      "quantity": 55.513116358154,
-      "entry_price": 0.00180137608119186,
-      "current_price": 0.00180137608119186,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-22T23:50:16.648153+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-19T20:48:15.629872+00:00",
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "chain": "bsc",
-      "side": "PAPER_SELL",
-      "price": 0.0727022208411712,
-      "quantity": 1.357950302652,
-      "notional": 0.098726,
-      "fee": 0.000296,
-      "realized_pnl": -0.00187,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-19T20:48:15.629872+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 0.153048783811661,
-      "quantity": 0.668227107158,
-      "notional": 0.102271,
-      "fee": 0.000307,
-      "realized_pnl": 0.001664,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-19T20:48:15.629872+00:00",
-      "id": "solana:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "symbol": "TWO",
-      "chain": "solana",
-      "side": "PAPER_SELL",
-      "price": 0.0021461481744878656,
-      "quantity": 43.432897433722,
-      "notional": 0.093213,
-      "fee": 0.00028,
-      "realized_pnl": -0.007367,
-      "reason": "止损 -3%",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-19T20:48:15.629872+00:00",
       "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
@@ -7305,12 +7217,57 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-23T00:20:41.918100+00:00",
+      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+      "symbol": "ANT",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 139.41996650159,
+      "quantity": 0.000714249219,
+      "notional": 0.099581,
+      "fee": 0.000299,
+      "realized_pnl": -0.001018,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-23T00:20:41.918100+00:00",
+      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": "SOLC",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.0019616648097296294,
+      "quantity": 48.670050340516,
+      "notional": 0.095474,
+      "fee": 0.000286,
+      "realized_pnl": -0.005112,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-23T00:20:41.918100+00:00",
+      "id": "eth:0xbf86a14961cb41bd1b98a00b860dda7902cd85fe",
+      "symbol": "ETHC",
+      "chain": "eth",
+      "side": "PAPER_SELL",
+      "price": 0.00156373734256548,
+      "quantity": 55.513116358154,
+      "notional": 0.086808,
+      "fee": 0.00026,
+      "realized_pnl": -0.013752,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 430,
+    "cycles": 431,
     "buys": 1115,
-    "sells": 1112,
+    "sells": 1115,
     "skipped": 0
   },
   "rules": {
@@ -7323,11 +7280,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-22T23:50:15.723691+00:00",
+  "source_timestamp": "2026-12-23T00:20:40.010937+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-22T23:50:16.648153+00:00",
-      "message": "自动模拟周期完成：持仓 3 个，累计买入 1115 次、卖出 1112 次。真实交易始终关闭。"
+      "timestamp": "2026-12-23T00:20:41.918100+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 1115 次、卖出 1115 次。真实交易始终关闭。"
     }
   ]
 }
