@@ -1,105 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-23T11:30:20.850058+00:00",
+  "updated_at": "2026-12-23T12:13:06.802357+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.393548,
-    "realized_pnl": -0.305552,
+    "cash": 49.693857,
+    "realized_pnl": -0.306143,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0009,
-    "equity": 49.693548
+    "unrealized_pnl": 0,
+    "equity": 49.693857
   },
-  "positions": [
-    {
-      "id": "base:0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
-      "chain": "base",
-      "address": "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
-      "symbol": "O",
-      "question": "o1.exchange",
-      "quantity": 0.569646931472,
-      "entry_price": 0.175547333751997,
-      "current_price": 0.175547333751997,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-23T11:30:20.850058+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
-      "chain": "bsc",
-      "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
-      "symbol": "FIGHT",
-      "question": "FIGHT",
-      "quantity": 3.923037975873,
-      "entry_price": 0.0254904491404415,
-      "current_price": 0.0254904491404415,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-23T11:30:20.850058+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "eth:0x30267ecfe5cab034fca49dfe089c33c421fb6fb4",
-      "chain": "eth",
-      "address": "0x30267ecfe5cab034fca49dfe089c33c421fb6fb4",
-      "symbol": "SANTAPEPE",
-      "question": "Santa Pepe",
-      "quantity": 12.741973037457,
-      "entry_price": 0.00784807813562572,
-      "current_price": 0.00784807813562572,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-23T11:30:20.850058+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-20T06:19:03.768132+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.160952356808254,
-      "quantity": 0.621301868348,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-20T07:20:22.008228+00:00",
-      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
-      "symbol": "NVDAc",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 141.396087848853,
-      "quantity": 0.000707233146,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-20T07:20:22.008228+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 0.159115925271485,
-      "quantity": 0.621311252059,
-      "notional": 0.098861,
-      "fee": 0.000297,
-      "realized_pnl": -0.001736,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-20T07:20:22.008228+00:00",
       "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
@@ -7306,12 +7219,57 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-23T12:13:06.802357+00:00",
+      "id": "base:0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
+      "symbol": "O",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.174638481199465,
+      "quantity": 0.569646931472,
+      "notional": 0.099482,
+      "fee": 0.000298,
+      "realized_pnl": -0.001116,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-23T12:13:06.802357+00:00",
+      "id": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "symbol": "FIGHT",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 0.0259313994106369,
+      "quantity": 3.923037975873,
+      "notional": 0.10173,
+      "fee": 0.000305,
+      "realized_pnl": 0.001125,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-23T12:13:06.802357+00:00",
+      "id": "eth:0x30267ecfe5cab034fca49dfe089c33c421fb6fb4",
+      "symbol": "SANTAPEPE",
+      "chain": "eth",
+      "side": "PAPER_SELL",
+      "price": 0.00784807813562572,
+      "quantity": 12.741973037457,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 444,
+    "cycles": 445,
     "buys": 1160,
-    "sells": 1157,
+    "sells": 1160,
     "skipped": 0
   },
   "rules": {
@@ -7324,11 +7282,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-23T11:30:19.804552+00:00",
+  "source_timestamp": "2026-12-23T12:13:05.547703+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-23T11:30:20.850058+00:00",
-      "message": "自动模拟周期完成：持仓 3 个，累计买入 1160 次、卖出 1157 次。真实交易始终关闭。"
+      "timestamp": "2026-12-23T12:13:06.802357+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 1160 次、卖出 1160 次。真实交易始终关闭。"
     }
   ]
 }
