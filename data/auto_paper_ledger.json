@@ -1,77 +1,47 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-24T10:20:21.148406+00:00",
+  "updated_at": "2026-12-24T11:13:21.709139+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.510392,
-    "realized_pnl": -0.389308,
+    "cash": 49.409492,
+    "realized_pnl": -0.389908,
     "peak_equity": 50.0,
     "max_drawdown": 0.395438,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.610392
+    "unrealized_pnl": -0.0006,
+    "equity": 49.609492
   },
   "positions": [
     {
-      "id": "solana:A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-      "chain": "solana",
-      "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-      "symbol": "ZEC",
-      "question": "Zcash",
-      "quantity": 0.000133590033,
-      "entry_price": 748.5588367545676,
-      "current_price": 748.5588367545676,
+      "id": "eth:0xb850c561552f3fddbbad818d21350d37a01c3741",
+      "chain": "eth",
+      "address": "0xb850c561552f3fddbbad818d21350d37a01c3741",
+      "symbol": "Pepemas",
+      "question": "Pepemas",
+      "quantity": 9.56892840973,
+      "entry_price": 0.0104504909764315,
+      "current_price": 0.0104504909764315,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-24T10:20:21.148406+00:00",
+      "opened_at": "2026-12-24T11:13:21.709139+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "chain": "solana",
+      "address": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": "SOLC",
+      "question": "Solana Classic",
+      "quantity": 33.178171447124,
+      "entry_price": 0.0030140298768234117,
+      "current_price": 0.0030140298768234117,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-24T11:13:21.709139+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-21T15:11:35.199122+00:00",
-      "id": "robinhood:0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
-      "symbol": "AI",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 0.0331073759312226,
-      "quantity": 3.020474960255,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-21T15:11:35.199122+00:00",
-      "id": "robinhood:0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
-      "symbol": "cbBTC",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 45106.3842845754,
-      "quantity": 2.216981e-06,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-21T15:56:04.010571+00:00",
-      "id": "robinhood:0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
-      "symbol": "cbBTC",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 45106.3842845754,
-      "quantity": 2.216981e-06,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-21T15:56:04.010571+00:00",
       "id": "base:0xb20000000000000000000016e38fd364d271ba28",
@@ -7277,12 +7247,55 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-24T11:13:21.709139+00:00",
+      "id": "solana:A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "symbol": "ZEC",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 748.5588367545676,
+      "quantity": 0.000133590033,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-24T11:13:21.709139+00:00",
+      "id": "eth:0xb850c561552f3fddbbad818d21350d37a01c3741",
+      "symbol": "Pepemas",
+      "chain": "eth",
+      "side": "PAPER_BUY",
+      "price": 0.0104504909764315,
+      "quantity": 9.56892840973,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-24T11:13:21.709139+00:00",
+      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": "SOLC",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.0030140298768234117,
+      "quantity": 33.178171447124,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 473,
-    "buys": 1259,
-    "sells": 1258,
+    "cycles": 474,
+    "buys": 1261,
+    "sells": 1259,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7308,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-24T10:20:20.064412+00:00",
+  "source_timestamp": "2026-12-24T11:13:20.636737+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-24T10:20:21.148406+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 1259 次、卖出 1258 次。真实交易始终关闭。"
+      "timestamp": "2026-12-24T11:13:21.709139+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 1261 次、卖出 1259 次。真实交易始终关闭。"
     }
   ]
 }
