@@ -1,105 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-24T16:51:53.469488+00:00",
+  "updated_at": "2026-12-24T17:27:32.922679+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.313752,
-    "realized_pnl": -0.385348,
+    "cash": 49.620642,
+    "realized_pnl": -0.379358,
     "peak_equity": 50.0,
     "max_drawdown": 0.400282,
-    "unrealized_pnl": -0.0009,
-    "equity": 49.613752
+    "unrealized_pnl": 0,
+    "equity": 49.620642
   },
-  "positions": [
-    {
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "chain": "robinhood",
-      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "question": "Pons",
-      "quantity": 0.708145856502,
-      "entry_price": 0.141213846105108,
-      "current_price": 0.141213846105108,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-24T16:51:53.469488+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "eth:0xb850c561552f3fddbbad818d21350d37a01c3741",
-      "chain": "eth",
-      "address": "0xb850c561552f3fddbbad818d21350d37a01c3741",
-      "symbol": "Pepemas",
-      "question": "Pepemas",
-      "quantity": 7.840490061602,
-      "entry_price": 0.0127543047965505,
-      "current_price": 0.0127543047965505,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-24T16:51:53.469488+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
-      "chain": "bsc",
-      "address": "0x69c98386f337109d5e3afc734a8c07c4251f6666",
-      "symbol": "RATS",
-      "question": "RATS",
-      "quantity": 47945543.24794876,
-      "entry_price": 2.08569959219887e-09,
-      "current_price": 2.08569959219887e-09,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-24T16:51:53.469488+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-21T21:24:16.951153+00:00",
-      "id": "base:0x98fba7adacac7c7cbb9e84fbbd14db95d8029686",
-      "symbol": "COOL",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.00028603046287814,
-      "quantity": 349.613111113287,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-21T22:01:27.647446+00:00",
-      "id": "base:0xb20000000000000000000016e38fd364d271ba28",
-      "symbol": "ANTc",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 147.278620218149,
-      "quantity": 0.000675407262,
-      "notional": 0.099473,
-      "fee": 0.000298,
-      "realized_pnl": -0.001125,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-21T22:01:27.647446+00:00",
-      "id": "base:0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
-      "symbol": "SOL",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 57.4410925200252,
-      "quantity": 0.001740913963,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-21T22:01:27.647446+00:00",
       "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
@@ -7305,12 +7218,57 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-24T17:27:32.922679+00:00",
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.139531519507199,
+      "quantity": 0.708145856502,
+      "notional": 0.098809,
+      "fee": 0.000296,
+      "realized_pnl": -0.001787,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-24T17:27:32.922679+00:00",
+      "id": "eth:0xb850c561552f3fddbbad818d21350d37a01c3741",
+      "symbol": "Pepemas",
+      "chain": "eth",
+      "side": "PAPER_SELL",
+      "price": 0.0143904820103999,
+      "quantity": 7.840490061602,
+      "notional": 0.112828,
+      "fee": 0.000338,
+      "realized_pnl": 0.01219,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-24T17:27:32.922679+00:00",
+      "id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
+      "symbol": "RATS",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 2.00595136203141e-09,
+      "quantity": 47945543.24794876,
+      "notional": 0.096176,
+      "fee": 0.000289,
+      "realized_pnl": -0.004413,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 481,
+    "cycles": 482,
     "buys": 1279,
-    "sells": 1276,
+    "sells": 1279,
     "skipped": 0
   },
   "rules": {
@@ -7323,11 +7281,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-24T16:51:52.543201+00:00",
+  "source_timestamp": "2026-12-24T17:27:31.690558+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-24T16:51:53.469488+00:00",
-      "message": "自动模拟周期完成：持仓 3 个，累计买入 1279 次、卖出 1276 次。真实交易始终关闭。"
+      "timestamp": "2026-12-24T17:27:32.922679+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 1279 次、卖出 1279 次。真实交易始终关闭。"
     }
   ]
 }
