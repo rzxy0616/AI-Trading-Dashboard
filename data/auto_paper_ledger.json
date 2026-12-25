@@ -1,107 +1,47 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-25T08:38:15.662323+00:00",
+  "updated_at": "2026-12-25T09:25:40.597940+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.419109,
-    "realized_pnl": -0.380291,
+    "cash": 49.419184,
+    "realized_pnl": -0.380216,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
     "unrealized_pnl": -0.0006,
-    "equity": 49.619109
+    "equity": 49.619184
   },
   "positions": [
     {
-      "id": "robinhood:0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
-      "chain": "robinhood",
-      "address": "0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
-      "symbol": "MOW",
-      "question": "MowCat",
-      "quantity": 0.328726857853,
-      "entry_price": 0.304203923747297,
-      "current_price": 0.304203923747297,
+      "id": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "chain": "bsc",
+      "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "symbol": "FIGHT",
+      "question": "FIGHT",
+      "quantity": 4.407408107614,
+      "entry_price": 0.0226890720256319,
+      "current_price": 0.0226890720256319,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-25T08:38:15.662323+00:00",
+      "opened_at": "2026-12-25T09:25:40.597940+00:00",
       "paper_only": true
     },
     {
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "chain": "robinhood",
-      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "question": "Pons",
-      "quantity": 0.692049147885,
-      "entry_price": 0.144498407816291,
-      "current_price": 0.144498407816291,
+      "id": "eth:0x81a576f8d6757eaf9df6ff3fa11a56bf2c0bbb80",
+      "chain": "eth",
+      "address": "0x81a576f8d6757eaf9df6ff3fa11a56bf2c0bbb80",
+      "symbol": "KEKIUS",
+      "question": "Kekius Maximus",
+      "quantity": 4.117692418027,
+      "entry_price": 0.0242854467619285,
+      "current_price": 0.0242854467619285,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-25T08:38:15.662323+00:00",
+      "opened_at": "2026-12-25T09:25:40.597940+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-22T10:09:37.953735+00:00",
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "chain": "bsc",
-      "side": "PAPER_SELL",
-      "price": 0.0973048575250692,
-      "quantity": 1.059379106291,
-      "notional": 0.103083,
-      "fee": 0.000309,
-      "realized_pnl": 0.002474,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-22T10:09:37.953735+00:00",
-      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
-      "symbol": "GEN",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 0.033818992345425,
-      "quantity": 2.992284062527,
-      "notional": 0.101196,
-      "fee": 0.000304,
-      "realized_pnl": 0.000592,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-22T10:09:37.953735+00:00",
-      "id": "base:0xb200000000000000000000397293cb8cda9a10c5",
-      "symbol": "SNDKc",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 705.892156966373,
-      "quantity": 0.000141664699,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-22T10:09:37.953735+00:00",
-      "id": "base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-      "symbol": "VVV",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 29.6849224824889,
-      "quantity": 0.00336871353,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-22T10:09:37.953735+00:00",
       "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
@@ -7293,12 +7233,70 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-25T09:25:40.597940+00:00",
+      "id": "robinhood:0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa",
+      "symbol": "MOW",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.304203923747297,
+      "quantity": 0.328726857853,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-25T09:25:40.597940+00:00",
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.146346655532443,
+      "quantity": 0.692049147885,
+      "notional": 0.101279,
+      "fee": 0.000304,
+      "realized_pnl": 0.000675,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-25T09:25:40.597940+00:00",
+      "id": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "symbol": "FIGHT",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.0226890720256319,
+      "quantity": 4.407408107614,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-25T09:25:40.597940+00:00",
+      "id": "eth:0x81a576f8d6757eaf9df6ff3fa11a56bf2c0bbb80",
+      "symbol": "KEKIUS",
+      "chain": "eth",
+      "side": "PAPER_BUY",
+      "price": 0.0242854467619285,
+      "quantity": 4.117692418027,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 502,
-    "buys": 1318,
-    "sells": 1316,
+    "cycles": 503,
+    "buys": 1320,
+    "sells": 1318,
     "skipped": 0
   },
   "rules": {
@@ -7311,11 +7309,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-25T08:38:14.334887+00:00",
+  "source_timestamp": "2026-12-25T09:25:39.756109+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-25T08:38:15.662323+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 1318 次、卖出 1316 次。真实交易始终关闭。"
+      "timestamp": "2026-12-25T09:25:40.597940+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 1320 次、卖出 1318 次。真实交易始终关闭。"
     }
   ]
 }
