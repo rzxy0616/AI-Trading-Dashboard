@@ -1,76 +1,47 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-25T19:51:03.787561+00:00",
+  "updated_at": "2026-12-25T20:22:47.196381+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.552455,
-    "realized_pnl": -0.347245,
+    "cash": 49.425715,
+    "realized_pnl": -0.373685,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.652455
+    "unrealized_pnl": -0.0006,
+    "equity": 49.625715
   },
   "positions": [
     {
-      "id": "eth:0xb5b2a4d8d9ef91a06eb11abcd9ff0434b06b4671",
-      "chain": "eth",
-      "address": "0xb5b2a4d8d9ef91a06eb11abcd9ff0434b06b4671",
-      "symbol": "RIZOMAS",
-      "question": "Hedgemas",
-      "quantity": 21.062223968053,
-      "entry_price": 0.0047478367028894,
-      "current_price": 0.0047478367028894,
+      "id": "bsc:0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
+      "chain": "bsc",
+      "address": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
+      "symbol": "IDOL",
+      "question": "MEET48 Token",
+      "quantity": 3.62283863712,
+      "entry_price": 0.027602664655108,
+      "current_price": 0.027602664655108,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-25T19:51:03.787561+00:00",
+      "opened_at": "2026-12-25T20:22:47.196381+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "eth:0x835daf1c0971abaf92a437f1b914906dcc0d59bc",
+      "chain": "eth",
+      "address": "0x835daf1c0971abaf92a437f1b914906dcc0d59bc",
+      "symbol": "ASTERMAS",
+      "question": "Asteroid Christmas",
+      "quantity": 11.454205550594,
+      "entry_price": 0.00873041779792534,
+      "current_price": 0.00873041779792534,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-25T20:22:47.196381+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-23T00:20:41.918100+00:00",
-      "id": "eth:0xbf86a14961cb41bd1b98a00b860dda7902cd85fe",
-      "symbol": "ETHC",
-      "chain": "eth",
-      "side": "PAPER_SELL",
-      "price": 0.00156373734256548,
-      "quantity": 55.513116358154,
-      "notional": 0.086808,
-      "fee": 0.00026,
-      "realized_pnl": -0.013752,
-      "reason": "止损 -3%",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-23T01:31:10.506858+00:00",
-      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
-      "symbol": "GEN",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.0347878814629124,
-      "quantity": 2.874564238889,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-23T01:31:10.506858+00:00",
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.125352607411252,
-      "quantity": 0.797749660459,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-23T01:31:10.506858+00:00",
       "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
@@ -7277,12 +7248,55 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-25T20:22:47.196381+00:00",
+      "id": "eth:0xb5b2a4d8d9ef91a06eb11abcd9ff0434b06b4671",
+      "symbol": "RIZOMAS",
+      "chain": "eth",
+      "side": "PAPER_SELL",
+      "price": 0.0035172987259698,
+      "quantity": 21.062223968053,
+      "notional": 0.074082,
+      "fee": 0.000222,
+      "realized_pnl": -0.02644,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-25T20:22:47.196381+00:00",
+      "id": "bsc:0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
+      "symbol": "IDOL",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.027602664655108,
+      "quantity": 3.62283863712,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-25T20:22:47.196381+00:00",
+      "id": "eth:0x835daf1c0971abaf92a437f1b914906dcc0d59bc",
+      "symbol": "ASTERMAS",
+      "chain": "eth",
+      "side": "PAPER_BUY",
+      "price": 0.00873041779792534,
+      "quantity": 11.454205550594,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 518,
-    "buys": 1365,
-    "sells": 1364,
+    "cycles": 519,
+    "buys": 1367,
+    "sells": 1365,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7309,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-25T19:51:02.952960+00:00",
+  "source_timestamp": "2026-12-25T20:22:46.321554+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-25T19:51:03.787561+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 1365 次、卖出 1364 次。真实交易始终关闭。"
+      "timestamp": "2026-12-25T20:22:47.196381+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 1367 次、卖出 1365 次。真实交易始终关闭。"
     }
   ]
 }
