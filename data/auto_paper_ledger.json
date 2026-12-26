@@ -1,62 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-26T10:33:28.376853+00:00",
+  "updated_at": "2026-12-26T11:05:01.856583+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.603848,
-    "realized_pnl": -0.295852,
+    "cash": 49.603248,
+    "realized_pnl": -0.296452,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
     "unrealized_pnl": -0.0003,
-    "equity": 49.703848
+    "equity": 49.703248
   },
   "positions": [
     {
-      "id": "bsc:0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130",
+      "id": "bsc:0xba2ae424d960c26247dd6c32edc70b295c744c43",
       "chain": "bsc",
-      "address": "0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130",
-      "symbol": "AT",
-      "question": "APRO oracle Token",
-      "quantity": 1.970480022452,
-      "entry_price": 0.0507490554893169,
-      "current_price": 0.0507490554893169,
+      "address": "0xba2ae424d960c26247dd6c32edc70b295c744c43",
+      "symbol": "DOGE",
+      "question": "Dogecoin",
+      "quantity": 2.026863040623,
+      "entry_price": 0.049337324720906,
+      "current_price": 0.049337324720906,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-26T10:33:28.376853+00:00",
+      "opened_at": "2026-12-26T11:05:01.856583+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-23T16:32:05.845087+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 0.132060040947036,
-      "quantity": 0.769223746668,
-      "notional": 0.101584,
-      "fee": 0.000305,
-      "realized_pnl": 0.000979,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-23T16:32:05.845087+00:00",
-      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
-      "symbol": "GEN",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.0313308500937591,
-      "quantity": 3.191742314707,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-23T16:32:05.845087+00:00",
       "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
@@ -7277,12 +7248,41 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T11:05:01.856583+00:00",
+      "id": "bsc:0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130",
+      "symbol": "AT",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 0.0507490554893169,
+      "quantity": 1.970480022452,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T11:05:01.856583+00:00",
+      "id": "bsc:0xba2ae424d960c26247dd6c32edc70b295c744c43",
+      "symbol": "DOGE",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.049337324720906,
+      "quantity": 2.026863040623,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 540,
-    "buys": 1425,
-    "sells": 1424,
+    "cycles": 541,
+    "buys": 1426,
+    "sells": 1425,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7295,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-26T10:33:27.500766+00:00",
+  "source_timestamp": "2026-12-26T11:05:00.425964+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-26T10:33:28.376853+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 1425 次、卖出 1424 次。真实交易始终关闭。"
+      "timestamp": "2026-12-26T11:05:01.856583+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 1426 次、卖出 1425 次。真实交易始终关闭。"
     }
   ]
 }
