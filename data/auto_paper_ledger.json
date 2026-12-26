@@ -1,15 +1,15 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-26T17:48:52.955448+00:00",
+  "updated_at": "2026-12-26T18:16:11.698014+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.455637,
+    "cash": 49.355337,
     "realized_pnl": -0.343763,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -0.0006,
-    "equity": 49.655637
+    "unrealized_pnl": -0.001455,
+    "equity": 49.654782
   },
   "positions": [
     {
@@ -20,9 +20,9 @@
       "question": "FIGHT",
       "quantity": 4.373836510136,
       "entry_price": 0.0228632231150505,
-      "current_price": 0.0228632231150505,
+      "current_price": 0.0227362905408202,
       "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
+      "unrealized_pnl": -0.000855,
       "opened_at": "2026-12-26T17:48:52.955448+00:00",
       "paper_only": true
     },
@@ -39,24 +39,23 @@
       "unrealized_pnl": -0.0003,
       "opened_at": "2026-12-26T17:48:52.955448+00:00",
       "paper_only": true
+    },
+    {
+      "id": "base:0x5f29bf1588ad90060a5fa99950da88ca60b9f03b",
+      "chain": "base",
+      "address": "0x5f29bf1588ad90060a5fa99950da88ca60b9f03b",
+      "symbol": "Surplus",
+      "question": "Surplus",
+      "quantity": 270.505519577833,
+      "entry_price": 0.000369678223779189,
+      "current_price": 0.000369678223779189,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-26T18:16:11.698014+00:00",
+      "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-23T20:53:18.623268+00:00",
-      "id": "eth:0x64f44194251a92e8649899e0567ad95bf9e3edf4",
-      "symbol": "FLOKIMAS",
-      "chain": "eth",
-      "side": "PAPER_SELL",
-      "price": 0.0134514052292754,
-      "quantity": 8.184212773531,
-      "notional": 0.110089,
-      "fee": 0.00033,
-      "realized_pnl": 0.009459,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-23T20:53:18.623268+00:00",
       "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
@@ -7292,11 +7291,25 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T18:16:11.698014+00:00",
+      "id": "base:0x5f29bf1588ad90060a5fa99950da88ca60b9f03b",
+      "symbol": "Surplus",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 0.000369678223779189,
+      "quantity": 270.505519577833,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 553,
-    "buys": 1451,
+    "cycles": 554,
+    "buys": 1452,
     "sells": 1449,
     "skipped": 0
   },
@@ -7310,11 +7323,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-26T17:48:52.199804+00:00",
+  "source_timestamp": "2026-12-26T18:16:10.680501+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-26T17:48:52.955448+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 1451 次、卖出 1449 次。真实交易始终关闭。"
+      "timestamp": "2026-12-26T18:16:11.698014+00:00",
+      "message": "自动模拟周期完成：持仓 3 个，累计买入 1452 次、卖出 1449 次。真实交易始终关闭。"
     }
   ]
 }
