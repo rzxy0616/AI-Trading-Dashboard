@@ -1,47 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-26T21:38:15.774024+00:00",
+  "updated_at": "2026-12-26T22:10:13.604659+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.539781,
-    "realized_pnl": -0.359919,
+    "cash": 49.637687,
+    "realized_pnl": -0.362313,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.639781
+    "unrealized_pnl": 0,
+    "equity": 49.637687
   },
-  "positions": [
-    {
-      "id": "bsc:0x30117e4bc17d7b044194b76a38365c53b72f7d49",
-      "chain": "bsc",
-      "address": "0x30117e4bc17d7b044194b76a38365c53b72f7d49",
-      "symbol": "GWEI",
-      "question": "ETHGas",
-      "quantity": 5.935987534207,
-      "entry_price": 0.0168463965639654,
-      "current_price": 0.0168463965639654,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-26T21:38:15.774024+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-23T23:22:15.828194+00:00",
-      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-      "symbol": "ANT",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 155.842058938793,
-      "quantity": 0.0006416753,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-23T23:54:41.017147+00:00",
       "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
@@ -7277,12 +7248,27 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T22:10:13.604659+00:00",
+      "id": "bsc:0x30117e4bc17d7b044194b76a38365c53b72f7d49",
+      "symbol": "GWEI",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 0.0165433921378966,
+      "quantity": 5.935987534207,
+      "notional": 0.098201,
+      "fee": 0.000295,
+      "realized_pnl": -0.002394,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 560,
+    "cycles": 561,
     "buys": 1468,
-    "sells": 1467,
+    "sells": 1468,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7281,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-26T21:38:15.063490+00:00",
+  "source_timestamp": "2026-12-26T22:10:12.451868+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-26T21:38:15.774024+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 1468 次、卖出 1467 次。真实交易始终关闭。"
+      "timestamp": "2026-12-26T22:10:13.604659+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 1468 次、卖出 1468 次。真实交易始终关闭。"
     }
   ]
 }
