@@ -1,34 +1,51 @@
 {
   "provider": "GeckoTerminal Public API",
   "mode": "READ_ONLY_PAPER_ONLY",
-  "timestamp": "2026-12-26T14:08:05.199079+00:00",
+  "timestamp": "2026-12-26T14:39:26.540977+00:00",
   "status": "success",
   "chains_requested": [
     "all_supported_networks"
   ],
   "chains_scanned": [
-    "arc",
     "base",
     "bsc",
     "eth",
-    "ink",
     "robinhood",
     "solana"
   ],
   "pools_received": 20,
   "tokens": [
     {
+      "chain": "solana",
+      "address": "B2JymLTFzi9nR3ZbKme3uEn3WqTLJro8vKi7WYzjS57",
+      "symbol": "DEXDATA",
+      "name": "DexData.org",
+      "price_usd": 6.716008891479045e-05,
+      "volume_1h_usd": 6552786.91172509,
+      "liquidity_usd": 116134.5363,
+      "price_change_1h_pct": 50.575,
+      "buys_1h": 10031,
+      "sells_1h": 7520,
+      "market_cap_usd": 67514.14819,
+      "pool_address": "9tAUce7Jb2wgPrtDUZSwkJaAv8FM4W4YNXjqQUiLijX7",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/9tAUce7Jb2wgPrtDUZSwkJaAv8FM4W4YNXjqQUiLijX7",
+      "risk_flags": [
+        "新池（不足24小时）"
+      ],
+      "paper_only": true
+    },
+    {
       "chain": "base",
       "address": "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
       "symbol": "GEN",
       "name": "GenLayer",
-      "price_usd": 0.0250643741700769,
-      "volume_1h_usd": 1238789.27970126,
-      "liquidity_usd": 898102.4972,
-      "price_change_1h_pct": 0.052,
-      "buys_1h": 2330,
-      "sells_1h": 2474,
-      "market_cap_usd": 16874339.2662108,
+      "price_usd": 0.024901800538406,
+      "volume_1h_usd": 1377756.44528159,
+      "liquidity_usd": 894027.7394,
+      "price_change_1h_pct": -0.23,
+      "buys_1h": 2033,
+      "sells_1h": 2115,
+      "market_cap_usd": 16768241.7386376,
       "pool_address": "0x4760b87bd7d5babeab498987b94541f00ce8f04d",
       "pool_url": "https://www.geckoterminal.com/base/pools/0x4760b87bd7d5babeab498987b94541f00ce8f04d",
       "risk_flags": [
@@ -41,15 +58,91 @@
       "address": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
       "symbol": "PIEVERSE",
       "name": "Pieverse Token",
-      "price_usd": 4.39508243161792,
-      "volume_1h_usd": 1069513.18454754,
-      "liquidity_usd": 3144924.7713,
-      "price_change_1h_pct": 3.399,
-      "buys_1h": 1879,
-      "sells_1h": 1731,
-      "market_cap_usd": 1213708929.96017,
+      "price_usd": 4.33327410386005,
+      "volume_1h_usd": 1245090.75049508,
+      "liquidity_usd": 3140673.1046,
+      "price_change_1h_pct": 1.458,
+      "buys_1h": 2167,
+      "sells_1h": 2005,
+      "market_cap_usd": 1197509918.48128,
       "pool_address": "0xf0e72f2d5197ce10d07bfeb67cd2367d5bbfcf2a7f93a0dfa944c85939f20665",
       "pool_url": "https://www.geckoterminal.com/bsc/pools/0xf0e72f2d5197ce10d07bfeb67cd2367d5bbfcf2a7f93a0dfa944c85939f20665",
+      "risk_flags": [
+        "基础流动性阈值通过；未进行合约安全审计"
+      ],
+      "paper_only": true
+    },
+    {
+      "chain": "bsc",
+      "address": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
+      "symbol": "IDOL",
+      "name": "MEET48 Token",
+      "price_usd": 0.0310360659771785,
+      "volume_1h_usd": 794305.690346533,
+      "liquidity_usd": 1152036.1534,
+      "price_change_1h_pct": -1.634,
+      "buys_1h": 2117,
+      "sells_1h": 2365,
+      "market_cap_usd": 70652156.571661,
+      "pool_address": "0xfff4857a955b2b460c27fd431aa5a85fabca5559",
+      "pool_url": "https://www.geckoterminal.com/bsc/pools/0xfff4857a955b2b460c27fd431aa5a85fabca5559",
+      "risk_flags": [
+        "基础流动性阈值通过；未进行合约安全审计"
+      ],
+      "paper_only": true
+    },
+    {
+      "chain": "bsc",
+      "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "symbol": "FIGHT",
+      "name": "FIGHT",
+      "price_usd": 0.0218994332999788,
+      "volume_1h_usd": 574340.021289744,
+      "liquidity_usd": 1494364.1032,
+      "price_change_1h_pct": 1.069,
+      "buys_1h": 1722,
+      "sells_1h": 1690,
+      "market_cap_usd": 44893838.265,
+      "pool_address": "0x4b9e1b813f7c31024df709f4f7a9c0903618be85f438be0726911669b60b429c",
+      "pool_url": "https://www.geckoterminal.com/bsc/pools/0x4b9e1b813f7c31024df709f4f7a9c0903618be85f438be0726911669b60b429c",
+      "risk_flags": [
+        "基础流动性阈值通过；未进行合约安全审计"
+      ],
+      "paper_only": true
+    },
+    {
+      "chain": "bsc",
+      "address": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "symbol": "SKYAI",
+      "name": "SKYAI",
+      "price_usd": 0.104926564996963,
+      "volume_1h_usd": 544356.882057306,
+      "liquidity_usd": 7998874.6146,
+      "price_change_1h_pct": -2.082,
+      "buys_1h": 494,
+      "sells_1h": 549,
+      "market_cap_usd": 104788631.645978,
+      "pool_address": "0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
+      "pool_url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
+      "risk_flags": [
+        "基础流动性阈值通过；未进行合约安全审计"
+      ],
+      "paper_only": true
+    },
+    {
+      "chain": "bsc",
+      "address": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
+      "symbol": "ARK",
+      "name": "ARK",
+      "price_usd": 6.43087991097123,
+      "volume_1h_usd": 362317.486629592,
+      "liquidity_usd": 58928284.0995,
+      "price_change_1h_pct": 1.115,
+      "buys_1h": 1569,
+      "sells_1h": 1818,
+      "market_cap_usd": 0.0,
+      "pool_address": "0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
+      "pool_url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
       "risk_flags": [
         "基础流动性阈值通过；未进行合约安全审计"
       ],
@@ -60,13 +153,13 @@
       "address": "0x717d38587504b79e2e888c860bd1569c0d5984af",
       "symbol": "CHONK",
       "name": "Le Chonk",
-      "price_usd": 0.0108187012542421,
-      "volume_1h_usd": 617490.073506509,
-      "liquidity_usd": 103283.6018,
-      "price_change_1h_pct": -30.439,
-      "buys_1h": 423,
-      "sells_1h": 178,
-      "market_cap_usd": 10427493.18,
+      "price_usd": 0.00969091829688969,
+      "volume_1h_usd": 267963.730752038,
+      "liquidity_usd": 96349.911,
+      "price_change_1h_pct": -35.932,
+      "buys_1h": 181,
+      "sells_1h": 78,
+      "market_cap_usd": 9522768.489,
       "pool_address": "0xec6e7a3520a42557ba76ba8016927af2f4466c592134978a9b5d6f850594482c",
       "pool_url": "https://www.geckoterminal.com/robinhood/pools/0xec6e7a3520a42557ba76ba8016927af2f4466c592134978a9b5d6f850594482c",
       "risk_flags": [
@@ -75,36 +168,17 @@
       "paper_only": true
     },
     {
-      "chain": "bsc",
-      "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
-      "symbol": "FIGHT",
-      "name": "FIGHT",
-      "price_usd": 0.0215027964387482,
-      "volume_1h_usd": 543618.514512607,
-      "liquidity_usd": 1484037.8238,
-      "price_change_1h_pct": -2.453,
-      "buys_1h": 1668,
-      "sells_1h": 1678,
-      "market_cap_usd": 43900738.4175,
-      "pool_address": "0x4b9e1b813f7c31024df709f4f7a9c0903618be85f438be0726911669b60b429c",
-      "pool_url": "https://www.geckoterminal.com/bsc/pools/0x4b9e1b813f7c31024df709f4f7a9c0903618be85f438be0726911669b60b429c",
-      "risk_flags": [
-        "基础流动性阈值通过；未进行合约安全审计"
-      ],
-      "paper_only": true
-    },
-    {
       "chain": "base",
       "address": "0x9cb41fd9dc6891bae8187029461bfaadf6cc0c69",
       "symbol": "noice",
       "name": "noice",
-      "price_usd": 1.75852673849183e-05,
-      "volume_1h_usd": 323606.014027821,
-      "liquidity_usd": 264656.4838,
-      "price_change_1h_pct": 3.535,
-      "buys_1h": 946,
-      "sells_1h": 929,
-      "market_cap_usd": 1617394.24110163,
+      "price_usd": 1.69603101004591e-05,
+      "volume_1h_usd": 186029.610110062,
+      "liquidity_usd": 251129.9052,
+      "price_change_1h_pct": -3.061,
+      "buys_1h": 632,
+      "sells_1h": 515,
+      "market_cap_usd": 1559914.17646775,
       "pool_address": "0xeff7f8fe083d7a446717b992bf84391253e54789",
       "pool_url": "https://www.geckoterminal.com/base/pools/0xeff7f8fe083d7a446717b992bf84391253e54789",
       "risk_flags": [
@@ -117,13 +191,13 @@
       "address": "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump",
       "symbol": "ARRAKEEN",
       "name": "ARRAKEEN",
-      "price_usd": 0.0013806975382588734,
-      "volume_1h_usd": 318686.344393012,
-      "liquidity_usd": 78087.0438,
-      "price_change_1h_pct": -15.644,
-      "buys_1h": 16583,
-      "sells_1h": 5707,
-      "market_cap_usd": 1314302.02526393,
+      "price_usd": 0.001623912046308109,
+      "volume_1h_usd": 147993.431867067,
+      "liquidity_usd": 85966.6307,
+      "price_change_1h_pct": -10.513,
+      "buys_1h": 17645,
+      "sells_1h": 4938,
+      "market_cap_usd": 1583011.87429678,
       "pool_address": "DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah",
       "pool_url": "https://www.geckoterminal.com/solana/pools/DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah",
       "risk_flags": [
@@ -132,133 +206,19 @@
       "paper_only": true
     },
     {
-      "chain": "bsc",
-      "address": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-      "symbol": "ARK",
-      "name": "ARK",
-      "price_usd": 6.44096747598299,
-      "volume_1h_usd": 307593.893324824,
-      "liquidity_usd": 58719621.1277,
-      "price_change_1h_pct": 0.125,
-      "buys_1h": 1530,
-      "sells_1h": 1697,
-      "market_cap_usd": 0.0,
-      "pool_address": "0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
-      "pool_url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
-      "risk_flags": [
-        "基础流动性阈值通过；未进行合约安全审计"
-      ],
-      "paper_only": true
-    },
-    {
-      "chain": "bsc",
-      "address": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "name": "SKYAI",
-      "price_usd": 0.106105283933096,
-      "volume_1h_usd": 287897.273769513,
-      "liquidity_usd": 8028178.8489,
-      "price_change_1h_pct": -0.561,
-      "buys_1h": 286,
-      "sells_1h": 323,
-      "market_cap_usd": 105407378.595456,
-      "pool_address": "0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
-      "pool_url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
-      "risk_flags": [
-        "基础流动性阈值通过；未进行合约安全审计"
-      ],
-      "paper_only": true
-    },
-    {
-      "chain": "base",
-      "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-      "symbol": "AERO",
-      "name": "Aero",
-      "price_usd": 0.414244266375089,
-      "volume_1h_usd": 260567.936210917,
-      "liquidity_usd": 1157579.4614,
-      "price_change_1h_pct": -0.041,
-      "buys_1h": 260,
-      "sells_1h": 436,
-      "market_cap_usd": 329018045.714862,
-      "pool_address": "0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
-      "pool_url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
-      "risk_flags": [
-        "基础流动性阈值通过；未进行合约安全审计"
-      ],
-      "paper_only": true
-    },
-    {
-      "chain": "eth",
-      "address": "0xa37887c7b35e5ef39284e9e2cd905602a45dceb4",
-      "symbol": "PEPIUS",
-      "name": "Pepius Maximus",
-      "price_usd": 0.00782360098991285,
-      "volume_1h_usd": 107031.74645936,
-      "liquidity_usd": 222563.0812,
-      "price_change_1h_pct": -18.302,
-      "buys_1h": 88,
-      "sells_1h": 24,
-      "market_cap_usd": 7921502.63287053,
-      "pool_address": "0x8a3cced7cac6bd9116fb43158459ab31b6ad55cacb430533db072f92770cc1ca",
-      "pool_url": "https://www.geckoterminal.com/eth/pools/0x8a3cced7cac6bd9116fb43158459ab31b6ad55cacb430533db072f92770cc1ca",
-      "risk_flags": [
-        "基础流动性阈值通过；未进行合约安全审计"
-      ],
-      "paper_only": true
-    },
-    {
-      "chain": "robinhood",
-      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "name": "Pons",
-      "price_usd": 0.125734326108135,
-      "volume_1h_usd": 81597.1637734576,
-      "liquidity_usd": 399886.071,
-      "price_change_1h_pct": -0.663,
-      "buys_1h": 155,
-      "sells_1h": 186,
-      "market_cap_usd": 83817270.8525669,
-      "pool_address": "0x51b6ca77deae9f17c1d89edfb301ae50053c57a5",
-      "pool_url": "https://www.geckoterminal.com/robinhood/pools/0x51b6ca77deae9f17c1d89edfb301ae50053c57a5",
-      "risk_flags": [
-        "基础流动性阈值通过；未进行合约安全审计"
-      ],
-      "paper_only": true
-    },
-    {
-      "chain": "eth",
-      "address": "0xea3e3e4e2bd9e7d01987f4e46c729d5fe7883fca",
-      "symbol": "FUKU",
-      "name": "Fuku-chan",
-      "price_usd": 0.0080096202307732,
-      "volume_1h_usd": 63558.1391156244,
-      "liquidity_usd": 223377.2199,
-      "price_change_1h_pct": -3.052,
-      "buys_1h": 50,
-      "sells_1h": 25,
-      "market_cap_usd": 7983729.55415644,
-      "pool_address": "0x516af487d0207ec4795cbbed098d810db54b39e6d6bc92af21b80fce94f71f92",
-      "pool_url": "https://www.geckoterminal.com/eth/pools/0x516af487d0207ec4795cbbed098d810db54b39e6d6bc92af21b80fce94f71f92",
-      "risk_flags": [
-        "新池（不足24小时）"
-      ],
-      "paper_only": true
-    },
-    {
       "chain": "solana",
-      "address": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
-      "symbol": "FlyTrader",
-      "name": "FlyTrader",
-      "price_usd": 0.00018469193766300552,
-      "volume_1h_usd": 62974.2241300683,
-      "liquidity_usd": 31069.4433,
-      "price_change_1h_pct": 7.674,
-      "buys_1h": 712,
-      "sells_1h": 564,
-      "market_cap_usd": 181131.029303332,
-      "pool_address": "AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
-      "pool_url": "https://www.geckoterminal.com/solana/pools/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
+      "address": "EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP",
+      "symbol": "DEX",
+      "name": "Dex",
+      "price_usd": 0.00011817253002915664,
+      "volume_1h_usd": 144319.2781373,
+      "liquidity_usd": 22977.8179,
+      "price_change_1h_pct": 110.786,
+      "buys_1h": 2295,
+      "sells_1h": 1939,
+      "market_cap_usd": 117935.635284194,
+      "pool_address": "2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH",
       "risk_flags": [
         "新池（不足24小时）"
       ],
@@ -269,13 +229,13 @@
       "address": "0x73ac2806c40ab4741ea7a35b7328aca957755ba3",
       "symbol": "WOLF",
       "name": "The White Wolf",
-      "price_usd": 2.86196766356984e-06,
-      "volume_1h_usd": 51104.106973178,
-      "liquidity_usd": 109882.3679,
-      "price_change_1h_pct": 141.026,
-      "buys_1h": 228,
-      "sells_1h": 302,
-      "market_cap_usd": 283579.5156,
+      "price_usd": 2.9629875610249e-06,
+      "volume_1h_usd": 143282.419015164,
+      "liquidity_usd": 115114.315,
+      "price_change_1h_pct": 122.528,
+      "buys_1h": 451,
+      "sells_1h": 611,
+      "market_cap_usd": 296298.7561,
       "pool_address": "0x0b94ef042317de1c60e1787778f7c46b58e73417cf252e571c8d544de964ab92",
       "pool_url": "https://www.geckoterminal.com/base/pools/0x0b94ef042317de1c60e1787778f7c46b58e73417cf252e571c8d544de964ab92",
       "risk_flags": [
@@ -285,16 +245,130 @@
     },
     {
       "chain": "eth",
+      "address": "0xea3e3e4e2bd9e7d01987f4e46c729d5fe7883fca",
+      "symbol": "FUKU",
+      "name": "Fuku-chan",
+      "price_usd": 0.00873617165092928,
+      "volume_1h_usd": 125981.337040012,
+      "liquidity_usd": 232375.5574,
+      "price_change_1h_pct": -2.974,
+      "buys_1h": 94,
+      "sells_1h": 52,
+      "market_cap_usd": 8704416.27294552,
+      "pool_address": "0x516af487d0207ec4795cbbed098d810db54b39e6d6bc92af21b80fce94f71f92",
+      "pool_url": "https://www.geckoterminal.com/eth/pools/0x516af487d0207ec4795cbbed098d810db54b39e6d6bc92af21b80fce94f71f92",
+      "risk_flags": [
+        "新池（不足24小时）"
+      ],
+      "paper_only": true
+    },
+    {
+      "chain": "eth",
+      "address": "0xa37887c7b35e5ef39284e9e2cd905602a45dceb4",
+      "symbol": "PEPIUS",
+      "name": "Pepius Maximus",
+      "price_usd": 0.00764749937373407,
+      "volume_1h_usd": 114729.324099529,
+      "liquidity_usd": 215364.1285,
+      "price_change_1h_pct": -10.695,
+      "buys_1h": 103,
+      "sells_1h": 28,
+      "market_cap_usd": 7529302.79778568,
+      "pool_address": "0x8a3cced7cac6bd9116fb43158459ab31b6ad55cacb430533db072f92770cc1ca",
+      "pool_url": "https://www.geckoterminal.com/eth/pools/0x8a3cced7cac6bd9116fb43158459ab31b6ad55cacb430533db072f92770cc1ca",
+      "risk_flags": [
+        "基础流动性阈值通过；未进行合约安全审计"
+      ],
+      "paper_only": true
+    },
+    {
+      "chain": "base",
+      "address": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+      "symbol": "xdp",
+      "name": "Doppler Finance",
+      "price_usd": 0.0111844729755677,
+      "volume_1h_usd": 95361.3943535377,
+      "liquidity_usd": 630572.0272,
+      "price_change_1h_pct": -2.445,
+      "buys_1h": 756,
+      "sells_1h": 851,
+      "market_cap_usd": 11184472.98,
+      "pool_address": "0x2df380544b88adb3ad0a94100dcc45fd705aae2d",
+      "pool_url": "https://www.geckoterminal.com/base/pools/0x2df380544b88adb3ad0a94100dcc45fd705aae2d",
+      "risk_flags": [
+        "基础流动性阈值通过；未进行合约安全审计"
+      ],
+      "paper_only": true
+    },
+    {
+      "chain": "solana",
+      "address": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "symbol": "JOB",
+      "name": "DogWifJob",
+      "price_usd": 0.00023379626882579402,
+      "volume_1h_usd": 74311.6444788736,
+      "liquidity_usd": 70004.5727,
+      "price_change_1h_pct": -17.371,
+      "buys_1h": 677,
+      "sells_1h": 690,
+      "market_cap_usd": 227741.312965815,
+      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "risk_flags": [
+        "基础流动性阈值通过；未进行合约安全审计"
+      ],
+      "paper_only": true
+    },
+    {
+      "chain": "robinhood",
+      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "name": "Pons",
+      "price_usd": 0.12523979070429,
+      "volume_1h_usd": 64738.8716033216,
+      "liquidity_usd": 399789.2557,
+      "price_change_1h_pct": -0.044,
+      "buys_1h": 153,
+      "sells_1h": 182,
+      "market_cap_usd": 83378173.4549089,
+      "pool_address": "0x51b6ca77deae9f17c1d89edfb301ae50053c57a5",
+      "pool_url": "https://www.geckoterminal.com/robinhood/pools/0x51b6ca77deae9f17c1d89edfb301ae50053c57a5",
+      "risk_flags": [
+        "基础流动性阈值通过；未进行合约安全审计"
+      ],
+      "paper_only": true
+    },
+    {
+      "chain": "solana",
+      "address": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
+      "symbol": "FlyTrader",
+      "name": "FlyTrader",
+      "price_usd": 0.00017588462178898788,
+      "volume_1h_usd": 39163.464448137,
+      "liquidity_usd": 30714.9806,
+      "price_change_1h_pct": -7.906,
+      "buys_1h": 488,
+      "sells_1h": 361,
+      "market_cap_usd": 172648.029518782,
+      "pool_address": "AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
+      "pool_url": "https://www.geckoterminal.com/solana/pools/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
+      "risk_flags": [
+        "新池（不足24小时）"
+      ],
+      "paper_only": true
+    },
+    {
+      "chain": "eth",
       "address": "0x835daf1c0971abaf92a437f1b914906dcc0d59bc",
       "symbol": "ASTERMAS",
       "name": "Asteroid Christmas",
-      "price_usd": 0.0101015308473143,
-      "volume_1h_usd": 37932.942615988,
-      "liquidity_usd": 250976.0108,
-      "price_change_1h_pct": -0.912,
-      "buys_1h": 54,
-      "sells_1h": 24,
-      "market_cap_usd": 10091377.7825148,
+      "price_usd": 0.0105113964811876,
+      "volume_1h_usd": 36577.7455446873,
+      "liquidity_usd": 259531.7457,
+      "price_change_1h_pct": 3.631,
+      "buys_1h": 57,
+      "sells_1h": 28,
+      "market_cap_usd": 10500831.4558062,
       "pool_address": "0x10e9e367a22dfd0271dadaf27006ebe3eb0209286136035ec0152bc94dd12598",
       "pool_url": "https://www.geckoterminal.com/eth/pools/0x10e9e367a22dfd0271dadaf27006ebe3eb0209286136035ec0152bc94dd12598",
       "risk_flags": [
@@ -307,94 +381,17 @@
       "address": "0x3759283d321367af504b5127a7cf9dc0fd6a7777",
       "symbol": "美绵绵",
       "name": "美绵绵",
-      "price_usd": 7.52288146740866e-05,
-      "volume_1h_usd": 27352.4225737992,
-      "liquidity_usd": 21172.7556,
-      "price_change_1h_pct": -41.557,
-      "buys_1h": 3978,
-      "sells_1h": 419,
-      "market_cap_usd": 73771.80793,
+      "price_usd": 5.93223335314682e-05,
+      "volume_1h_usd": 16280.8513109297,
+      "liquidity_usd": 19072.6116,
+      "price_change_1h_pct": 16.029,
+      "buys_1h": 4018,
+      "sells_1h": 252,
+      "market_cap_usd": 59322.33353,
       "pool_address": "0x48e293bdfc5ee2f82088b99afbfcc3db7768574f",
       "pool_url": "https://www.geckoterminal.com/bsc/pools/0x48e293bdfc5ee2f82088b99afbfcc3db7768574f",
       "risk_flags": [
         "新池（不足24小时）"
-      ],
-      "paper_only": true
-    },
-    {
-      "chain": "base",
-      "address": "0x2b11834ed1feaed4b4b3a86a6f571315e25a884d",
-      "symbol": "MOCA",
-      "name": "Moca",
-      "price_usd": 0.00493244215439811,
-      "volume_1h_usd": 987.6261895623,
-      "liquidity_usd": 126510.2513,
-      "price_change_1h_pct": 0.076,
-      "buys_1h": 23,
-      "sells_1h": 8,
-      "market_cap_usd": 24493204.4004447,
-      "pool_address": "0x225d996a33b1d058a09c44a14def30556fa40ec9",
-      "pool_url": "https://www.geckoterminal.com/base/pools/0x225d996a33b1d058a09c44a14def30556fa40ec9",
-      "risk_flags": [
-        "1小时成交量低于 $5,000"
-      ],
-      "paper_only": true
-    },
-    {
-      "chain": "solana",
-      "address": "5PuQRfBYybRqpJzT83vCyKngAQJyNziaQ7oC4Swxq4N1",
-      "symbol": "OBSD",
-      "name": "OBSDIAN",
-      "price_usd": 0.05903090801409266,
-      "volume_1h_usd": 690.3170726251,
-      "liquidity_usd": 6973.2115,
-      "price_change_1h_pct": 1.632,
-      "buys_1h": 18,
-      "sells_1h": 4,
-      "market_cap_usd": 177091.866716803,
-      "pool_address": "3Ds3xGxjyhMTwaBDz9jAkMzGqz5rjxyyYxd9iHFFrt9K",
-      "pool_url": "https://www.geckoterminal.com/solana/pools/3Ds3xGxjyhMTwaBDz9jAkMzGqz5rjxyyYxd9iHFFrt9K",
-      "risk_flags": [
-        "流动性低于 $10,000",
-        "1小时成交量低于 $5,000"
-      ],
-      "paper_only": true
-    },
-    {
-      "chain": "ink",
-      "address": "0x0606fc632ee812ba970af72f8489baaa443c4b98",
-      "symbol": "ANITA",
-      "name": "ANITA INK",
-      "price_usd": 0.00193597348576381,
-      "volume_1h_usd": 369.3123206881,
-      "liquidity_usd": 116440.8347,
-      "price_change_1h_pct": 1.337,
-      "buys_1h": 8,
-      "sells_1h": 10,
-      "market_cap_usd": 1935823.85410785,
-      "pool_address": "0x716ddc8df376488660e85eefda8df74f447c453a",
-      "pool_url": "https://www.geckoterminal.com/ink/pools/0x716ddc8df376488660e85eefda8df74f447c453a",
-      "risk_flags": [
-        "1小时成交量低于 $5,000"
-      ],
-      "paper_only": true
-    },
-    {
-      "chain": "arc",
-      "address": "0xa163d7624da3b5d9182c50eab5b8cd247ae861bb",
-      "symbol": "Minara",
-      "name": "Minara",
-      "price_usd": 2.42065930710631e-05,
-      "volume_1h_usd": 212.088273943,
-      "liquidity_usd": 15970.7153,
-      "price_change_1h_pct": -1.732,
-      "buys_1h": 2,
-      "sells_1h": 1,
-      "market_cap_usd": 24199.0673333246,
-      "pool_address": "0xd77a1efbc8d143b100cf2496ff970da0a616a6796886e6ba1f45e7d7e09bb150",
-      "pool_url": "https://www.geckoterminal.com/arc/pools/0xd77a1efbc8d143b100cf2496ff970da0a616a6796886e6ba1f45e7d7e09bb150",
-      "risk_flags": [
-        "1小时成交量低于 $5,000"
       ],
       "paper_only": true
     }
@@ -409,15 +406,15 @@
   },
   "logs": [
     {
-      "timestamp": "2026-12-26T14:08:05.199079+00:00",
-      "message": "免费多链扫描完成：GeckoTerminal 返回 20 个热门池，整理 20 个代币，覆盖 7 条链。"
+      "timestamp": "2026-12-26T14:39:26.540977+00:00",
+      "message": "免费多链扫描完成：GeckoTerminal 返回 20 个热门池，整理 20 个代币，覆盖 5 条链。"
     },
     {
-      "timestamp": "2026-12-26T14:08:05.199079+00:00",
+      "timestamp": "2026-12-26T14:39:26.540977+00:00",
       "message": "数据来自公开 DEX 行情；风险标签仅为流动性、成交量和新池提示，不是合约安全审计。"
     },
     {
-      "timestamp": "2026-12-26T14:08:05.199079+00:00",
+      "timestamp": "2026-12-26T14:39:26.540977+00:00",
       "message": "未连接钱包、未读取私钥、未调用 Swap；模拟交易仅在当前浏览器本地记录。"
     }
   ]
