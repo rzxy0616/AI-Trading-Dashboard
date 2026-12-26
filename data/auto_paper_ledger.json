@@ -1,32 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-26T09:25:08.318621+00:00",
+  "updated_at": "2026-12-26T10:00:20.801312+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.705318,
+    "cash": 49.605018,
     "realized_pnl": -0.294682,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": 0,
-    "equity": 49.705318
+    "unrealized_pnl": -0.0003,
+    "equity": 49.705018
   },
-  "positions": [],
-  "trades": [
+  "positions": [
     {
-      "timestamp": "2026-12-23T15:47:24.012263+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 0.130001186823862,
-      "quantity": 0.769223746668,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
+      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "chain": "bsc",
+      "address": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "symbol": "SKYAI",
+      "question": "SKYAI",
+      "quantity": 0.982425082612,
+      "entry_price": 0.101788932072217,
+      "current_price": 0.101788932072217,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-26T10:00:20.801312+00:00",
       "paper_only": true
-    },
+    }
+  ],
+  "trades": [
     {
       "timestamp": "2026-12-23T16:32:05.845087+00:00",
       "id": "base:0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
@@ -7263,11 +7264,25 @@
       "reason": "持仓超时 30 分钟",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T10:00:20.801312+00:00",
+      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "symbol": "SKYAI",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.101788932072217,
+      "quantity": 0.982425082612,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 538,
-    "buys": 1423,
+    "cycles": 539,
+    "buys": 1424,
     "sells": 1423,
     "skipped": 0
   },
@@ -7281,11 +7296,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-26T09:25:07.284096+00:00",
+  "source_timestamp": "2026-12-26T10:00:19.435273+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-26T09:25:08.318621+00:00",
-      "message": "自动模拟周期完成：持仓 0 个，累计买入 1423 次、卖出 1423 次。真实交易始终关闭。"
+      "timestamp": "2026-12-26T10:00:20.801312+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 1424 次、卖出 1423 次。真实交易始终关闭。"
     }
   ]
 }
