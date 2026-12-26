@@ -1,61 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-26T13:31:59.613881+00:00",
+  "updated_at": "2026-12-26T14:08:06.071493+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.620564,
-    "realized_pnl": -0.279136,
+    "cash": 49.622352,
+    "realized_pnl": -0.277348,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
     "unrealized_pnl": -0.0003,
-    "equity": 49.720564
+    "equity": 49.722352
   },
   "positions": [
     {
-      "id": "bsc:0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
-      "chain": "bsc",
-      "address": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
-      "symbol": "PIEVERSE",
-      "question": "Pieverse Token",
-      "quantity": 0.023297562157,
-      "entry_price": 4.29229458974723,
-      "current_price": 4.29229458974723,
+      "id": "base:0x9cb41fd9dc6891bae8187029461bfaadf6cc0c69",
+      "chain": "base",
+      "address": "0x9cb41fd9dc6891bae8187029461bfaadf6cc0c69",
+      "symbol": "noice",
+      "question": "noice",
+      "quantity": 5686.578305073898,
+      "entry_price": 1.75852673849183e-05,
+      "current_price": 1.75852673849183e-05,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-26T13:31:59.613881+00:00",
+      "opened_at": "2026-12-26T14:08:06.071493+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-23T18:00:21.636236+00:00",
-      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
-      "symbol": "NVDAc",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 137.602356578821,
-      "quantity": 0.00072673174,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-23T18:00:21.636236+00:00",
-      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-      "symbol": "ANT",
-      "chain": "robinhood",
-      "side": "PAPER_BUY",
-      "price": 151.57722912847,
-      "quantity": 0.000659729701,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-23T18:00:21.636236+00:00",
       "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
@@ -7277,12 +7249,41 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T14:08:06.071493+00:00",
+      "id": "bsc:0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+      "symbol": "PIEVERSE",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 4.39508243161792,
+      "quantity": 0.023297562157,
+      "notional": 0.102395,
+      "fee": 0.000307,
+      "realized_pnl": 0.001788,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T14:08:06.071493+00:00",
+      "id": "base:0x9cb41fd9dc6891bae8187029461bfaadf6cc0c69",
+      "symbol": "noice",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 1.75852673849183e-05,
+      "quantity": 5686.578305073898,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 545,
-    "buys": 1434,
-    "sells": 1433,
+    "cycles": 546,
+    "buys": 1435,
+    "sells": 1434,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7296,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-26T13:31:58.570226+00:00",
+  "source_timestamp": "2026-12-26T14:08:05.199079+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-26T13:31:59.613881+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 1434 次、卖出 1433 次。真实交易始终关闭。"
+      "timestamp": "2026-12-26T14:08:06.071493+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 1435 次、卖出 1434 次。真实交易始终关闭。"
     }
   ]
 }
