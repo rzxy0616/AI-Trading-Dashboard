@@ -1,91 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-26T11:36:16.885920+00:00",
+  "updated_at": "2026-12-26T12:08:06.228420+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.502348,
-    "realized_pnl": -0.297052,
+    "cash": 49.601368,
+    "realized_pnl": -0.298332,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -0.0006,
-    "equity": 49.702348
+    "unrealized_pnl": -0.0003,
+    "equity": 49.701368
   },
   "positions": [
     {
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "chain": "bsc",
-      "address": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "question": "SKYAI",
-      "quantity": 0.955346765752,
-      "entry_price": 0.104674034167321,
-      "current_price": 0.104674034167321,
+      "id": "eth:0xa37887c7b35e5ef39284e9e2cd905602a45dceb4",
+      "chain": "eth",
+      "address": "0xa37887c7b35e5ef39284e9e2cd905602a45dceb4",
+      "symbol": "PEPIUS",
+      "question": "Pepius Maximus",
+      "quantity": 11.477912707198,
+      "entry_price": 0.00871238547905032,
+      "current_price": 0.00871238547905032,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-26T11:36:16.885920+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
-      "chain": "base",
-      "address": "0xb20000000000000000000078ee7ce2fe4908108c",
-      "symbol": "NVDAc",
-      "question": "NVIDIA Corporation",
-      "quantity": 0.000707613395,
-      "entry_price": 141.320106076275,
-      "current_price": 141.320106076275,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-26T11:36:16.885920+00:00",
+      "opened_at": "2026-12-26T12:08:06.228420+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-23T16:32:05.845087+00:00",
-      "id": "eth:0x64f44194251a92e8649899e0567ad95bf9e3edf4",
-      "symbol": "FLOKIMAS",
-      "chain": "eth",
-      "side": "PAPER_BUY",
-      "price": 0.00823051335573339,
-      "quantity": 12.149910422093,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-23T17:21:43.390395+00:00",
-      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
-      "symbol": "GEN",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 0.0298242298402974,
-      "quantity": 3.191742314707,
-      "notional": 0.095191,
-      "fee": 0.000286,
-      "realized_pnl": -0.005395,
-      "reason": "止损 -3%",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-23T17:21:43.390395+00:00",
-      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
-      "symbol": "NVDAc",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 135.886402864203,
-      "quantity": 0.000735908802,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-23T17:21:43.390395+00:00",
       "id": "solana:A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -7292,12 +7234,56 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T12:08:06.228420+00:00",
+      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "symbol": "SKYAI",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 0.104590400976942,
+      "quantity": 0.955346765752,
+      "notional": 0.09992,
+      "fee": 0.0003,
+      "realized_pnl": -0.00068,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T12:08:06.228420+00:00",
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 141.320106076275,
+      "quantity": 0.000707613395,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T12:08:06.228420+00:00",
+      "id": "eth:0xa37887c7b35e5ef39284e9e2cd905602a45dceb4",
+      "symbol": "PEPIUS",
+      "chain": "eth",
+      "side": "PAPER_BUY",
+      "price": 0.00871238547905032,
+      "quantity": 11.477912707198,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 542,
-    "buys": 1428,
-    "sells": 1426,
+    "cycles": 543,
+    "buys": 1429,
+    "sells": 1428,
     "skipped": 0
   },
   "rules": {
@@ -7310,11 +7296,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-26T11:36:15.977507+00:00",
+  "source_timestamp": "2026-12-26T12:08:05.308870+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-26T11:36:16.885920+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 1428 次、卖出 1426 次。真实交易始终关闭。"
+      "timestamp": "2026-12-26T12:08:06.228420+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 1429 次、卖出 1428 次。真实交易始终关闭。"
     }
   ]
 }
