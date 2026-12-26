@@ -1,121 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-26T14:39:27.641888+00:00",
+  "updated_at": "2026-12-26T15:11:59.537673+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.417609,
-    "realized_pnl": -0.281491,
+    "cash": 49.59153,
+    "realized_pnl": -0.30817,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -0.0009,
-    "equity": 49.717609
+    "unrealized_pnl": -0.0003,
+    "equity": 49.69153
   },
   "positions": [
     {
-      "id": "bsc:0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
-      "chain": "bsc",
-      "address": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
-      "symbol": "PIEVERSE",
-      "question": "Pieverse Token",
-      "quantity": 0.023077238504,
-      "entry_price": 4.33327410386005,
-      "current_price": 4.33327410386005,
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "chain": "robinhood",
+      "address": "0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "question": "Pons",
+      "quantity": 0.789767535171,
+      "entry_price": 0.126619537454594,
+      "current_price": 0.126619537454594,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-26T14:39:27.641888+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
-      "chain": "bsc",
-      "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
-      "symbol": "FIGHT",
-      "question": "FIGHT",
-      "quantity": 4.566328207228,
-      "entry_price": 0.0218994332999788,
-      "current_price": 0.0218994332999788,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-26T14:39:27.641888+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "eth:0x835daf1c0971abaf92a437f1b914906dcc0d59bc",
-      "chain": "eth",
-      "address": "0x835daf1c0971abaf92a437f1b914906dcc0d59bc",
-      "symbol": "ASTERMAS",
-      "question": "Asteroid Christmas",
-      "quantity": 9.513483786761,
-      "entry_price": 0.0105113964811876,
-      "current_price": 0.0105113964811876,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-26T14:39:27.641888+00:00",
+      "opened_at": "2026-12-26T15:11:59.537673+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-23T18:47:32.891932+00:00",
-      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
-      "symbol": "NVDAc",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 137.602356578821,
-      "quantity": 0.00072673174,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-23T18:47:32.891932+00:00",
-      "id": "robinhood:0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-      "symbol": "ANT",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 151.656155575267,
-      "quantity": 0.000659729701,
-      "notional": 0.100052,
-      "fee": 0.0003,
-      "realized_pnl": -0.000548,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-23T18:47:32.891932+00:00",
-      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
-      "symbol": "PONS",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 0.132448590509368,
-      "quantity": 0.755009922079,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-23T18:47:32.891932+00:00",
-      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "symbol": "CASHCAT",
-      "chain": "robinhood",
-      "side": "PAPER_SELL",
-      "price": 0.0448656119423191,
-      "quantity": 2.225326455876,
-      "notional": 0.099841,
-      "fee": 0.0003,
-      "realized_pnl": -0.000759,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-23T18:47:32.891932+00:00",
       "id": "base:0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2",
@@ -7306,12 +7218,71 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T15:11:59.537673+00:00",
+      "id": "bsc:0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+      "symbol": "PIEVERSE",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 4.33327410386005,
+      "quantity": 0.023077238504,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T15:11:59.537673+00:00",
+      "id": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "symbol": "FIGHT",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 0.0215647256949012,
+      "quantity": 4.566328207228,
+      "notional": 0.098472,
+      "fee": 0.000295,
+      "realized_pnl": -0.002123,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T15:11:59.537673+00:00",
+      "id": "eth:0x835daf1c0971abaf92a437f1b914906dcc0d59bc",
+      "symbol": "ASTERMAS",
+      "chain": "eth",
+      "side": "PAPER_SELL",
+      "price": 0.00804896849244789,
+      "quantity": 9.513483786761,
+      "notional": 0.076574,
+      "fee": 0.00023,
+      "realized_pnl": -0.023956,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-26T15:11:59.537673+00:00",
+      "id": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+      "symbol": "PONS",
+      "chain": "robinhood",
+      "side": "PAPER_BUY",
+      "price": 0.126619537454594,
+      "quantity": 0.789767535171,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 547,
-    "buys": 1438,
-    "sells": 1435,
+    "cycles": 548,
+    "buys": 1439,
+    "sells": 1438,
     "skipped": 0
   },
   "rules": {
@@ -7324,11 +7295,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-26T14:39:26.540977+00:00",
+  "source_timestamp": "2026-12-26T15:11:58.362454+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-26T14:39:27.641888+00:00",
-      "message": "自动模拟周期完成：持仓 3 个，累计买入 1438 次、卖出 1435 次。真实交易始终关闭。"
+      "timestamp": "2026-12-26T15:11:59.537673+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 1439 次、卖出 1438 次。真实交易始终关闭。"
     }
   ]
 }
