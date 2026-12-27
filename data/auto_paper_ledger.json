@@ -1,77 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-27T22:45:52.606334+00:00",
+  "updated_at": "2026-12-27T23:15:13.840740+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.401541,
-    "realized_pnl": -0.397859,
+    "cash": 49.618493,
+    "realized_pnl": -0.381507,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -0.0006,
-    "equity": 49.601541
+    "unrealized_pnl": 0,
+    "equity": 49.618493
   },
-  "positions": [
-    {
-      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
-      "chain": "base",
-      "address": "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
-      "symbol": "GEN",
-      "question": "GenLayer",
-      "quantity": 4.037698070595,
-      "entry_price": 0.0247665868649941,
-      "current_price": 0.0247665868649941,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-27T22:45:52.606334+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "solana:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
-      "chain": "solana",
-      "address": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
-      "symbol": "RUSH",
-      "question": "Sat Rush",
-      "quantity": 0.001215990583,
-      "entry_price": 82.23747899286792,
-      "current_price": 82.23747899286792,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-27T22:45:52.606334+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-25T03:15:13.371727+00:00",
-      "id": "eth:0x5991d1fa9c817f65cd92eb0dca1093cdc7c30c50",
-      "symbol": "SKYNET",
-      "chain": "eth",
-      "side": "PAPER_SELL",
-      "price": 0.00737006859635561,
-      "quantity": 11.336632625502,
-      "notional": 0.083552,
-      "fee": 0.000251,
-      "realized_pnl": -0.016999,
-      "reason": "止损 -3%",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-25T03:15:13.371727+00:00",
-      "id": "eth:0xa37887c7b35e5ef39284e9e2cd905602a45dceb4",
-      "symbol": "PEPIUS",
-      "chain": "eth",
-      "side": "PAPER_SELL",
-      "price": 0.00318430253468994,
-      "quantity": 25.830084600408,
-      "notional": 0.082251,
-      "fee": 0.000247,
-      "realized_pnl": -0.018296,
-      "reason": "止损 -3%",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-25T04:59:23.024447+00:00",
       "id": "base:0x853a7c99227499dba9db8c3a02aa691afdebf841",
@@ -7291,12 +7232,42 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T23:15:13.840740+00:00",
+      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
+      "symbol": "GEN",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.0240235207008219,
+      "quantity": 4.037698070595,
+      "notional": 0.097,
+      "fee": 0.000291,
+      "realized_pnl": -0.003591,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T23:15:13.840740+00:00",
+      "id": "solana:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
+      "symbol": "RUSH",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 99.18219449184441,
+      "quantity": 0.001215990583,
+      "notional": 0.120605,
+      "fee": 0.000362,
+      "realized_pnl": 0.019943,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 600,
+    "cycles": 601,
     "buys": 1554,
-    "sells": 1552,
+    "sells": 1554,
     "skipped": 0
   },
   "rules": {
@@ -7309,11 +7280,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-27T22:45:51.520824+00:00",
+  "source_timestamp": "2026-12-27T23:15:12.798410+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-27T22:45:52.606334+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 1554 次、卖出 1552 次。真实交易始终关闭。"
+      "timestamp": "2026-12-27T23:15:13.840740+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 1554 次、卖出 1554 次。真实交易始终关闭。"
     }
   ]
 }
