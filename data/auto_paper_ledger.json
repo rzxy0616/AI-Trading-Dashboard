@@ -1,103 +1,47 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-27T21:39:17.911078+00:00",
+  "updated_at": "2026-12-27T22:12:15.104279+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.400718,
-    "realized_pnl": -0.398682,
+    "cash": 49.402871,
+    "realized_pnl": -0.396529,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
     "unrealized_pnl": -0.0006,
-    "equity": 49.600718
+    "equity": 49.602871
   },
   "positions": [
     {
-      "id": "base:0xb200000000000000000000397293cb8cda9a10c5",
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
       "chain": "base",
-      "address": "0xb200000000000000000000397293cb8cda9a10c5",
-      "symbol": "SNDKc",
-      "question": "Sandisk Corporation",
-      "quantity": 0.000141278779,
-      "entry_price": 707.820389107631,
-      "current_price": 707.820389107631,
+      "address": "0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "question": "NVIDIA Corporation",
+      "quantity": 0.000695483039,
+      "entry_price": 143.784958561236,
+      "current_price": 143.784958561236,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-27T21:39:17.911078+00:00",
+      "opened_at": "2026-12-27T22:12:15.104279+00:00",
       "paper_only": true
     },
     {
-      "id": "solana:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
+      "id": "solana:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
       "chain": "solana",
-      "address": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
-      "symbol": "RUSH",
-      "question": "Sat Rush",
-      "quantity": 0.001288103319,
-      "entry_price": 77.6335240318935,
-      "current_price": 77.6335240318935,
+      "address": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+      "symbol": "SKYNET",
+      "question": "Skynet",
+      "quantity": 23.26298748732,
+      "entry_price": 0.004298674022608036,
+      "current_price": 0.004298674022608036,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-27T21:39:17.911078+00:00",
+      "opened_at": "2026-12-27T22:12:15.104279+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-25T02:24:36.476658+00:00",
-      "id": "eth:0xb850c561552f3fddbbad818d21350d37a01c3741",
-      "symbol": "Pepemas",
-      "chain": "eth",
-      "side": "PAPER_BUY",
-      "price": 0.0103247847677259,
-      "quantity": 9.685431924217,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-25T02:24:36.476658+00:00",
-      "id": "base:0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083",
-      "symbol": "DRV",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.344367276088867,
-      "quantity": 0.290387638267,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-25T02:24:36.476658+00:00",
-      "id": "eth:0x5991d1fa9c817f65cd92eb0dca1093cdc7c30c50",
-      "symbol": "SKYNET",
-      "chain": "eth",
-      "side": "PAPER_BUY",
-      "price": 0.00882096150624537,
-      "quantity": 11.336632625502,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-25T02:24:36.476658+00:00",
-      "id": "eth:0xa37887c7b35e5ef39284e9e2cd905602a45dceb4",
-      "symbol": "PEPIUS",
-      "chain": "eth",
-      "side": "PAPER_BUY",
-      "price": 0.00387145460601473,
-      "quantity": 25.830084600408,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-25T03:15:13.371727+00:00",
       "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
@@ -7291,12 +7235,70 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T22:12:15.104279+00:00",
+      "id": "base:0xb200000000000000000000397293cb8cda9a10c5",
+      "symbol": "SNDKc",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 711.45308465273,
+      "quantity": 0.000141278779,
+      "notional": 0.100513,
+      "fee": 0.000302,
+      "realized_pnl": -8.9e-05,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T22:12:15.104279+00:00",
+      "id": "solana:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
+      "symbol": "RUSH",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 79.84712775072879,
+      "quantity": 0.001288103319,
+      "notional": 0.102851,
+      "fee": 0.000309,
+      "realized_pnl": 0.002242,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T22:12:15.104279+00:00",
+      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
+      "symbol": "NVDAc",
+      "chain": "base",
+      "side": "PAPER_BUY",
+      "price": 143.784958561236,
+      "quantity": 0.000695483039,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T22:12:15.104279+00:00",
+      "id": "solana:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+      "symbol": "SKYNET",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.004298674022608036,
+      "quantity": 23.26298748732,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 598,
-    "buys": 1550,
-    "sells": 1548,
+    "cycles": 599,
+    "buys": 1552,
+    "sells": 1550,
     "skipped": 0
   },
   "rules": {
@@ -7309,11 +7311,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-27T21:39:17.098391+00:00",
+  "source_timestamp": "2026-12-27T22:12:13.993487+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-27T21:39:17.911078+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 1550 次、卖出 1548 次。真实交易始终关闭。"
+      "timestamp": "2026-12-27T22:12:15.104279+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 1552 次、卖出 1550 次。真实交易始终关闭。"
     }
   ]
 }
