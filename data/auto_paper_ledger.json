@@ -1,15 +1,15 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-27T16:45:13.929735+00:00",
+  "updated_at": "2026-12-27T17:14:54.744309+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.514406,
+    "cash": 49.414106,
     "realized_pnl": -0.385294,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.614406
+    "unrealized_pnl": -0.00338,
+    "equity": 49.611326
   },
   "positions": [
     {
@@ -20,29 +20,28 @@
       "question": "just buy $1 worth of this coin",
       "quantity": 73.059696648084,
       "entry_price": 0.0013687437066934884,
-      "current_price": 0.0013687437066934884,
+      "current_price": 0.0013306897909217898,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.00308,
+      "opened_at": "2026-12-27T16:45:13.929735+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "chain": "bsc",
+      "address": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "symbol": "SKYAI",
+      "question": "SKYAI",
+      "quantity": 0.971584216762,
+      "entry_price": 0.102924685554562,
+      "current_price": 0.102924685554562,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-27T16:45:13.929735+00:00",
+      "opened_at": "2026-12-27T17:14:54.744309+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-24T21:57:50.468607+00:00",
-      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
-      "symbol": "NVDAc",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 141.767412050783,
-      "quantity": 0.000706666952,
-      "notional": 0.100182,
-      "fee": 0.000301,
-      "realized_pnl": -0.000419,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-24T21:57:50.468607+00:00",
       "id": "solana:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
@@ -7277,11 +7276,25 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T17:14:54.744309+00:00",
+      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "symbol": "SKYAI",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.102924685554562,
+      "quantity": 0.971584216762,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 589,
-    "buys": 1536,
+    "cycles": 590,
+    "buys": 1537,
     "sells": 1535,
     "skipped": 0
   },
@@ -7295,11 +7308,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-27T16:45:12.856730+00:00",
+  "source_timestamp": "2026-12-27T17:14:53.548188+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-27T16:45:13.929735+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 1536 次、卖出 1535 次。真实交易始终关闭。"
+      "timestamp": "2026-12-27T17:14:54.744309+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 1537 次、卖出 1535 次。真实交易始终关闭。"
     }
   ]
 }
