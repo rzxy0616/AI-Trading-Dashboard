@@ -1,133 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-27T12:27:50.372070+00:00",
+  "updated_at": "2026-12-27T13:22:20.405013+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.221124,
-    "realized_pnl": -0.377676,
+    "cash": 49.625618,
+    "realized_pnl": -0.374382,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -0.0012,
-    "equity": 49.621124
+    "unrealized_pnl": 0,
+    "equity": 49.625618
   },
-  "positions": [
-    {
-      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
-      "chain": "base",
-      "address": "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
-      "symbol": "GEN",
-      "question": "GenLayer",
-      "quantity": 4.309766186254,
-      "entry_price": 0.0232031148972629,
-      "current_price": 0.0232031148972629,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-27T12:27:50.372070+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "bsc:0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
-      "chain": "bsc",
-      "address": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
-      "symbol": "FXIon",
-      "question": "iShares China Large-Cap ETF (Ondo Tokenized)",
-      "quantity": 0.003081816646,
-      "entry_price": 32.4483937560869,
-      "current_price": 32.4483937560869,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-27T12:27:50.372070+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "bsc:0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
-      "chain": "bsc",
-      "address": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
-      "symbol": "FXIon",
-      "question": "iShares China Large-Cap ETF (Ondo Tokenized)",
-      "quantity": 0.003072534342,
-      "entry_price": 32.5464222232634,
-      "current_price": 32.5464222232634,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-27T12:27:50.372070+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "solana:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
-      "chain": "solana",
-      "address": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
-      "symbol": "$1",
-      "question": "just buy $1 worth of this coin",
-      "quantity": 73.352841738375,
-      "entry_price": 0.0013632737005154754,
-      "current_price": 0.0013632737005154754,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-27T12:27:50.372070+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-24T15:18:39.394965+00:00",
-      "id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
-      "symbol": "RATS",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 2.1087426966515e-09,
-      "quantity": 47421622.447722666,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-24T15:18:39.394965+00:00",
-      "id": "base:0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2",
-      "symbol": "DRB",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.000111878479487574,
-      "quantity": 893.826949186476,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-24T16:06:20.640745+00:00",
-      "id": "base:0xb20000000000000000000078ee7ce2fe4908108c",
-      "symbol": "NVDAc",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 144.354891153283,
-      "quantity": 0.000692737178,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-24T16:06:20.640745+00:00",
-      "id": "base:0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083",
-      "symbol": "DRV",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 0.327030936412259,
-      "quantity": 0.305781468558,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-24T16:06:20.640745+00:00",
       "id": "robinhood:0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
@@ -7319,12 +7204,72 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T13:22:20.405013+00:00",
+      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
+      "symbol": "GEN",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.0230654547292617,
+      "quantity": 4.309766186254,
+      "notional": 0.099407,
+      "fee": 0.000298,
+      "realized_pnl": -0.001191,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T13:22:20.405013+00:00",
+      "id": "bsc:0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+      "symbol": "FXIon",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 32.4483937560869,
+      "quantity": 0.003081816646,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T13:22:20.405013+00:00",
+      "id": "bsc:0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+      "symbol": "FXIon",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 32.5464222232634,
+      "quantity": 0.003072534342,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T13:22:20.405013+00:00",
+      "id": "solana:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
+      "symbol": "$1",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.0014492079239744663,
+      "quantity": 73.352841738375,
+      "notional": 0.106304,
+      "fee": 0.000319,
+      "realized_pnl": 0.005685,
+      "reason": "净利润为正，自动止盈",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 582,
+    "cycles": 583,
     "buys": 1521,
-    "sells": 1517,
+    "sells": 1521,
     "skipped": 0
   },
   "rules": {
@@ -7337,11 +7282,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-27T12:27:49.425212+00:00",
+  "source_timestamp": "2026-12-27T13:22:19.142251+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-27T12:27:50.372070+00:00",
-      "message": "自动模拟周期完成：持仓 4 个，累计买入 1521 次、卖出 1517 次。真实交易始终关闭。"
+      "timestamp": "2026-12-27T13:22:20.405013+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 1521 次、卖出 1521 次。真实交易始终关闭。"
     }
   ]
 }
