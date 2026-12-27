@@ -1,61 +1,61 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-27T01:55:10.819344+00:00",
+  "updated_at": "2026-12-27T02:37:43.325076+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.631474,
+    "cash": 49.330574,
     "realized_pnl": -0.368526,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": 0,
-    "equity": 49.631474
+    "unrealized_pnl": -0.0009,
+    "equity": 49.630574
   },
-  "positions": [],
+  "positions": [
+    {
+      "id": "ink:0xcf010ba185fd6ee6027b141e2c32614d673f8258",
+      "chain": "ink",
+      "address": "0xcf010ba185fd6ee6027b141e2c32614d673f8258",
+      "symbol": "HKT",
+      "question": "HOOKIT",
+      "quantity": 13.090286793308,
+      "entry_price": 0.00763925203312736,
+      "current_price": 0.00763925203312736,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-27T02:37:43.325076+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "solana:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
+      "chain": "solana",
+      "address": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
+      "symbol": "$1",
+      "question": "just buy $1 worth of this coin",
+      "quantity": 61.228253890782,
+      "entry_price": 0.0016332329218203443,
+      "current_price": 0.0016332329218203443,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-27T02:37:43.325076+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "solana:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+      "chain": "solana",
+      "address": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+      "symbol": "TAPP",
+      "question": "tapp",
+      "quantity": 199.730809359448,
+      "entry_price": 0.0005006738836171925,
+      "current_price": 0.0005006738836171925,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-27T02:37:43.325076+00:00",
+      "paper_only": true
+    }
+  ],
   "trades": [
-    {
-      "timestamp": "2026-12-24T03:21:05.961680+00:00",
-      "id": "bsc:0xce24439f2d9c6a2289f741120fe202248b666666",
-      "symbol": "U",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.99764362935496,
-      "quantity": 0.100236193624,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-24T04:14:50.503141+00:00",
-      "id": "bsc:0xce24439f2d9c6a2289f741120fe202248b666666",
-      "symbol": "U",
-      "chain": "bsc",
-      "side": "PAPER_SELL",
-      "price": 1.0008257847598,
-      "quantity": 0.100236193624,
-      "notional": 0.100319,
-      "fee": 0.000301,
-      "realized_pnl": -0.000282,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-24T04:14:50.503141+00:00",
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 0.103270143801857,
-      "quantity": 0.968334083003,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-24T04:14:50.503141+00:00",
       "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
@@ -7262,11 +7262,53 @@
       "reason": "持仓超时 30 分钟",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T02:37:43.325076+00:00",
+      "id": "ink:0xcf010ba185fd6ee6027b141e2c32614d673f8258",
+      "symbol": "HKT",
+      "chain": "ink",
+      "side": "PAPER_BUY",
+      "price": 0.00763925203312736,
+      "quantity": 13.090286793308,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T02:37:43.325076+00:00",
+      "id": "solana:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
+      "symbol": "$1",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.0016332329218203443,
+      "quantity": 61.228253890782,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T02:37:43.325076+00:00",
+      "id": "solana:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+      "symbol": "TAPP",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.0005006738836171925,
+      "quantity": 199.730809359448,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 567,
-    "buys": 1482,
+    "cycles": 568,
+    "buys": 1485,
     "sells": 1482,
     "skipped": 0
   },
@@ -7280,11 +7322,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-27T01:55:09.869491+00:00",
+  "source_timestamp": "2026-12-27T02:37:42.171758+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-27T01:55:10.819344+00:00",
-      "message": "自动模拟周期完成：持仓 0 个，累计买入 1482 次、卖出 1482 次。真实交易始终关闭。"
+      "timestamp": "2026-12-27T02:37:43.325076+00:00",
+      "message": "自动模拟周期完成：持仓 3 个，累计买入 1485 次、卖出 1482 次。真实交易始终关闭。"
     }
   ]
 }
