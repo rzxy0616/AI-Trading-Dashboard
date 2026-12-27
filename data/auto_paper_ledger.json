@@ -1,89 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-26T23:40:07.032963+00:00",
+  "updated_at": "2026-12-27T00:07:17.369725+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.434018,
-    "realized_pnl": -0.365382,
+    "cash": 49.533673,
+    "realized_pnl": -0.366027,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -4.3e-05,
-    "equity": 49.634575
+    "unrealized_pnl": -0.0003,
+    "equity": 49.633673
   },
   "positions": [
     {
-      "id": "solana:6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-      "chain": "solana",
-      "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-      "symbol": "TRUMP",
-      "question": "OFFICIAL TRUMP",
-      "quantity": 0.13364403956,
-      "entry_price": 0.7482563407191182,
-      "current_price": 0.7524239899347204,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": 0.000257,
-      "opened_at": "2026-12-26T23:11:13.380127+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "chain": "robinhood",
-      "address": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
-      "symbol": "CASHCAT",
-      "question": "Cash Cat",
-      "quantity": 2.108157747823,
-      "entry_price": 0.0474347804870242,
-      "current_price": 0.0474347804870242,
+      "id": "bsc:0x7fd94b91dc084ff75e63e373578c9312107eb64b",
+      "chain": "bsc",
+      "address": "0x7fd94b91dc084ff75e63e373578c9312107eb64b",
+      "symbol": "CrabAI",
+      "question": "Claude Crab",
+      "quantity": 35.243017201929,
+      "entry_price": 0.00283744151152092,
+      "current_price": 0.00283744151152092,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-26T23:11:13.380127+00:00",
+      "opened_at": "2026-12-27T00:07:17.369725+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-24T01:42:27.898003+00:00",
-      "id": "base:0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
-      "symbol": "O",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.198026281417759,
-      "quantity": 0.504983476355,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-24T01:42:27.898003+00:00",
-      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "symbol": "SOLC",
-      "chain": "solana",
-      "side": "PAPER_BUY",
-      "price": 0.002985264947864372,
-      "quantity": 33.497864258762,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-24T01:42:27.898003+00:00",
-      "id": "solana:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
-      "symbol": "Qavvi",
-      "chain": "solana",
-      "side": "PAPER_BUY",
-      "price": 0.0005254678816105476,
-      "quantity": 190.306588660571,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-24T02:29:36.953453+00:00",
       "id": "base:0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
@@ -7290,12 +7234,56 @@
       "reason": "持仓超时 30 分钟",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T00:07:17.369725+00:00",
+      "id": "solana:6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "symbol": "TRUMP",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.7524239899347204,
+      "quantity": 0.13364403956,
+      "notional": 0.100557,
+      "fee": 0.000302,
+      "realized_pnl": -4.5e-05,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T00:07:17.369725+00:00",
+      "id": "robinhood:0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "symbol": "CASHCAT",
+      "chain": "robinhood",
+      "side": "PAPER_SELL",
+      "price": 0.0474347804870242,
+      "quantity": 2.108157747823,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T00:07:17.369725+00:00",
+      "id": "bsc:0x7fd94b91dc084ff75e63e373578c9312107eb64b",
+      "symbol": "CrabAI",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.00283744151152092,
+      "quantity": 35.243017201929,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 564,
-    "buys": 1476,
-    "sells": 1474,
+    "cycles": 565,
+    "buys": 1477,
+    "sells": 1476,
     "skipped": 0
   },
   "rules": {
@@ -7308,11 +7296,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-26T23:40:05.898982+00:00",
+  "source_timestamp": "2026-12-27T00:07:16.074129+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-26T23:40:07.032963+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 1476 次、卖出 1474 次。真实交易始终关闭。"
+      "timestamp": "2026-12-27T00:07:17.369725+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 1477 次、卖出 1476 次。真实交易始终关闭。"
     }
   ]
 }
