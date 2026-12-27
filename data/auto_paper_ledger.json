@@ -1,32 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-27T23:15:13.840740+00:00",
+  "updated_at": "2026-12-27T23:45:51.289258+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.618493,
+    "cash": 49.518193,
     "realized_pnl": -0.381507,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": 0,
-    "equity": 49.618493
+    "unrealized_pnl": -0.0003,
+    "equity": 49.618193
   },
-  "positions": [],
-  "trades": [
+  "positions": [
     {
-      "timestamp": "2026-12-25T04:59:23.024447+00:00",
-      "id": "base:0x853a7c99227499dba9db8c3a02aa691afdebf841",
-      "symbol": "PLAY",
-      "chain": "base",
-      "side": "PAPER_BUY",
-      "price": 0.00677815851665408,
-      "quantity": 14.75326960181,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
+      "id": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "chain": "bsc",
+      "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "symbol": "FIGHT",
+      "question": "FIGHT",
+      "quantity": 5.103681271042,
+      "entry_price": 0.0195937000547809,
+      "current_price": 0.0195937000547809,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-27T23:45:51.289258+00:00",
       "paper_only": true
-    },
+    }
+  ],
+  "trades": [
     {
       "timestamp": "2026-12-25T04:59:23.024447+00:00",
       "id": "solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
@@ -7262,11 +7263,25 @@
       "reason": "净利润为正，自动止盈",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T23:45:51.289258+00:00",
+      "id": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "symbol": "FIGHT",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.0195937000547809,
+      "quantity": 5.103681271042,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 601,
-    "buys": 1554,
+    "cycles": 602,
+    "buys": 1555,
     "sells": 1554,
     "skipped": 0
   },
@@ -7280,11 +7295,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-27T23:15:12.798410+00:00",
+  "source_timestamp": "2026-12-27T23:45:50.490596+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-27T23:15:13.840740+00:00",
-      "message": "自动模拟周期完成：持仓 0 个，累计买入 1554 次、卖出 1554 次。真实交易始终关闭。"
+      "timestamp": "2026-12-27T23:45:51.289258+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 1555 次、卖出 1554 次。真实交易始终关闭。"
     }
   ]
 }
