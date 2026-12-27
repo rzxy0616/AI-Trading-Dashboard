@@ -1,105 +1,18 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-27T15:06:27.345304+00:00",
+  "updated_at": "2026-12-27T15:37:36.165932+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.326136,
-    "realized_pnl": -0.372964,
+    "cash": 49.620159,
+    "realized_pnl": -0.379841,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -0.0009,
-    "equity": 49.626136
+    "unrealized_pnl": 0,
+    "equity": 49.620159
   },
-  "positions": [
-    {
-      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
-      "chain": "base",
-      "address": "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
-      "symbol": "GEN",
-      "question": "GenLayer",
-      "quantity": 3.94652877356,
-      "entry_price": 0.025338723150827,
-      "current_price": 0.025338723150827,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-27T15:06:27.345304+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "base:0xb33ff54b9f7242ef1593d2c9bcd8f9df46c77935",
-      "chain": "base",
-      "address": "0xb33ff54b9f7242ef1593d2c9bcd8f9df46c77935",
-      "symbol": "FAI",
-      "question": "FAI",
-      "quantity": 72.134649558359,
-      "entry_price": 0.0013862963307127,
-      "current_price": 0.0013862963307127,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-27T15:06:27.345304+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "solana:AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
-      "chain": "solana",
-      "address": "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
-      "symbol": "INFR",
-      "question": "Inferon AI",
-      "quantity": 747.516669291102,
-      "entry_price": 0.00013377628099562483,
-      "current_price": 0.00013377628099562483,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-27T15:06:27.345304+00:00",
-      "paper_only": true
-    }
-  ],
+  "positions": [],
   "trades": [
-    {
-      "timestamp": "2026-12-24T18:06:48.462942+00:00",
-      "id": "solana:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
-      "symbol": "PINO",
-      "chain": "solana",
-      "side": "PAPER_BUY",
-      "price": 0.001894859621618967,
-      "quantity": 52.774357983606,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-24T18:51:39.126628+00:00",
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "chain": "bsc",
-      "side": "PAPER_SELL",
-      "price": 0.0809526636725233,
-      "quantity": 1.182852617558,
-      "notional": 0.095755,
-      "fee": 0.000287,
-      "realized_pnl": -0.004832,
-      "reason": "止损 -3%",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-24T18:51:39.126628+00:00",
-      "id": "solana:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
-      "symbol": "PINO",
-      "chain": "solana",
-      "side": "PAPER_SELL",
-      "price": 0.001894859621618967,
-      "quantity": 52.774357983606,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "realized_pnl": -0.0006,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-24T20:10:56.849295+00:00",
       "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
@@ -7304,12 +7217,57 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T15:37:36.165932+00:00",
+      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
+      "symbol": "GEN",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.0251659814573585,
+      "quantity": 3.94652877356,
+      "notional": 0.099318,
+      "fee": 0.000298,
+      "realized_pnl": -0.00128,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T15:37:36.165932+00:00",
+      "id": "base:0xb33ff54b9f7242ef1593d2c9bcd8f9df46c77935",
+      "symbol": "FAI",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.00132516586714477,
+      "quantity": 72.134649558359,
+      "notional": 0.09559,
+      "fee": 0.000287,
+      "realized_pnl": -0.004997,
+      "reason": "止损 -3%",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-27T15:37:36.165932+00:00",
+      "id": "solana:AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech",
+      "symbol": "INFR",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.00013377628099562483,
+      "quantity": 747.516669291102,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 586,
+    "cycles": 587,
     "buys": 1531,
-    "sells": 1528,
+    "sells": 1531,
     "skipped": 0
   },
   "rules": {
@@ -7322,11 +7280,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-27T15:06:26.156617+00:00",
+  "source_timestamp": "2026-12-27T15:37:35.056357+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-27T15:06:27.345304+00:00",
-      "message": "自动模拟周期完成：持仓 3 个，累计买入 1531 次、卖出 1528 次。真实交易始终关闭。"
+      "timestamp": "2026-12-27T15:37:36.165932+00:00",
+      "message": "自动模拟周期完成：持仓 0 个，累计买入 1531 次、卖出 1531 次。真实交易始终关闭。"
     }
   ]
 }
