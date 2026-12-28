@@ -1,19 +1,19 @@
 {
   "mode": "PAPER_ONLY_NO_ORDER_EXECUTION",
-  "timestamp": "2026-12-28T11:51:31.389779+00:00",
+  "timestamp": "2026-12-28T21:43:29.248531+00:00",
   "markets_received": 100,
   "binary_outcomes_normalized": 116,
   "markets": [
     {
       "question": "Will the U.S. invade Cuba in 2026?",
       "outcome": "Yes",
-      "market_price": 0.077,
-      "volume_24h": 1560098.67,
-      "liquidity": 173699.39,
+      "market_price": 0.056,
+      "volume_24h": 2294241.45,
+      "liquidity": 243353.47,
       "spread": 0.002,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "1107878",
-      "implied_probability_pct": 7.7,
+      "implied_probability_pct": 5.6,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -27,93 +27,13 @@
     {
       "question": "Will the U.S. invade Cuba in 2026?",
       "outcome": "No",
-      "market_price": 0.923,
-      "volume_24h": 1560098.67,
-      "liquidity": 173699.39,
+      "market_price": 0.944,
+      "volume_24h": 2294241.45,
+      "liquidity": 243353.47,
       "spread": 0.002,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "1107878",
-      "implied_probability_pct": 92.3,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel military action against Lebanon on December 29?",
-      "outcome": "Yes",
-      "market_price": 0.43,
-      "volume_24h": 691314.39,
-      "liquidity": 3908.49,
-      "spread": 0.06,
-      "end_date": "2026-12-30T04:59:00Z",
-      "market_id": "7492171",
-      "implied_probability_pct": 43.0,
-      "liquidity_tier": "低",
-      "risk_flags": [
-        "买卖价差偏大"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel military action against Lebanon on December 29?",
-      "outcome": "No",
-      "market_price": 0.57,
-      "volume_24h": 691314.39,
-      "liquidity": 3908.49,
-      "spread": 0.06,
-      "end_date": "2026-12-30T04:59:00Z",
-      "market_id": "7492171",
-      "implied_probability_pct": 57.0,
-      "liquidity_tier": "低",
-      "risk_flags": [
-        "买卖价差偏大"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "outcome": "Yes",
-      "market_price": 0.875,
-      "volume_24h": 537813.34,
-      "liquidity": 639235.25,
-      "spread": 0.01,
-      "end_date": "2027-01-28T04:59:00Z",
-      "market_id": "3215013",
-      "implied_probability_pct": 87.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "outcome": "No",
-      "market_price": 0.125,
-      "volume_24h": 537813.34,
-      "liquidity": 639235.25,
-      "spread": 0.01,
-      "end_date": "2027-01-28T04:59:00Z",
-      "market_id": "3215013",
-      "implied_probability_pct": 12.5,
+      "implied_probability_pct": 94.4,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -127,13 +47,13 @@
     {
       "question": "Cuban regime falls by December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.0185,
-      "volume_24h": 512573.25,
-      "liquidity": 186085.11,
-      "spread": 0.001,
+      "market_price": 0.0195,
+      "volume_24h": 780966.86,
+      "liquidity": 235677.99,
+      "spread": 0.003,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "1553591",
-      "implied_probability_pct": 1.85,
+      "implied_probability_pct": 1.95,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -147,13 +67,13 @@
     {
       "question": "Cuban regime falls by December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.9815,
-      "volume_24h": 512573.25,
-      "liquidity": 186085.11,
-      "spread": 0.001,
+      "market_price": 0.9805,
+      "volume_24h": 780966.86,
+      "liquidity": 235677.99,
+      "spread": 0.003,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "1553591",
-      "implied_probability_pct": 98.15,
+      "implied_probability_pct": 98.05,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -165,14 +85,74 @@
       "order_authorized": false
     },
     {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "question": "Israel military action against Lebanon on December 29?",
       "outcome": "Yes",
+      "market_price": 0.485,
+      "volume_24h": 694461.97,
+      "liquidity": 2422.06,
+      "spread": 0.05,
+      "end_date": "2026-12-30T04:59:00Z",
+      "market_id": "7492171",
+      "implied_probability_pct": 48.5,
+      "liquidity_tier": "低",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Israel military action against Lebanon on December 29?",
+      "outcome": "No",
+      "market_price": 0.515,
+      "volume_24h": 694461.97,
+      "liquidity": 2422.06,
+      "spread": 0.05,
+      "end_date": "2026-12-30T04:59:00Z",
+      "market_id": "7492171",
+      "implied_probability_pct": 51.5,
+      "liquidity_tier": "低",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "outcome": "Yes",
+      "market_price": 0.885,
+      "volume_24h": 532755.82,
+      "liquidity": 957303.65,
+      "spread": 0.01,
+      "end_date": "2027-01-28T04:59:00Z",
+      "market_id": "3215013",
+      "implied_probability_pct": 88.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "outcome": "No",
       "market_price": 0.115,
-      "volume_24h": 441184.24,
-      "liquidity": 508998.12,
+      "volume_24h": 532755.82,
+      "liquidity": 957303.65,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
-      "market_id": "3215012",
+      "market_id": "3215013",
       "implied_probability_pct": 11.5,
       "liquidity_tier": "高",
       "risk_flags": [
@@ -186,14 +166,14 @@
     },
     {
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "outcome": "No",
-      "market_price": 0.885,
-      "volume_24h": 441184.24,
-      "liquidity": 508998.12,
+      "outcome": "Yes",
+      "market_price": 0.105,
+      "volume_24h": 506139.28,
+      "liquidity": 878492.55,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215012",
-      "implied_probability_pct": 88.5,
+      "implied_probability_pct": 10.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -205,95 +185,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
-      "outcome": "Yes",
-      "market_price": 0.2675,
-      "volume_24h": 306172.68,
-      "liquidity": 510535.75,
-      "spread": 0.005,
-      "end_date": "2028-11-08T04:59:00Z",
-      "market_id": "559661",
-      "implied_probability_pct": 26.75,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "outcome": "No",
-      "market_price": 0.7325,
-      "volume_24h": 306172.68,
-      "liquidity": 510535.75,
-      "spread": 0.005,
-      "end_date": "2028-11-08T04:59:00Z",
-      "market_id": "559661",
-      "implied_probability_pct": 73.25,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Trump veto the chip export bill?",
-      "outcome": "Yes",
-      "market_price": 0.0505,
-      "volume_24h": 260397.54,
-      "liquidity": 22453.07,
-      "spread": 0.009,
-      "end_date": "2027-04-01T03:59:00Z",
-      "market_id": "7987396",
-      "implied_probability_pct": 5.05,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Trump veto the chip export bill?",
-      "outcome": "No",
-      "market_price": 0.9495,
-      "volume_24h": 260397.54,
-      "liquidity": 22453.07,
-      "spread": 0.009,
-      "end_date": "2027-04-01T03:59:00Z",
-      "market_id": "7987396",
-      "implied_probability_pct": 94.95,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will China invade Taiwan by December 31, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.085,
-      "volume_24h": 248292.44,
-      "liquidity": 219444.13,
+      "market_price": 0.895,
+      "volume_24h": 506139.28,
+      "liquidity": 878492.55,
       "spread": 0.01,
-      "end_date": "2028-01-01T04:59:00Z",
-      "market_id": "1633611",
-      "implied_probability_pct": 8.5,
+      "end_date": "2027-01-28T04:59:00Z",
+      "market_id": "3215012",
+      "implied_probability_pct": 89.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -305,15 +205,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will China invade Taiwan by December 31, 2027?",
-      "outcome": "No",
-      "market_price": 0.915,
-      "volume_24h": 248292.44,
-      "liquidity": 219444.13,
+      "question": "Will FC Porto win on 2026-12-28?",
+      "outcome": "Yes",
+      "market_price": 0.935,
+      "volume_24h": 373399.58,
+      "liquidity": 261359.55,
       "spread": 0.01,
-      "end_date": "2028-01-01T04:59:00Z",
-      "market_id": "1633611",
-      "implied_probability_pct": 91.5,
+      "end_date": "2026-12-28T20:45:00Z",
+      "market_id": "7950999",
+      "implied_probability_pct": 93.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -325,95 +225,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will Sheikh Hasina return to Bangladesh by December 31?",
-      "outcome": "Yes",
-      "market_price": 0.0315,
-      "volume_24h": 246822.27,
-      "liquidity": 55223.97,
-      "spread": 0.005,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "7506658",
-      "implied_probability_pct": 3.15,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Sheikh Hasina return to Bangladesh by December 31?",
+      "question": "Will FC Porto win on 2026-12-28?",
       "outcome": "No",
-      "market_price": 0.9685,
-      "volume_24h": 246822.27,
-      "liquidity": 55223.97,
-      "spread": 0.005,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "7506658",
-      "implied_probability_pct": 96.85,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Dota 2: Pandilo Brothers vs Troll Division - Game 1 Winner",
-      "outcome": "Pandilo Brothers",
-      "market_price": 0.1745,
-      "volume_24h": 225555.02,
-      "liquidity": 16023.07,
-      "spread": 0.089,
-      "end_date": "2026-12-27T21:15:00Z",
-      "market_id": "8059179",
-      "implied_probability_pct": 17.45,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "买卖价差偏大"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Dota 2: Pandilo Brothers vs Troll Division - Game 1 Winner",
-      "outcome": "Troll Division",
-      "market_price": 0.8255,
-      "volume_24h": 225555.02,
-      "liquidity": 16023.07,
-      "spread": 0.089,
-      "end_date": "2026-12-27T21:15:00Z",
-      "market_id": "8059179",
-      "implied_probability_pct": 82.55,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "买卖价差偏大"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Marco Rubio win the 2028 Republican presidential nomination?",
-      "outcome": "Yes",
-      "market_price": 0.2265,
-      "volume_24h": 201337.9,
-      "liquidity": 627615.33,
-      "spread": 0.001,
-      "end_date": "2028-11-08T04:59:00Z",
-      "market_id": "561975",
-      "implied_probability_pct": 22.65,
+      "market_price": 0.065,
+      "volume_24h": 373399.58,
+      "liquidity": 261359.55,
+      "spread": 0.01,
+      "end_date": "2026-12-28T20:45:00Z",
+      "market_id": "7950999",
+      "implied_probability_pct": 6.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -425,35 +245,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will Marco Rubio win the 2028 Republican presidential nomination?",
-      "outcome": "No",
-      "market_price": 0.7735,
-      "volume_24h": 201337.9,
-      "liquidity": 627615.33,
-      "spread": 0.001,
-      "end_date": "2028-11-08T04:59:00Z",
-      "market_id": "561975",
-      "implied_probability_pct": 77.35,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
-      "outcome": "Yes",
-      "market_price": 0.0945,
-      "volume_24h": 193111.96,
-      "liquidity": 64628.92,
-      "spread": 0.015,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "1117222",
-      "implied_probability_pct": 9.45,
+      "question": "FC Porto vs. CD Nacional: O/U 3.5",
+      "outcome": "Over",
+      "market_price": 0.855,
+      "volume_24h": 343434.05,
+      "liquidity": 56219.85,
+      "spread": 0.01,
+      "end_date": "2026-12-28T20:45:00Z",
+      "market_id": "7961203",
+      "implied_probability_pct": 85.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -465,15 +265,15 @@
       "order_authorized": false
     },
     {
-      "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
-      "outcome": "No",
-      "market_price": 0.9055,
-      "volume_24h": 193111.96,
-      "liquidity": 64628.92,
-      "spread": 0.015,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "1117222",
-      "implied_probability_pct": 90.55,
+      "question": "FC Porto vs. CD Nacional: O/U 3.5",
+      "outcome": "Under",
+      "market_price": 0.145,
+      "volume_24h": 343434.05,
+      "liquidity": 56219.85,
+      "spread": 0.01,
+      "end_date": "2026-12-28T20:45:00Z",
+      "market_id": "7961203",
+      "implied_probability_pct": 14.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -487,14 +287,14 @@
     {
       "question": "Cuba leader Miguel Diaz-Canel in US custody by December 31?",
       "outcome": "Yes",
-      "market_price": 0.031,
-      "volume_24h": 174780.3,
-      "liquidity": 106294.5,
+      "market_price": 0.036,
+      "volume_24h": 322575.56,
+      "liquidity": 73511.62,
       "spread": 0.004,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "2749439",
-      "implied_probability_pct": 3.1,
-      "liquidity_tier": "高",
+      "implied_probability_pct": 3.6,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -507,153 +307,13 @@
     {
       "question": "Cuba leader Miguel Diaz-Canel in US custody by December 31?",
       "outcome": "No",
-      "market_price": 0.969,
-      "volume_24h": 174780.3,
-      "liquidity": 106294.5,
+      "market_price": 0.964,
+      "volume_24h": 322575.56,
+      "liquidity": 73511.62,
       "spread": 0.004,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "2749439",
-      "implied_probability_pct": 96.9,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Jon Ossoff win the 2028 US Presidential Election?",
-      "outcome": "Yes",
-      "market_price": 0.1695,
-      "volume_24h": 166112.76,
-      "liquidity": 204904.69,
-      "spread": 0.009,
-      "end_date": "2028-11-08T04:59:00Z",
-      "market_id": "561261",
-      "implied_probability_pct": 16.95,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Jon Ossoff win the 2028 US Presidential Election?",
-      "outcome": "No",
-      "market_price": 0.8305,
-      "volume_24h": 166112.76,
-      "liquidity": 204904.69,
-      "spread": 0.009,
-      "end_date": "2028-11-08T04:59:00Z",
-      "market_id": "561261",
-      "implied_probability_pct": 83.05,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage B",
-      "outcome": "Pandilo Brothers",
-      "market_price": 0.165,
-      "volume_24h": 165722.51,
-      "liquidity": 8193.57,
-      "spread": 0.07,
-      "end_date": "2026-12-27T21:15:00Z",
-      "market_id": "8059181",
-      "implied_probability_pct": 16.5,
-      "liquidity_tier": "低",
-      "risk_flags": [
-        "买卖价差偏大"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage B",
-      "outcome": "Troll Division",
-      "market_price": 0.835,
-      "volume_24h": 165722.51,
-      "liquidity": 8193.57,
-      "spread": 0.07,
-      "end_date": "2026-12-27T21:15:00Z",
-      "market_id": "8059181",
-      "implied_probability_pct": 83.5,
-      "liquidity_tier": "低",
-      "risk_flags": [
-        "买卖价差偏大"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Marco Rubio win the 2028 US Presidential Election?",
-      "outcome": "Yes",
-      "market_price": 0.0965,
-      "volume_24h": 158976.12,
-      "liquidity": 275360.51,
-      "spread": 0.001,
-      "end_date": "2028-11-08T04:59:00Z",
-      "market_id": "561234",
-      "implied_probability_pct": 9.65,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Marco Rubio win the 2028 US Presidential Election?",
-      "outcome": "No",
-      "market_price": 0.9035,
-      "volume_24h": 158976.12,
-      "liquidity": 275360.51,
-      "spread": 0.001,
-      "end_date": "2028-11-08T04:59:00Z",
-      "market_id": "561234",
-      "implied_probability_pct": 90.35,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Houthis capture Taiz city by December 31?",
-      "outcome": "Yes",
-      "market_price": 0.2585,
-      "volume_24h": 153503.59,
-      "liquidity": 45397.92,
-      "spread": 0.001,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "6018065",
-      "implied_probability_pct": 25.85,
+      "implied_probability_pct": 96.4,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -665,16 +325,396 @@
       "order_authorized": false
     },
     {
-      "question": "Houthis capture Taiz city by December 31?",
-      "outcome": "No",
-      "market_price": 0.7415,
-      "volume_24h": 153503.59,
-      "liquidity": 45397.92,
-      "spread": 0.001,
+      "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
+      "outcome": "Yes",
+      "market_price": 0.032,
+      "volume_24h": 319876.63,
+      "liquidity": 102538.6,
+      "spread": 0.002,
       "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "6018065",
-      "implied_probability_pct": 74.15,
+      "market_id": "1117222",
+      "implied_probability_pct": 3.2,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
+      "outcome": "No",
+      "market_price": 0.968,
+      "volume_24h": 319876.63,
+      "liquidity": 102538.6,
+      "spread": 0.002,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "1117222",
+      "implied_probability_pct": 96.8,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will China invade Taiwan by December 31, 2027?",
+      "outcome": "Yes",
+      "market_price": 0.095,
+      "volume_24h": 285100.77,
+      "liquidity": 237605.39,
+      "spread": 0.01,
+      "end_date": "2028-01-01T04:59:00Z",
+      "market_id": "1633611",
+      "implied_probability_pct": 9.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will China invade Taiwan by December 31, 2027?",
+      "outcome": "No",
+      "market_price": 0.905,
+      "volume_24h": 285100.77,
+      "liquidity": 237605.39,
+      "spread": 0.01,
+      "end_date": "2028-01-01T04:59:00Z",
+      "market_id": "1633611",
+      "implied_probability_pct": 90.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+      "outcome": "Yes",
+      "market_price": 0.2425,
+      "volume_24h": 259838.47,
+      "liquidity": 301604.27,
+      "spread": 0.001,
+      "end_date": "2028-11-08T04:59:00Z",
+      "market_id": "559661",
+      "implied_probability_pct": 24.25,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+      "outcome": "No",
+      "market_price": 0.7575,
+      "volume_24h": 259838.47,
+      "liquidity": 301604.27,
+      "spread": 0.001,
+      "end_date": "2028-11-08T04:59:00Z",
+      "market_id": "559661",
+      "implied_probability_pct": 75.75,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Trump veto the chip export bill?",
+      "outcome": "Yes",
+      "market_price": 0.0495,
+      "volume_24h": 227771.87,
+      "liquidity": 29568.12,
+      "spread": 0.001,
+      "end_date": "2027-04-01T03:59:00Z",
+      "market_id": "7987396",
+      "implied_probability_pct": 4.95,
       "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Trump veto the chip export bill?",
+      "outcome": "No",
+      "market_price": 0.9505,
+      "volume_24h": 227771.87,
+      "liquidity": 29568.12,
+      "spread": 0.001,
+      "end_date": "2027-04-01T03:59:00Z",
+      "market_id": "7987396",
+      "implied_probability_pct": 95.05,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Sheikh Hasina return to Bangladesh by December 31?",
+      "outcome": "Yes",
+      "market_price": 0.0135,
+      "volume_24h": 226677.87,
+      "liquidity": 49021.5,
+      "spread": 0.003,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "7506658",
+      "implied_probability_pct": 1.35,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Sheikh Hasina return to Bangladesh by December 31?",
+      "outcome": "No",
+      "market_price": 0.9865,
+      "volume_24h": 226677.87,
+      "liquidity": 49021.5,
+      "spread": 0.003,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "7506658",
+      "implied_probability_pct": 98.65,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will François Hollande win the 2027 French presidential election?",
+      "outcome": "Yes",
+      "market_price": 0.0565,
+      "volume_24h": 223076.0,
+      "liquidity": 431861.5,
+      "spread": 0.001,
+      "end_date": "2027-04-19T03:59:00Z",
+      "market_id": "679028",
+      "implied_probability_pct": 5.65,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will François Hollande win the 2027 French presidential election?",
+      "outcome": "No",
+      "market_price": 0.9435,
+      "volume_24h": 223076.0,
+      "liquidity": 431861.5,
+      "spread": 0.001,
+      "end_date": "2027-04-19T03:59:00Z",
+      "market_id": "679028",
+      "implied_probability_pct": 94.35,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Marco Rubio win the 2028 Republican presidential nomination?",
+      "outcome": "Yes",
+      "market_price": 0.2335,
+      "volume_24h": 219199.91,
+      "liquidity": 476835.23,
+      "spread": 0.001,
+      "end_date": "2028-11-08T04:59:00Z",
+      "market_id": "561975",
+      "implied_probability_pct": 23.35,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Marco Rubio win the 2028 Republican presidential nomination?",
+      "outcome": "No",
+      "market_price": 0.7665,
+      "volume_24h": 219199.91,
+      "liquidity": 476835.23,
+      "spread": 0.001,
+      "end_date": "2028-11-08T04:59:00Z",
+      "market_id": "561975",
+      "implied_probability_pct": 76.65,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Lions (-6.5)",
+      "outcome": "Lions",
+      "market_price": 0.535,
+      "volume_24h": 184371.85,
+      "liquidity": 864127.52,
+      "spread": 0.01,
+      "end_date": "2026-12-29T01:15:00Z",
+      "market_id": "7842369",
+      "implied_probability_pct": 53.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Lions (-6.5)",
+      "outcome": "Giants",
+      "market_price": 0.465,
+      "volume_24h": 184371.85,
+      "liquidity": 864127.52,
+      "spread": 0.01,
+      "end_date": "2026-12-29T01:15:00Z",
+      "market_id": "7842369",
+      "implied_probability_pct": 46.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Cuban regime falls by December 31, 2027?",
+      "outcome": "Yes",
+      "market_price": 0.305,
+      "volume_24h": 175173.33,
+      "liquidity": 102645.75,
+      "spread": 0.01,
+      "end_date": "2028-01-01T04:59:00Z",
+      "market_id": "7155685",
+      "implied_probability_pct": 30.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Cuban regime falls by December 31, 2027?",
+      "outcome": "No",
+      "market_price": 0.695,
+      "volume_24h": 175173.33,
+      "liquidity": 102645.75,
+      "spread": 0.01,
+      "end_date": "2028-01-01T04:59:00Z",
+      "market_id": "7155685",
+      "implied_probability_pct": 69.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Marco Rubio win the 2028 US Presidential Election?",
+      "outcome": "Yes",
+      "market_price": 0.0955,
+      "volume_24h": 159015.53,
+      "liquidity": 287350.97,
+      "spread": 0.001,
+      "end_date": "2028-11-08T04:59:00Z",
+      "market_id": "561234",
+      "implied_probability_pct": 9.55,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Marco Rubio win the 2028 US Presidential Election?",
+      "outcome": "No",
+      "market_price": 0.9045,
+      "volume_24h": 159015.53,
+      "liquidity": 287350.97,
+      "spread": 0.001,
+      "end_date": "2028-11-08T04:59:00Z",
+      "market_id": "561234",
+      "implied_probability_pct": 90.45,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -688,8 +728,8 @@
       "question": "Israel x Iran ceasefire continues through December 31?",
       "outcome": "Yes",
       "market_price": 0.955,
-      "volume_24h": 147440.06,
-      "liquidity": 93207.57,
+      "volume_24h": 153211.0,
+      "liquidity": 50467.26,
       "spread": 0.01,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "3399468",
@@ -708,8 +748,8 @@
       "question": "Israel x Iran ceasefire continues through December 31?",
       "outcome": "No",
       "market_price": 0.045,
-      "volume_24h": 147440.06,
-      "liquidity": 93207.57,
+      "volume_24h": 153211.0,
+      "liquidity": 50467.26,
       "spread": 0.01,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "3399468",
@@ -725,15 +765,95 @@
       "order_authorized": false
     },
     {
-      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
-      "outcome": "Yes",
-      "market_price": 0.895,
-      "volume_24h": 133537.31,
-      "liquidity": 26159.63,
+      "question": "Warriors vs. Suns",
+      "outcome": "Warriors",
+      "market_price": 0.245,
+      "volume_24h": 150933.15,
+      "liquidity": 297239.27,
       "spread": 0.01,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "7488575",
-      "implied_probability_pct": 89.5,
+      "end_date": "2026-12-29T02:00:00Z",
+      "market_id": "7808986",
+      "implied_probability_pct": 24.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Warriors vs. Suns",
+      "outcome": "Suns",
+      "market_price": 0.755,
+      "volume_24h": 150933.15,
+      "liquidity": 297239.27,
+      "spread": 0.01,
+      "end_date": "2026-12-29T02:00:00Z",
+      "market_id": "7808986",
+      "implied_probability_pct": 75.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Pelicans vs. Raptors",
+      "outcome": "Pelicans",
+      "market_price": 0.375,
+      "volume_24h": 148712.32,
+      "liquidity": 357278.53,
+      "spread": 0.01,
+      "end_date": "2026-12-29T00:30:00Z",
+      "market_id": "7808974",
+      "implied_probability_pct": 37.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Pelicans vs. Raptors",
+      "outcome": "Raptors",
+      "market_price": 0.625,
+      "volume_24h": 148712.32,
+      "liquidity": 357278.53,
+      "spread": 0.01,
+      "end_date": "2026-12-29T00:30:00Z",
+      "market_id": "7808974",
+      "implied_probability_pct": 62.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Bitcoin dip to $42,500 in December?",
+      "outcome": "Yes",
+      "market_price": 0.063,
+      "volume_24h": 145263.99,
+      "liquidity": 79632.24,
+      "spread": 0.008,
+      "end_date": "2027-01-01T05:00:00Z",
+      "market_id": "7612069",
+      "implied_probability_pct": 6.3,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -745,15 +865,15 @@
       "order_authorized": false
     },
     {
-      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+      "question": "Will Bitcoin dip to $42,500 in December?",
       "outcome": "No",
-      "market_price": 0.105,
-      "volume_24h": 133537.31,
-      "liquidity": 26159.63,
-      "spread": 0.01,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "7488575",
-      "implied_probability_pct": 10.5,
+      "market_price": 0.937,
+      "volume_24h": 145263.99,
+      "liquidity": 79632.24,
+      "spread": 0.008,
+      "end_date": "2027-01-01T05:00:00Z",
+      "market_id": "7612069",
+      "implied_probability_pct": 93.7,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -767,14 +887,14 @@
     {
       "question": "Cuban regime falls by June 30, 2027?",
       "outcome": "Yes",
-      "market_price": 0.265,
-      "volume_24h": 119486.21,
-      "liquidity": 132761.4,
+      "market_price": 0.245,
+      "volume_24h": 143918.2,
+      "liquidity": 81240.07,
       "spread": 0.01,
       "end_date": "2027-07-01T03:59:00Z",
       "market_id": "7155684",
-      "implied_probability_pct": 26.5,
-      "liquidity_tier": "高",
+      "implied_probability_pct": 24.5,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -787,33 +907,13 @@
     {
       "question": "Cuban regime falls by June 30, 2027?",
       "outcome": "No",
-      "market_price": 0.735,
-      "volume_24h": 119486.21,
-      "liquidity": 132761.4,
+      "market_price": 0.755,
+      "volume_24h": 143918.2,
+      "liquidity": 81240.07,
       "spread": 0.01,
       "end_date": "2027-07-01T03:59:00Z",
       "market_id": "7155684",
-      "implied_probability_pct": 73.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Shandong Hi-Speed Kirin vs. Liaoning Flying Leopards",
-      "outcome": "Shandong Hi-Speed Kirin",
-      "market_price": 0.39,
-      "volume_24h": 116523.02,
-      "liquidity": 41749.59,
-      "spread": 0.02,
-      "end_date": "2027-01-04T11:35:00Z",
-      "market_id": "8034273",
-      "implied_probability_pct": 39.0,
+      "implied_probability_pct": 75.5,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -825,75 +925,15 @@
       "order_authorized": false
     },
     {
-      "question": "Shandong Hi-Speed Kirin vs. Liaoning Flying Leopards",
-      "outcome": "Liaoning Flying Leopards",
-      "market_price": 0.61,
-      "volume_24h": 116523.02,
-      "liquidity": 41749.59,
-      "spread": 0.02,
-      "end_date": "2027-01-04T11:35:00Z",
-      "market_id": "8034273",
-      "implied_probability_pct": 61.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "question": "Will David Lisnard win the 2027 French presidential election?",
       "outcome": "Yes",
-      "market_price": 0.038,
-      "volume_24h": 115248.97,
-      "liquidity": 112820.54,
-      "spread": 0.002,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "1339768",
-      "implied_probability_pct": 3.8,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "outcome": "No",
-      "market_price": 0.962,
-      "volume_24h": 115248.97,
-      "liquidity": 112820.54,
-      "spread": 0.002,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "1339768",
-      "implied_probability_pct": 96.2,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
-      "outcome": "Yes",
-      "market_price": 0.085,
-      "volume_24h": 99894.84,
-      "liquidity": 930501.93,
-      "spread": 0.01,
+      "market_price": 0.2895,
+      "volume_24h": 120068.38,
+      "liquidity": 601744.23,
+      "spread": 0.001,
       "end_date": "2027-04-19T03:59:00Z",
-      "market_id": "679030",
-      "implied_probability_pct": 8.5,
+      "market_id": "679022",
+      "implied_probability_pct": 28.95,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -905,15 +945,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
+      "question": "Will David Lisnard win the 2027 French presidential election?",
       "outcome": "No",
-      "market_price": 0.915,
-      "volume_24h": 99894.84,
-      "liquidity": 930501.93,
-      "spread": 0.01,
+      "market_price": 0.7105,
+      "volume_24h": 120068.38,
+      "liquidity": 601744.23,
+      "spread": 0.001,
       "end_date": "2027-04-19T03:59:00Z",
-      "market_id": "679030",
-      "implied_probability_pct": 91.5,
+      "market_id": "679022",
+      "implied_probability_pct": 71.05,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -925,15 +965,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+      "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
       "outcome": "Yes",
-      "market_price": 0.0305,
-      "volume_24h": 97365.32,
-      "liquidity": 48806.39,
-      "spread": 0.009,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "7362309",
-      "implied_probability_pct": 3.05,
+      "market_price": 0.16,
+      "volume_24h": 112919.47,
+      "liquidity": 86314.8,
+      "spread": 0.02,
+      "end_date": "2027-07-01T03:59:00Z",
+      "market_id": "7559111",
+      "implied_probability_pct": 16.0,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -945,55 +985,15 @@
       "order_authorized": false
     },
     {
-      "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+      "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
       "outcome": "No",
-      "market_price": 0.9695,
-      "volume_24h": 97365.32,
-      "liquidity": 48806.39,
-      "spread": 0.009,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "7362309",
-      "implied_probability_pct": 96.95,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "outcome": "Yes",
-      "market_price": 0.9055,
-      "volume_24h": 96843.73,
-      "liquidity": 19971.35,
-      "spread": 0.011,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "2431414",
-      "implied_probability_pct": 90.55,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "outcome": "No",
-      "market_price": 0.0945,
-      "volume_24h": 96843.73,
-      "liquidity": 19971.35,
-      "spread": 0.011,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "2431414",
-      "implied_probability_pct": 9.45,
+      "market_price": 0.84,
+      "volume_24h": 112919.47,
+      "liquidity": 86314.8,
+      "spread": 0.02,
+      "end_date": "2027-07-01T03:59:00Z",
+      "market_id": "7559111",
+      "implied_probability_pct": 84.0,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -1007,19 +1007,19 @@
   ],
   "logs": [
     {
-      "timestamp": "2026-12-28T11:51:31.389779+00:00",
+      "timestamp": "2026-12-28T21:43:29.248531+00:00",
       "message": "公开市场扫描完成：获取 100 个市场，整理 116 个二元结果，展示成交量靠前的 50 项。"
     },
     {
-      "timestamp": "2026-12-28T11:51:31.389779+00:00",
+      "timestamp": "2026-12-28T21:43:29.248531+00:00",
       "message": "已运行流动性与风险标记；独立概率模型尚未校准，因此所有市场均为观察，不产生自动买卖信号。"
     },
     {
-      "timestamp": "2026-12-28T11:51:31.389779+00:00",
+      "timestamp": "2026-12-28T21:43:29.248531+00:00",
       "message": "模拟风控引擎已加入：单笔上限为初始资金 6%，最多 5 个持仓，模拟手续费按 2% 保守估算；本轮未生成模拟成交。"
     },
     {
-      "timestamp": "2026-12-28T11:51:31.389779+00:00",
+      "timestamp": "2026-12-28T21:43:29.248531+00:00",
       "message": "真实钱包连接、私钥访问和真实订单执行均关闭。"
     }
   ],
