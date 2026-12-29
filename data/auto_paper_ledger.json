@@ -1,91 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-29T12:18:11.615481+00:00",
+  "updated_at": "2026-12-29T20:09:40.650785+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.427462,
-    "realized_pnl": -0.371938,
+    "cash": 49.526562,
+    "realized_pnl": -0.373138,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -0.0006,
-    "equity": 49.627462
+    "unrealized_pnl": -0.0003,
+    "equity": 49.626562
   },
   "positions": [
     {
-      "id": "ton:EQBKRSNRkeP1-2jcg5T_f__0s5Hj-vrbfNLMQy8dnZs7xd_p",
-      "chain": "ton",
-      "address": "EQBKRSNRkeP1-2jcg5T_f__0s5Hj-vrbfNLMQy8dnZs7xd_p",
-      "symbol": "CHERRY",
-      "question": "Hot Cherry",
-      "quantity": 2627.498860529203,
-      "entry_price": 3.80590079418185e-05,
-      "current_price": 3.80590079418185e-05,
+      "id": "eth:0x33b3ff8c814ecb2dbf8f2ce876c4d96a2e6057fc",
+      "chain": "eth",
+      "address": "0x33b3ff8c814ecb2dbf8f2ce876c4d96a2e6057fc",
+      "symbol": "PEPIUS",
+      "question": "Pepius Maximus",
+      "quantity": 36.47822893315,
+      "entry_price": 0.00274136116046808,
+      "current_price": 0.00274136116046808,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-29T12:18:11.615481+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "solana:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-      "chain": "solana",
-      "address": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-      "symbol": "2027",
-      "question": "Live Until 2027",
-      "quantity": 55.795320960058,
-      "entry_price": 0.0017922649835025912,
-      "current_price": 0.0017922649835025912,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-29T12:18:11.615481+00:00",
+      "opened_at": "2026-12-29T20:09:40.650785+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-25T12:54:48.499285+00:00",
-      "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
-      "symbol": "GEN",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 0.0264579454465724,
-      "quantity": 3.822585731979,
-      "notional": 0.101138,
-      "fee": 0.000303,
-      "realized_pnl": 0.000535,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-25T12:54:48.499285+00:00",
-      "id": "eth:0x81a576f8d6757eaf9df6ff3fa11a56bf2c0bbb80",
-      "symbol": "KEKIUS",
-      "chain": "eth",
-      "side": "PAPER_SELL",
-      "price": 0.0297059528174261,
-      "quantity": 3.64263041815,
-      "notional": 0.108208,
-      "fee": 0.000325,
-      "realized_pnl": 0.007583,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-25T12:54:48.499285+00:00",
-      "id": "eth:0x915ba2df37b30fa5d316321866b19003dc466283",
-      "symbol": "FLOKIMAS",
-      "chain": "eth",
-      "side": "PAPER_BUY",
-      "price": 0.0237494865623612,
-      "quantity": 4.210617342713,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-25T12:54:48.499285+00:00",
       "id": "eth:0xa37887c7b35e5ef39284e9e2cd905602a45dceb4",
@@ -7291,12 +7233,56 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-29T20:09:40.650785+00:00",
+      "id": "ton:EQBKRSNRkeP1-2jcg5T_f__0s5Hj-vrbfNLMQy8dnZs7xd_p",
+      "symbol": "CHERRY",
+      "chain": "ton",
+      "side": "PAPER_SELL",
+      "price": 3.80590079418185e-05,
+      "quantity": 2627.498860529203,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-29T20:09:40.650785+00:00",
+      "id": "solana:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "chain": "solana",
+      "side": "PAPER_SELL",
+      "price": 0.0017922649835025912,
+      "quantity": 55.795320960058,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-29T20:09:40.650785+00:00",
+      "id": "eth:0x33b3ff8c814ecb2dbf8f2ce876c4d96a2e6057fc",
+      "symbol": "PEPIUS",
+      "chain": "eth",
+      "side": "PAPER_BUY",
+      "price": 0.00274136116046808,
+      "quantity": 36.47822893315,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 610,
-    "buys": 1580,
-    "sells": 1578,
+    "cycles": 611,
+    "buys": 1581,
+    "sells": 1580,
     "skipped": 0
   },
   "rules": {
@@ -7309,11 +7295,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-29T12:18:10.456108+00:00",
+  "source_timestamp": "2026-12-29T20:09:39.105166+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-29T12:18:11.615481+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 1580 次、卖出 1578 次。真实交易始终关闭。"
+      "timestamp": "2026-12-29T20:09:40.650785+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 1581 次、卖出 1580 次。真实交易始终关闭。"
     }
   ]
 }
