@@ -1,75 +1,47 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-29T20:09:40.650785+00:00",
+  "updated_at": "2026-12-30T01:19:05.558181+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.526562,
-    "realized_pnl": -0.373138,
+    "cash": 49.425662,
+    "realized_pnl": -0.373738,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -0.0003,
-    "equity": 49.626562
+    "unrealized_pnl": -0.0006,
+    "equity": 49.625662
   },
   "positions": [
     {
-      "id": "eth:0x33b3ff8c814ecb2dbf8f2ce876c4d96a2e6057fc",
-      "chain": "eth",
-      "address": "0x33b3ff8c814ecb2dbf8f2ce876c4d96a2e6057fc",
-      "symbol": "PEPIUS",
-      "question": "Pepius Maximus",
-      "quantity": 36.47822893315,
-      "entry_price": 0.00274136116046808,
-      "current_price": 0.00274136116046808,
+      "id": "solana:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "chain": "solana",
+      "address": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "question": "Live Until 2027",
+      "quantity": 43.485281312744,
+      "entry_price": 0.0022996286785132176,
+      "current_price": 0.0022996286785132176,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2026-12-29T20:09:40.650785+00:00",
+      "opened_at": "2026-12-30T01:19:05.558181+00:00",
+      "paper_only": true
+    },
+    {
+      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "chain": "solana",
+      "address": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": "SOLC",
+      "question": "Solana Classic",
+      "quantity": 73.528199805894,
+      "entry_price": 0.0013600224167596656,
+      "current_price": 0.0013600224167596656,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-30T01:19:05.558181+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-25T12:54:48.499285+00:00",
-      "id": "eth:0xa37887c7b35e5ef39284e9e2cd905602a45dceb4",
-      "symbol": "PEPIUS",
-      "chain": "eth",
-      "side": "PAPER_BUY",
-      "price": 0.00500370434868651,
-      "quantity": 19.985193574886,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-25T12:54:48.499285+00:00",
-      "id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
-      "symbol": "RATS",
-      "chain": "bsc",
-      "side": "PAPER_BUY",
-      "price": 1.8907143133746e-09,
-      "quantity": 52890063.44989117,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-25T12:54:48.499285+00:00",
-      "id": "eth:0xb5b2a4d8d9ef91a06eb11abcd9ff0434b06b4671",
-      "symbol": "RIZOMAS",
-      "chain": "eth",
-      "side": "PAPER_BUY",
-      "price": 0.00192230823916658,
-      "quantity": 52.020793524432,
-      "notional": 0.1,
-      "fee": 0.0003,
-      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-25T13:43:43.778484+00:00",
       "id": "eth:0x915ba2df37b30fa5d316321866b19003dc466283",
@@ -7277,12 +7249,55 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-30T01:19:05.558181+00:00",
+      "id": "eth:0x33b3ff8c814ecb2dbf8f2ce876c4d96a2e6057fc",
+      "symbol": "PEPIUS",
+      "chain": "eth",
+      "side": "PAPER_SELL",
+      "price": 0.00274136116046808,
+      "quantity": 36.47822893315,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-30T01:19:05.558181+00:00",
+      "id": "solana:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "symbol": "2027",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.0022996286785132176,
+      "quantity": 43.485281312744,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-30T01:19:05.558181+00:00",
+      "id": "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "symbol": "SOLC",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.0013600224167596656,
+      "quantity": 73.528199805894,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 611,
-    "buys": 1581,
-    "sells": 1580,
+    "cycles": 612,
+    "buys": 1583,
+    "sells": 1581,
     "skipped": 0
   },
   "rules": {
@@ -7295,11 +7310,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-29T20:09:39.105166+00:00",
+  "source_timestamp": "2026-12-30T01:19:04.175114+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-29T20:09:40.650785+00:00",
-      "message": "自动模拟周期完成：持仓 1 个，累计买入 1581 次、卖出 1580 次。真实交易始终关闭。"
+      "timestamp": "2026-12-30T01:19:05.558181+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 1583 次、卖出 1581 次。真实交易始终关闭。"
     }
   ]
 }
