@@ -1,48 +1,47 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2026-12-30T08:01:49.068393+00:00",
+  "updated_at": "2026-12-30T15:58:00.128502+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.625062,
+    "cash": 49.424462,
     "realized_pnl": -0.374938,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": 0,
-    "equity": 49.625062
+    "unrealized_pnl": -0.0006,
+    "equity": 49.624462
   },
-  "positions": [],
-  "trades": [
+  "positions": [
     {
-      "timestamp": "2026-12-25T13:43:43.778484+00:00",
-      "id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
-      "symbol": "RATS",
+      "id": "bsc:0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
       "chain": "bsc",
-      "side": "PAPER_SELL",
-      "price": 1.87630093109401e-09,
-      "quantity": 52890063.44989117,
-      "notional": 0.099238,
-      "fee": 0.000298,
-      "realized_pnl": -0.00136,
-      "reason": "持仓超时 30 分钟",
-      "status": "SIMULATED",
+      "address": "0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
+      "symbol": "ARIA",
+      "question": "ARIA.AI",
+      "quantity": 0.753267179396,
+      "entry_price": 0.132755020708832,
+      "current_price": 0.132755020708832,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-30T15:58:00.128502+00:00",
       "paper_only": true
     },
     {
-      "timestamp": "2026-12-25T13:43:43.778484+00:00",
-      "id": "eth:0xb5b2a4d8d9ef91a06eb11abcd9ff0434b06b4671",
-      "symbol": "RIZOMAS",
-      "chain": "eth",
-      "side": "PAPER_SELL",
-      "price": 0.00245627755240632,
-      "quantity": 52.020793524432,
-      "notional": 0.127778,
-      "fee": 0.000383,
-      "realized_pnl": 0.027095,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
+      "id": "solana:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+      "chain": "solana",
+      "address": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+      "symbol": "Max",
+      "question": "Pope Leo XIV Dog",
+      "quantity": 23.926627468153,
+      "entry_price": 0.004179444016216023,
+      "current_price": 0.004179444016216023,
+      "cost_basis": 0.1003,
+      "unrealized_pnl": -0.0003,
+      "opened_at": "2026-12-30T15:58:00.128502+00:00",
       "paper_only": true
-    },
+    }
+  ],
+  "trades": [
     {
       "timestamp": "2026-12-25T13:43:43.778484+00:00",
       "id": "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
@@ -7263,11 +7262,39 @@
       "reason": "持仓超时 30 分钟",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-30T15:58:00.128502+00:00",
+      "id": "bsc:0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
+      "symbol": "ARIA",
+      "chain": "bsc",
+      "side": "PAPER_BUY",
+      "price": 0.132755020708832,
+      "quantity": 0.753267179396,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2026-12-30T15:58:00.128502+00:00",
+      "id": "solana:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+      "symbol": "Max",
+      "chain": "solana",
+      "side": "PAPER_BUY",
+      "price": 0.004179444016216023,
+      "quantity": 23.926627468153,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 613,
-    "buys": 1583,
+    "cycles": 614,
+    "buys": 1585,
     "sells": 1583,
     "skipped": 0
   },
@@ -7281,11 +7308,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2026-12-30T08:01:48.082634+00:00",
+  "source_timestamp": "2026-12-30T15:57:58.652873+00:00",
   "logs": [
     {
-      "timestamp": "2026-12-30T08:01:49.068393+00:00",
-      "message": "自动模拟周期完成：持仓 0 个，累计买入 1583 次、卖出 1583 次。真实交易始终关闭。"
+      "timestamp": "2026-12-30T15:58:00.128502+00:00",
+      "message": "自动模拟周期完成：持仓 2 个，累计买入 1585 次、卖出 1583 次。真实交易始终关闭。"
     }
   ]
 }
