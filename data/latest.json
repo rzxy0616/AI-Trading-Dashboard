@@ -1,19 +1,99 @@
 {
   "mode": "PAPER_ONLY_NO_ORDER_EXECUTION",
-  "timestamp": "2026-12-31T17:10:06.443613+00:00",
+  "timestamp": "2026-12-31T22:39:12.755902+00:00",
   "markets_received": 100,
-  "binary_outcomes_normalized": 98,
+  "binary_outcomes_normalized": 106,
   "markets": [
     {
-      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+      "question": "Nuggets vs. Timberwolves",
+      "outcome": "Nuggets",
+      "market_price": 0.565,
+      "volume_24h": 1503065.48,
+      "liquidity": 617493.32,
+      "spread": 0.01,
+      "end_date": "2026-12-31T21:00:00Z",
+      "market_id": "7908810",
+      "implied_probability_pct": 56.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Nuggets vs. Timberwolves",
+      "outcome": "Timberwolves",
+      "market_price": 0.435,
+      "volume_24h": 1503065.48,
+      "liquidity": 617493.32,
+      "spread": 0.01,
+      "end_date": "2026-12-31T21:00:00Z",
+      "market_id": "7908810",
+      "implied_probability_pct": 43.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "USC vs. Ole Miss",
+      "outcome": "USC",
+      "market_price": 0.495,
+      "volume_24h": 849983.48,
+      "liquidity": 450570.29,
+      "spread": 0.01,
+      "end_date": "2026-12-31T20:45:00Z",
+      "market_id": "7972950",
+      "implied_probability_pct": 49.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "USC vs. Ole Miss",
+      "outcome": "Ole Miss",
+      "market_price": 0.505,
+      "volume_24h": 849983.48,
+      "liquidity": 450570.29,
+      "spread": 0.01,
+      "end_date": "2026-12-31T20:45:00Z",
+      "market_id": "7972950",
+      "implied_probability_pct": 50.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
       "outcome": "Yes",
-      "market_price": 0.1105,
-      "volume_24h": 1503344.37,
-      "liquidity": 92027.11,
-      "spread": 0.009,
+      "market_price": 0.693,
+      "volume_24h": 827449.18,
+      "liquidity": 66626.98,
+      "spread": 0.044,
       "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "7488575",
-      "implied_probability_pct": 11.05,
+      "market_id": "6999516",
+      "implied_probability_pct": 69.3,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -25,15 +105,15 @@
       "order_authorized": false
     },
     {
-      "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
       "outcome": "No",
-      "market_price": 0.8895,
-      "volume_24h": 1503344.37,
-      "liquidity": 92027.11,
-      "spread": 0.009,
+      "market_price": 0.307,
+      "volume_24h": 827449.18,
+      "liquidity": 66626.98,
+      "spread": 0.044,
       "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "7488575",
-      "implied_probability_pct": 88.95,
+      "market_id": "6999516",
+      "implied_probability_pct": 30.7,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -48,8 +128,8 @@
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "outcome": "Yes",
       "market_price": 0.905,
-      "volume_24h": 745337.63,
-      "liquidity": 1118812.22,
+      "volume_24h": 741424.47,
+      "liquidity": 1038542.18,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215013",
@@ -68,8 +148,8 @@
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "outcome": "No",
       "market_price": 0.095,
-      "volume_24h": 745337.63,
-      "liquidity": 1118812.22,
+      "volume_24h": 741424.47,
+      "liquidity": 1038542.18,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215013",
@@ -88,8 +168,8 @@
       "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
       "outcome": "Yes",
       "market_price": 0.0105,
-      "volume_24h": 534808.04,
-      "liquidity": 291007.08,
+      "volume_24h": 458377.97,
+      "liquidity": 273341.68,
       "spread": 0.001,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215014",
@@ -108,8 +188,8 @@
       "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
       "outcome": "No",
       "market_price": 0.9895,
-      "volume_24h": 534808.04,
-      "liquidity": 291007.08,
+      "volume_24h": 458377.97,
+      "liquidity": 273341.68,
       "spread": 0.001,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215014",
@@ -125,11 +205,91 @@
       "order_authorized": false
     },
     {
+      "question": "Knicks vs. Suns",
+      "outcome": "Knicks",
+      "market_price": 0.455,
+      "volume_24h": 339203.9,
+      "liquidity": 190349.34,
+      "spread": 0.01,
+      "end_date": "2027-01-01T02:00:00Z",
+      "market_id": "7908709",
+      "implied_probability_pct": 45.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Knicks vs. Suns",
+      "outcome": "Suns",
+      "market_price": 0.545,
+      "volume_24h": 339203.9,
+      "liquidity": 190349.34,
+      "spread": 0.01,
+      "end_date": "2027-01-01T02:00:00Z",
+      "market_id": "7908709",
+      "implied_probability_pct": 54.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "outcome": "Yes",
+      "market_price": 0.0195,
+      "volume_24h": 299958.15,
+      "liquidity": 51177.0,
+      "spread": 0.003,
+      "end_date": "2027-01-01T05:00:00Z",
+      "market_id": "7580708",
+      "implied_probability_pct": 1.95,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "outcome": "No",
+      "market_price": 0.9805,
+      "volume_24h": 299958.15,
+      "liquidity": 51177.0,
+      "spread": 0.003,
+      "end_date": "2027-01-01T05:00:00Z",
+      "market_id": "7580708",
+      "implied_probability_pct": 98.05,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
       "question": "Will China invade Taiwan by December 31, 2027?",
       "outcome": "Yes",
       "market_price": 0.105,
-      "volume_24h": 431177.93,
-      "liquidity": 220842.2,
+      "volume_24h": 242779.24,
+      "liquidity": 244570.3,
       "spread": 0.01,
       "end_date": "2028-01-01T04:59:00Z",
       "market_id": "1633611",
@@ -148,8 +308,8 @@
       "question": "Will China invade Taiwan by December 31, 2027?",
       "outcome": "No",
       "market_price": 0.895,
-      "volume_24h": 431177.93,
-      "liquidity": 220842.2,
+      "volume_24h": 242779.24,
+      "liquidity": 244570.3,
       "spread": 0.01,
       "end_date": "2028-01-01T04:59:00Z",
       "market_id": "1633611",
@@ -165,15 +325,15 @@
       "order_authorized": false
     },
     {
-      "question": "US x Iran effective ceasefire continues through January 8, 2027?",
+      "question": "Israel x Iran ceasefire continues through January 2, 2027?",
       "outcome": "Yes",
-      "market_price": 0.305,
-      "volume_24h": 328753.18,
-      "liquidity": 33479.68,
-      "spread": 0.01,
-      "end_date": "2027-01-09T04:59:00Z",
-      "market_id": "7745901",
-      "implied_probability_pct": 30.5,
+      "market_price": 0.82,
+      "volume_24h": 238604.19,
+      "liquidity": 32344.07,
+      "spread": 0.02,
+      "end_date": "2027-01-03T04:59:00Z",
+      "market_id": "8139997",
+      "implied_probability_pct": 82.0,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -185,135 +345,15 @@
       "order_authorized": false
     },
     {
-      "question": "US x Iran effective ceasefire continues through January 8, 2027?",
+      "question": "Israel x Iran ceasefire continues through January 2, 2027?",
       "outcome": "No",
-      "market_price": 0.695,
-      "volume_24h": 328753.18,
-      "liquidity": 33479.68,
-      "spread": 0.01,
-      "end_date": "2027-01-09T04:59:00Z",
-      "market_id": "7745901",
-      "implied_probability_pct": 69.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through December 31?",
-      "outcome": "Yes",
-      "market_price": 0.972,
-      "volume_24h": 294738.48,
-      "liquidity": 48734.93,
-      "spread": 0.012,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "3399468",
-      "implied_probability_pct": 97.2,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through December 31?",
-      "outcome": "No",
-      "market_price": 0.028,
-      "volume_24h": 294738.48,
-      "liquidity": 48734.93,
-      "spread": 0.012,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "3399468",
-      "implied_probability_pct": 2.8,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Bitcoin reach $52,500 in December?",
-      "outcome": "Yes",
-      "market_price": 0.0205,
-      "volume_24h": 281332.76,
-      "liquidity": 62714.62,
-      "spread": 0.003,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "7580708",
-      "implied_probability_pct": 2.05,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Bitcoin reach $52,500 in December?",
-      "outcome": "No",
-      "market_price": 0.9795,
-      "volume_24h": 281332.76,
-      "liquidity": 62714.62,
-      "spread": 0.003,
-      "end_date": "2027-01-01T05:00:00Z",
-      "market_id": "7580708",
-      "implied_probability_pct": 97.95,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
-      "outcome": "Yes",
-      "market_price": 0.645,
-      "volume_24h": 271393.07,
-      "liquidity": 35694.93,
-      "spread": 0.03,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "6999516",
-      "implied_probability_pct": 64.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
-      "outcome": "No",
-      "market_price": 0.355,
-      "volume_24h": 271393.07,
-      "liquidity": 35694.93,
-      "spread": 0.03,
-      "end_date": "2027-01-01T04:59:00Z",
-      "market_id": "6999516",
-      "implied_probability_pct": 35.5,
+      "market_price": 0.18,
+      "volume_24h": 238604.19,
+      "liquidity": 32344.07,
+      "spread": 0.02,
+      "end_date": "2027-01-03T04:59:00Z",
+      "market_id": "8139997",
+      "implied_probability_pct": 18.0,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -327,13 +367,13 @@
     {
       "question": "Will Bitcoin dip to $47,500 in December?",
       "outcome": "Yes",
-      "market_price": 0.131,
-      "volume_24h": 242905.42,
-      "liquidity": 56513.38,
-      "spread": 0.006,
+      "market_price": 0.0115,
+      "volume_24h": 237172.97,
+      "liquidity": 84299.94,
+      "spread": 0.001,
       "end_date": "2027-01-01T05:00:00Z",
       "market_id": "8024604",
-      "implied_probability_pct": 13.1,
+      "implied_probability_pct": 1.15,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -347,54 +387,14 @@
     {
       "question": "Will Bitcoin dip to $47,500 in December?",
       "outcome": "No",
-      "market_price": 0.869,
-      "volume_24h": 242905.42,
-      "liquidity": 56513.38,
-      "spread": 0.006,
+      "market_price": 0.9885,
+      "volume_24h": 237172.97,
+      "liquidity": 84299.94,
+      "spread": 0.001,
       "end_date": "2027-01-01T05:00:00Z",
       "market_id": "8024604",
-      "implied_probability_pct": 86.9,
+      "implied_probability_pct": 98.85,
       "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Florida vs. Nebraska",
-      "outcome": "Florida",
-      "market_price": 0.385,
-      "volume_24h": 240754.6,
-      "liquidity": 248340.78,
-      "spread": 0.01,
-      "end_date": "2026-12-31T17:00:00Z",
-      "market_id": "7972846",
-      "implied_probability_pct": 38.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Florida vs. Nebraska",
-      "outcome": "Nebraska",
-      "market_price": 0.615,
-      "volume_24h": 240754.6,
-      "liquidity": 248340.78,
-      "spread": 0.01,
-      "end_date": "2026-12-31T17:00:00Z",
-      "market_id": "7972846",
-      "implied_probability_pct": 61.5,
-      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -407,14 +407,14 @@
     {
       "question": "US x Cuba effective ceasefire continues through December 31, 2026?",
       "outcome": "Yes",
-      "market_price": 0.9725,
-      "volume_24h": 224289.86,
-      "liquidity": 20214.31,
-      "spread": 0.001,
+      "market_price": 0.974,
+      "volume_24h": 199256.66,
+      "liquidity": 6937.07,
+      "spread": 0.014,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "8102654",
-      "implied_probability_pct": 97.25,
-      "liquidity_tier": "中",
+      "implied_probability_pct": 97.4,
+      "liquidity_tier": "低",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -427,13 +427,173 @@
     {
       "question": "US x Cuba effective ceasefire continues through December 31, 2026?",
       "outcome": "No",
-      "market_price": 0.0275,
-      "volume_24h": 224289.86,
-      "liquidity": 20214.31,
-      "spread": 0.001,
+      "market_price": 0.026,
+      "volume_24h": 199256.66,
+      "liquidity": 6937.07,
+      "spread": 0.014,
       "end_date": "2027-01-01T04:59:00Z",
       "market_id": "8102654",
-      "implied_probability_pct": 2.75,
+      "implied_probability_pct": 2.6,
+      "liquidity_tier": "低",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Colorado Avalanche vs. Utah",
+      "outcome": "Colorado Avalanche",
+      "market_price": 0.555,
+      "volume_24h": 183353.23,
+      "liquidity": 413504.68,
+      "spread": 0.01,
+      "end_date": "2026-12-31T23:00:00Z",
+      "market_id": "8083572",
+      "implied_probability_pct": 55.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Colorado Avalanche vs. Utah",
+      "outcome": "Utah",
+      "market_price": 0.445,
+      "volume_24h": 183353.23,
+      "liquidity": 413504.68,
+      "spread": 0.01,
+      "end_date": "2026-12-31T23:00:00Z",
+      "market_id": "8083572",
+      "implied_probability_pct": 44.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Israel x Iran ceasefire continues through January 1, 2027?",
+      "outcome": "Yes",
+      "market_price": 0.885,
+      "volume_24h": 178711.75,
+      "liquidity": 21550.48,
+      "spread": 0.01,
+      "end_date": "2027-01-02T04:59:00Z",
+      "market_id": "8139999",
+      "implied_probability_pct": 88.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Israel x Iran ceasefire continues through January 1, 2027?",
+      "outcome": "No",
+      "market_price": 0.115,
+      "volume_24h": 178711.75,
+      "liquidity": 21550.48,
+      "spread": 0.01,
+      "end_date": "2027-01-02T04:59:00Z",
+      "market_id": "8139999",
+      "implied_probability_pct": 11.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will François Hollande win the 2027 French presidential election?",
+      "outcome": "Yes",
+      "market_price": 0.063,
+      "volume_24h": 165015.12,
+      "liquidity": 435291.0,
+      "spread": 0.002,
+      "end_date": "2027-04-19T03:59:00Z",
+      "market_id": "679028",
+      "implied_probability_pct": 6.3,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will François Hollande win the 2027 French presidential election?",
+      "outcome": "No",
+      "market_price": 0.937,
+      "volume_24h": 165015.12,
+      "liquidity": 435291.0,
+      "spread": 0.002,
+      "end_date": "2027-04-19T03:59:00Z",
+      "market_id": "679028",
+      "implied_probability_pct": 93.7,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "USC vs. Ole Miss: O/U 71.5",
+      "outcome": "Over",
+      "market_price": 0.31,
+      "volume_24h": 163025.8,
+      "liquidity": 39283.62,
+      "spread": 0.02,
+      "end_date": "2026-12-31T20:45:00Z",
+      "market_id": "7972996",
+      "implied_probability_pct": 31.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "USC vs. Ole Miss: O/U 71.5",
+      "outcome": "Under",
+      "market_price": 0.69,
+      "volume_24h": 163025.8,
+      "liquidity": 39283.62,
+      "spread": 0.02,
+      "end_date": "2026-12-31T20:45:00Z",
+      "market_id": "7972996",
+      "implied_probability_pct": 69.0,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -448,8 +608,8 @@
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "outcome": "Yes",
       "market_price": 0.085,
-      "volume_24h": 208490.82,
-      "liquidity": 880799.24,
+      "volume_24h": 157389.61,
+      "liquidity": 806680.8,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215012",
@@ -468,8 +628,8 @@
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "outcome": "No",
       "market_price": 0.915,
-      "volume_24h": 208490.82,
-      "liquidity": 880799.24,
+      "volume_24h": 157389.61,
+      "liquidity": 806680.8,
       "spread": 0.01,
       "end_date": "2027-01-28T04:59:00Z",
       "market_id": "3215012",
@@ -485,16 +645,96 @@
       "order_authorized": false
     },
     {
-      "question": "Spurs vs. Hornets",
-      "outcome": "Spurs",
+      "question": "Lakers vs. Pelicans",
+      "outcome": "Lakers",
+      "market_price": 0.825,
+      "volume_24h": 149653.38,
+      "liquidity": 199173.44,
+      "spread": 0.01,
+      "end_date": "2027-01-01T01:00:00Z",
+      "market_id": "7908823",
+      "implied_probability_pct": 82.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Lakers vs. Pelicans",
+      "outcome": "Pelicans",
+      "market_price": 0.175,
+      "volume_24h": 149653.38,
+      "liquidity": 199173.44,
+      "spread": 0.01,
+      "end_date": "2027-01-01T01:00:00Z",
+      "market_id": "7908823",
+      "implied_probability_pct": 17.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "USC vs. Ole Miss: O/U 69.5",
+      "outcome": "Over",
+      "market_price": 0.355,
+      "volume_24h": 139525.37,
+      "liquidity": 144891.53,
+      "spread": 0.01,
+      "end_date": "2026-12-31T20:45:00Z",
+      "market_id": "7972995",
+      "implied_probability_pct": 35.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "USC vs. Ole Miss: O/U 69.5",
+      "outcome": "Under",
+      "market_price": 0.645,
+      "volume_24h": 139525.37,
+      "liquidity": 144891.53,
+      "spread": 0.01,
+      "end_date": "2026-12-31T20:45:00Z",
+      "market_id": "7972995",
+      "implied_probability_pct": 64.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Israel x Iran ceasefire continues through January 3, 2027?",
+      "outcome": "Yes",
       "market_price": 0.775,
-      "volume_24h": 183152.17,
-      "liquidity": 416793.3,
-      "spread": 0.01,
-      "end_date": "2026-12-31T18:00:00Z",
-      "market_id": "7908705",
+      "volume_24h": 116389.3,
+      "liquidity": 23111.2,
+      "spread": 0.03,
+      "end_date": "2027-01-04T04:59:00Z",
+      "market_id": "8139994",
       "implied_probability_pct": 77.5,
-      "liquidity_tier": "高",
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -505,15 +745,75 @@
       "order_authorized": false
     },
     {
-      "question": "Spurs vs. Hornets",
-      "outcome": "Hornets",
+      "question": "Israel x Iran ceasefire continues through January 3, 2027?",
+      "outcome": "No",
       "market_price": 0.225,
-      "volume_24h": 183152.17,
-      "liquidity": 416793.3,
-      "spread": 0.01,
-      "end_date": "2026-12-31T18:00:00Z",
-      "market_id": "7908705",
+      "volume_24h": 116389.3,
+      "liquidity": 23111.2,
+      "spread": 0.03,
+      "end_date": "2027-01-04T04:59:00Z",
+      "market_id": "8139994",
       "implied_probability_pct": 22.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Grok 5 be released by December 31, 2026?",
+      "outcome": "Yes",
+      "market_price": 0.6515,
+      "volume_24h": 115422.82,
+      "liquidity": 5866.51,
+      "spread": 0.095,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "2874991",
+      "implied_probability_pct": 65.15,
+      "liquidity_tier": "低",
+      "risk_flags": [
+        "买卖价差偏大"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Grok 5 be released by December 31, 2026?",
+      "outcome": "No",
+      "market_price": 0.3485,
+      "volume_24h": 115422.82,
+      "liquidity": 5866.51,
+      "spread": 0.095,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "2874991",
+      "implied_probability_pct": 34.85,
+      "liquidity_tier": "低",
+      "risk_flags": [
+        "买卖价差偏大"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spread: Notre Dame (-10.5)",
+      "outcome": "Notre Dame",
+      "market_price": 0.475,
+      "volume_24h": 112535.75,
+      "liquidity": 194494.97,
+      "spread": 0.01,
+      "end_date": "2027-01-01T17:00:00Z",
+      "market_id": "7973076",
+      "implied_probability_pct": 47.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -525,315 +825,15 @@
       "order_authorized": false
     },
     {
-      "question": "US x Iran effective ceasefire continues through January 15, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.08,
-      "volume_24h": 172426.5,
-      "liquidity": 32799.22,
-      "spread": 0.02,
-      "end_date": "2027-01-16T04:59:00Z",
-      "market_id": "7503885",
-      "implied_probability_pct": 8.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "US x Iran effective ceasefire continues through January 15, 2027?",
-      "outcome": "No",
-      "market_price": 0.92,
-      "volume_24h": 172426.5,
-      "liquidity": 32799.22,
-      "spread": 0.02,
-      "end_date": "2027-01-16T04:59:00Z",
-      "market_id": "7503885",
-      "implied_probability_pct": 92.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through January 2, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.77,
-      "volume_24h": 144449.45,
-      "liquidity": 17906.56,
-      "spread": 0.02,
-      "end_date": "2027-01-03T04:59:00Z",
-      "market_id": "8139997",
-      "implied_probability_pct": 77.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through January 2, 2027?",
-      "outcome": "No",
-      "market_price": 0.23,
-      "volume_24h": 144449.45,
-      "liquidity": 17906.56,
-      "spread": 0.02,
-      "end_date": "2027-01-03T04:59:00Z",
-      "market_id": "8139997",
-      "implied_probability_pct": 23.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "US x Iran effective ceasefire continues through January 31, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.0635,
-      "volume_24h": 142729.48,
-      "liquidity": 58694.58,
-      "spread": 0.007,
-      "end_date": "2027-02-01T04:59:00Z",
-      "market_id": "7488576",
-      "implied_probability_pct": 6.35,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "US x Iran effective ceasefire continues through January 31, 2027?",
-      "outcome": "No",
-      "market_price": 0.9365,
-      "volume_24h": 142729.48,
-      "liquidity": 58694.58,
-      "spread": 0.007,
-      "end_date": "2027-02-01T04:59:00Z",
-      "market_id": "7488576",
-      "implied_probability_pct": 93.65,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through January 1, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.84,
-      "volume_24h": 132774.29,
-      "liquidity": 11976.16,
-      "spread": 0.02,
-      "end_date": "2027-01-02T04:59:00Z",
-      "market_id": "8139999",
-      "implied_probability_pct": 84.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through January 1, 2027?",
-      "outcome": "No",
-      "market_price": 0.16,
-      "volume_24h": 132774.29,
-      "liquidity": 11976.16,
-      "spread": 0.02,
-      "end_date": "2027-01-02T04:59:00Z",
-      "market_id": "8139999",
-      "implied_probability_pct": 16.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "US x Cuba effective ceasefire continues through January 15, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.655,
-      "volume_24h": 122327.69,
-      "liquidity": 59506.94,
+      "question": "Spread: Notre Dame (-10.5)",
+      "outcome": "Iowa",
+      "market_price": 0.525,
+      "volume_24h": 112535.75,
+      "liquidity": 194494.97,
       "spread": 0.01,
-      "end_date": "2027-01-16T04:59:00Z",
-      "market_id": "8102655",
-      "implied_probability_pct": 65.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "US x Cuba effective ceasefire continues through January 15, 2027?",
-      "outcome": "No",
-      "market_price": 0.345,
-      "volume_24h": 122327.69,
-      "liquidity": 59506.94,
-      "spread": 0.01,
-      "end_date": "2027-01-16T04:59:00Z",
-      "market_id": "8102655",
-      "implied_probability_pct": 34.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Al Ittihad Saudi Club win on 2026-12-31?",
-      "outcome": "Yes",
-      "market_price": 0.655,
-      "volume_24h": 119714.6,
-      "liquidity": 79579.43,
-      "spread": 0.01,
-      "end_date": "2026-12-31T17:00:00Z",
-      "market_id": "8077292",
-      "implied_probability_pct": 65.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Al Ittihad Saudi Club win on 2026-12-31?",
-      "outcome": "No",
-      "market_price": 0.345,
-      "volume_24h": 119714.6,
-      "liquidity": 79579.43,
-      "spread": 0.01,
-      "end_date": "2026-12-31T17:00:00Z",
-      "market_id": "8077292",
-      "implied_probability_pct": 34.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will François Hollande win the 2027 French presidential election?",
-      "outcome": "Yes",
-      "market_price": 0.0635,
-      "volume_24h": 119122.62,
-      "liquidity": 469217.73,
-      "spread": 0.007,
-      "end_date": "2027-04-19T03:59:00Z",
-      "market_id": "679028",
-      "implied_probability_pct": 6.35,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will François Hollande win the 2027 French presidential election?",
-      "outcome": "No",
-      "market_price": 0.9365,
-      "volume_24h": 119122.62,
-      "liquidity": 469217.73,
-      "spread": 0.007,
-      "end_date": "2027-04-19T03:59:00Z",
-      "market_id": "679028",
-      "implied_probability_pct": 93.65,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Los Angeles Lakers win the 2027 NBA Finals?",
-      "outcome": "Yes",
-      "market_price": 0.0525,
-      "volume_24h": 109888.94,
-      "liquidity": 256326.15,
-      "spread": 0.001,
-      "end_date": "2027-07-01T03:59:00Z",
-      "market_id": "2243316",
-      "implied_probability_pct": 5.25,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Los Angeles Lakers win the 2027 NBA Finals?",
-      "outcome": "No",
-      "market_price": 0.9475,
-      "volume_24h": 109888.94,
-      "liquidity": 256326.15,
-      "spread": 0.001,
-      "end_date": "2027-07-01T03:59:00Z",
-      "market_id": "2243316",
-      "implied_probability_pct": 94.75,
+      "end_date": "2027-01-01T17:00:00Z",
+      "market_id": "7973076",
+      "implied_probability_pct": 52.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -847,13 +847,13 @@
     {
       "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
       "outcome": "Yes",
-      "market_price": 0.185,
-      "volume_24h": 107102.89,
-      "liquidity": 150280.74,
+      "market_price": 0.175,
+      "volume_24h": 108379.55,
+      "liquidity": 137526.31,
       "spread": 0.01,
       "end_date": "2027-07-01T03:59:00Z",
       "market_id": "7559111",
-      "implied_probability_pct": 18.5,
+      "implied_probability_pct": 17.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -867,13 +867,13 @@
     {
       "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
       "outcome": "No",
-      "market_price": 0.815,
-      "volume_24h": 107102.89,
-      "liquidity": 150280.74,
+      "market_price": 0.825,
+      "volume_24h": 108379.55,
+      "liquidity": 137526.31,
       "spread": 0.01,
       "end_date": "2027-07-01T03:59:00Z",
       "market_id": "7559111",
-      "implied_probability_pct": 81.5,
+      "implied_probability_pct": 82.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -885,15 +885,15 @@
       "order_authorized": false
     },
     {
-      "question": "Israel x Iran ceasefire continues through January 3, 2027?",
+      "question": "US x Cuba effective ceasefire continues through January 15, 2027?",
       "outcome": "Yes",
-      "market_price": 0.73,
-      "volume_24h": 98817.17,
-      "liquidity": 23764.87,
+      "market_price": 0.67,
+      "volume_24h": 101310.16,
+      "liquidity": 65918.34,
       "spread": 0.02,
-      "end_date": "2027-01-04T04:59:00Z",
-      "market_id": "8139994",
-      "implied_probability_pct": 73.0,
+      "end_date": "2027-01-16T04:59:00Z",
+      "market_id": "8102655",
+      "implied_probability_pct": 67.0,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -905,15 +905,15 @@
       "order_authorized": false
     },
     {
-      "question": "Israel x Iran ceasefire continues through January 3, 2027?",
+      "question": "US x Cuba effective ceasefire continues through January 15, 2027?",
       "outcome": "No",
-      "market_price": 0.27,
-      "volume_24h": 98817.17,
-      "liquidity": 23764.87,
+      "market_price": 0.33,
+      "volume_24h": 101310.16,
+      "liquidity": 65918.34,
       "spread": 0.02,
-      "end_date": "2027-01-04T04:59:00Z",
-      "market_id": "8139994",
-      "implied_probability_pct": 27.0,
+      "end_date": "2027-01-16T04:59:00Z",
+      "market_id": "8102655",
+      "implied_probability_pct": 33.0,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -925,15 +925,15 @@
       "order_authorized": false
     },
     {
-      "question": "US x Cuba effective ceasefire continues through February 28, 2027?",
+      "question": "Iran full airspace closure by December 31?",
       "outcome": "Yes",
-      "market_price": 0.445,
-      "volume_24h": 95384.71,
-      "liquidity": 14704.47,
-      "spread": 0.01,
-      "end_date": "2027-03-01T04:59:00Z",
-      "market_id": "8123290",
-      "implied_probability_pct": 44.5,
+      "market_price": 0.0185,
+      "volume_24h": 101071.98,
+      "liquidity": 37921.8,
+      "spread": 0.027,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "3128768",
+      "implied_probability_pct": 1.85,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -945,15 +945,15 @@
       "order_authorized": false
     },
     {
-      "question": "US x Cuba effective ceasefire continues through February 28, 2027?",
+      "question": "Iran full airspace closure by December 31?",
       "outcome": "No",
-      "market_price": 0.555,
-      "volume_24h": 95384.71,
-      "liquidity": 14704.47,
-      "spread": 0.01,
-      "end_date": "2027-03-01T04:59:00Z",
-      "market_id": "8123290",
-      "implied_probability_pct": 55.5,
+      "market_price": 0.9815,
+      "volume_24h": 101071.98,
+      "liquidity": 37921.8,
+      "spread": 0.027,
+      "end_date": "2027-01-01T04:59:00Z",
+      "market_id": "3128768",
+      "implied_probability_pct": 98.15,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -967,14 +967,14 @@
     {
       "question": "Will China invade Taiwan by June 30, 2027?",
       "outcome": "Yes",
-      "market_price": 0.07,
-      "volume_24h": 95110.37,
-      "liquidity": 110771.43,
-      "spread": 0.002,
+      "market_price": 0.0885,
+      "volume_24h": 100136.0,
+      "liquidity": 96041.25,
+      "spread": 0.003,
       "end_date": "2027-07-01T03:59:00Z",
       "market_id": "1811266",
-      "implied_probability_pct": 7.0,
-      "liquidity_tier": "高",
+      "implied_probability_pct": 8.85,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -987,14 +987,14 @@
     {
       "question": "Will China invade Taiwan by June 30, 2027?",
       "outcome": "No",
-      "market_price": 0.93,
-      "volume_24h": 95110.37,
-      "liquidity": 110771.43,
-      "spread": 0.002,
+      "market_price": 0.9115,
+      "volume_24h": 100136.0,
+      "liquidity": 96041.25,
+      "spread": 0.003,
       "end_date": "2027-07-01T03:59:00Z",
       "market_id": "1811266",
-      "implied_probability_pct": 93.0,
-      "liquidity_tier": "高",
+      "implied_probability_pct": 91.15,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -1007,19 +1007,19 @@
   ],
   "logs": [
     {
-      "timestamp": "2026-12-31T17:10:06.443613+00:00",
-      "message": "公开市场扫描完成：获取 100 个市场，整理 98 个二元结果，展示成交量靠前的 50 项。"
+      "timestamp": "2026-12-31T22:39:12.755902+00:00",
+      "message": "公开市场扫描完成：获取 100 个市场，整理 106 个二元结果，展示成交量靠前的 50 项。"
     },
     {
-      "timestamp": "2026-12-31T17:10:06.443613+00:00",
+      "timestamp": "2026-12-31T22:39:12.755902+00:00",
       "message": "已运行流动性与风险标记；独立概率模型尚未校准，因此所有市场均为观察，不产生自动买卖信号。"
     },
     {
-      "timestamp": "2026-12-31T17:10:06.443613+00:00",
+      "timestamp": "2026-12-31T22:39:12.755902+00:00",
       "message": "模拟风控引擎已加入：单笔上限为初始资金 6%，最多 5 个持仓，模拟手续费按 2% 保守估算；本轮未生成模拟成交。"
     },
     {
-      "timestamp": "2026-12-31T17:10:06.443613+00:00",
+      "timestamp": "2026-12-31T22:39:12.755902+00:00",
       "message": "真实钱包连接、私钥访问和真实订单执行均关闭。"
     }
   ],
