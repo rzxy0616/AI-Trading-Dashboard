@@ -1,79 +1,19 @@
 {
   "mode": "PAPER_ONLY_NO_ORDER_EXECUTION",
-  "timestamp": "2027-01-01T18:52:12.728243+00:00",
+  "timestamp": "2027-01-02T00:18:39.407245+00:00",
   "markets_received": 100,
-  "binary_outcomes_normalized": 136,
+  "binary_outcomes_normalized": 128,
   "markets": [
     {
-      "question": "Israel x Iran ceasefire continues through January 2, 2027?",
+      "question": "Israel x Iran ceasefire continues through January 1, 2027?",
       "outcome": "Yes",
-      "market_price": 0.595,
-      "volume_24h": 1293592.42,
-      "liquidity": 89333.96,
-      "spread": 0.01,
-      "end_date": "2027-01-03T04:59:00Z",
-      "market_id": "8139997",
-      "implied_probability_pct": 59.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through January 2, 2027?",
-      "outcome": "No",
-      "market_price": 0.405,
-      "volume_24h": 1293592.42,
-      "liquidity": 89333.96,
-      "spread": 0.01,
-      "end_date": "2027-01-03T04:59:00Z",
-      "market_id": "8139997",
-      "implied_probability_pct": 40.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Iowa vs. Notre Dame",
-      "outcome": "Iowa",
-      "market_price": 0.135,
-      "volume_24h": 1192644.5,
-      "liquidity": 642134.37,
-      "spread": 0.01,
-      "end_date": "2027-01-01T17:00:00Z",
-      "market_id": "7973054",
-      "implied_probability_pct": 13.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Iowa vs. Notre Dame",
-      "outcome": "Notre Dame",
-      "market_price": 0.865,
-      "volume_24h": 1192644.5,
-      "liquidity": 642134.37,
-      "spread": 0.01,
-      "end_date": "2027-01-01T17:00:00Z",
-      "market_id": "7973054",
-      "implied_probability_pct": 86.5,
+      "market_price": 0.956,
+      "volume_24h": 5536844.18,
+      "liquidity": 145819.33,
+      "spread": 0.002,
+      "end_date": "2027-01-02T04:59:00Z",
+      "market_id": "8139999",
+      "implied_probability_pct": 95.6,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -86,15 +26,15 @@
     },
     {
       "question": "Israel x Iran ceasefire continues through January 1, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.9235,
-      "volume_24h": 1046940.21,
-      "liquidity": 47255.1,
-      "spread": 0.001,
+      "outcome": "No",
+      "market_price": 0.044,
+      "volume_24h": 5536844.18,
+      "liquidity": 145819.33,
+      "spread": 0.002,
       "end_date": "2027-01-02T04:59:00Z",
       "market_id": "8139999",
-      "implied_probability_pct": 92.35,
-      "liquidity_tier": "中",
+      "implied_probability_pct": 4.4,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -105,16 +45,36 @@
       "order_authorized": false
     },
     {
-      "question": "Israel x Iran ceasefire continues through January 1, 2027?",
+      "question": "Iran leadership change by January 31, 2027?",
+      "outcome": "Yes",
+      "market_price": 0.6225,
+      "volume_24h": 1024393.63,
+      "liquidity": 112211.35,
+      "spread": 0.025,
+      "end_date": "2027-02-01T04:59:00Z",
+      "market_id": "8114514",
+      "implied_probability_pct": 62.25,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Iran leadership change by January 31, 2027?",
       "outcome": "No",
-      "market_price": 0.0765,
-      "volume_24h": 1046940.21,
-      "liquidity": 47255.1,
-      "spread": 0.001,
-      "end_date": "2027-01-02T04:59:00Z",
-      "market_id": "8139999",
-      "implied_probability_pct": 7.65,
-      "liquidity_tier": "中",
+      "market_price": 0.3775,
+      "volume_24h": 1024393.63,
+      "liquidity": 112211.35,
+      "spread": 0.025,
+      "end_date": "2027-02-01T04:59:00Z",
+      "market_id": "8114514",
+      "implied_probability_pct": 37.75,
+      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -128,8 +88,8 @@
       "question": "Will China invade Taiwan by December 31, 2027?",
       "outcome": "Yes",
       "market_price": 0.085,
-      "volume_24h": 598641.43,
-      "liquidity": 915423.73,
+      "volume_24h": 975202.67,
+      "liquidity": 827077.59,
       "spread": 0.01,
       "end_date": "2028-01-01T04:59:00Z",
       "market_id": "1633611",
@@ -148,8 +108,8 @@
       "question": "Will China invade Taiwan by December 31, 2027?",
       "outcome": "No",
       "market_price": 0.915,
-      "volume_24h": 598641.43,
-      "liquidity": 915423.73,
+      "volume_24h": 975202.67,
+      "liquidity": 827077.59,
       "spread": 0.01,
       "end_date": "2028-01-01T04:59:00Z",
       "market_id": "1633611",
@@ -165,415 +125,15 @@
       "order_authorized": false
     },
     {
-      "question": "Leeds United FC vs. Everton FC: O/U 2.5",
-      "outcome": "Over",
-      "market_price": 0.425,
-      "volume_24h": 482373.72,
-      "liquidity": 449738.52,
-      "spread": 0.01,
-      "end_date": "2027-01-01T20:00:00Z",
-      "market_id": "8028497",
-      "implied_probability_pct": 42.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Leeds United FC vs. Everton FC: O/U 2.5",
-      "outcome": "Under",
-      "market_price": 0.575,
-      "volume_24h": 482373.72,
-      "liquidity": 449738.52,
-      "spread": 0.01,
-      "end_date": "2027-01-01T20:00:00Z",
-      "market_id": "8028497",
-      "implied_probability_pct": 57.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Spurs vs. Wizards",
-      "outcome": "Spurs",
-      "market_price": 0.825,
-      "volume_24h": 407277.54,
-      "liquidity": 217618.1,
-      "spread": 0.01,
-      "end_date": "2027-01-01T22:00:00Z",
-      "market_id": "7908836",
-      "implied_probability_pct": 82.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Spurs vs. Wizards",
-      "outcome": "Wizards",
-      "market_price": 0.175,
-      "volume_24h": 407277.54,
-      "liquidity": 217618.1,
-      "spread": 0.01,
-      "end_date": "2027-01-01T22:00:00Z",
-      "market_id": "7908836",
-      "implied_probability_pct": 17.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through January 3, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.54,
-      "volume_24h": 392428.2,
-      "liquidity": 38866.44,
-      "spread": 0.02,
-      "end_date": "2027-01-04T04:59:00Z",
-      "market_id": "8139994",
-      "implied_probability_pct": 54.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through January 3, 2027?",
-      "outcome": "No",
-      "market_price": 0.46,
-      "volume_24h": 392428.2,
-      "liquidity": 38866.44,
-      "spread": 0.02,
-      "end_date": "2027-01-04T04:59:00Z",
-      "market_id": "8139994",
-      "implied_probability_pct": 46.0,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "outcome": "Yes",
-      "market_price": 0.915,
-      "volume_24h": 379111.91,
-      "liquidity": 1527479.31,
-      "spread": 0.01,
-      "end_date": "2027-01-28T04:59:00Z",
-      "market_id": "3215013",
-      "implied_probability_pct": 91.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "outcome": "No",
-      "market_price": 0.085,
-      "volume_24h": 379111.91,
-      "liquidity": 1527479.31,
-      "spread": 0.01,
-      "end_date": "2027-01-28T04:59:00Z",
-      "market_id": "3215013",
-      "implied_probability_pct": 8.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Everton FC win on 2027-01-01?",
-      "outcome": "Yes",
-      "market_price": 0.205,
-      "volume_24h": 376425.64,
-      "liquidity": 952190.92,
-      "spread": 0.01,
-      "end_date": "2027-01-01T20:00:00Z",
-      "market_id": "8028157",
-      "implied_probability_pct": 20.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Everton FC win on 2027-01-01?",
-      "outcome": "No",
-      "market_price": 0.795,
-      "volume_24h": 376425.64,
-      "liquidity": 952190.92,
-      "spread": 0.01,
-      "end_date": "2027-01-01T20:00:00Z",
-      "market_id": "8028157",
-      "implied_probability_pct": 79.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Cuban regime falls by January 31, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.0225,
-      "volume_24h": 376219.91,
-      "liquidity": 240560.72,
-      "spread": 0.001,
-      "end_date": "2027-02-01T04:59:00Z",
-      "market_id": "8087888",
-      "implied_probability_pct": 2.25,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Cuban regime falls by January 31, 2027?",
-      "outcome": "No",
-      "market_price": 0.9775,
-      "volume_24h": 376219.91,
-      "liquidity": 240560.72,
-      "spread": 0.001,
-      "end_date": "2027-02-01T04:59:00Z",
-      "market_id": "8087888",
-      "implied_probability_pct": 97.75,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Spread: Notre Dame (-10.5)",
-      "outcome": "Notre Dame",
-      "market_price": 0.545,
-      "volume_24h": 345364.94,
-      "liquidity": 278783.18,
-      "spread": 0.01,
-      "end_date": "2027-01-01T17:00:00Z",
-      "market_id": "7973076",
-      "implied_probability_pct": 54.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Spread: Notre Dame (-10.5)",
-      "outcome": "Iowa",
-      "market_price": 0.455,
-      "volume_24h": 345364.94,
-      "liquidity": 278783.18,
-      "spread": 0.01,
-      "end_date": "2027-01-01T17:00:00Z",
-      "market_id": "7973076",
-      "implied_probability_pct": 45.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will CMI declare a Millennium Prize Problem solved by December 31, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.085,
-      "volume_24h": 324843.64,
-      "liquidity": 191758.73,
-      "spread": 0.01,
-      "end_date": "2028-01-01T04:59:00Z",
-      "market_id": "3090817",
-      "implied_probability_pct": 8.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will CMI declare a Millennium Prize Problem solved by December 31, 2027?",
-      "outcome": "No",
-      "market_price": 0.915,
-      "volume_24h": 324843.64,
-      "liquidity": 191758.73,
-      "spread": 0.01,
-      "end_date": "2028-01-01T04:59:00Z",
-      "market_id": "3090817",
-      "implied_probability_pct": 91.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will JD Vance win the 2028 US Presidential Election?",
-      "outcome": "Yes",
-      "market_price": 0.1115,
-      "volume_24h": 294188.89,
-      "liquidity": 822340.75,
-      "spread": 0.005,
-      "end_date": "2028-11-08T04:59:00Z",
-      "market_id": "561229",
-      "implied_probability_pct": 11.15,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will JD Vance win the 2028 US Presidential Election?",
-      "outcome": "No",
-      "market_price": 0.8885,
-      "volume_24h": 294188.89,
-      "liquidity": 822340.75,
-      "spread": 0.005,
-      "end_date": "2028-11-08T04:59:00Z",
-      "market_id": "561229",
-      "implied_probability_pct": 88.85,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Leeds United FC win on 2027-01-01?",
-      "outcome": "Yes",
-      "market_price": 0.525,
-      "volume_24h": 274308.27,
-      "liquidity": 1024756.05,
-      "spread": 0.01,
-      "end_date": "2027-01-01T20:00:00Z",
-      "market_id": "8028155",
-      "implied_probability_pct": 52.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Leeds United FC win on 2027-01-01?",
-      "outcome": "No",
+      "question": "Minnesota Wild vs. Pittsburgh Penguins",
+      "outcome": "Minnesota Wild",
       "market_price": 0.475,
-      "volume_24h": 274308.27,
-      "liquidity": 1024756.05,
+      "volume_24h": 794692.17,
+      "liquidity": 80786.68,
       "spread": 0.01,
-      "end_date": "2027-01-01T20:00:00Z",
-      "market_id": "8028155",
+      "end_date": "2027-01-01T23:00:00Z",
+      "market_id": "8090899",
       "implied_probability_pct": 47.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "US x Iran effective ceasefire continues through January 2, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.51,
-      "volume_24h": 233403.08,
-      "liquidity": 15202.34,
-      "spread": 0.02,
-      "end_date": "2027-01-03T04:59:00Z",
-      "market_id": "8165524",
-      "implied_probability_pct": 51.0,
       "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
@@ -585,336 +145,16 @@
       "order_authorized": false
     },
     {
-      "question": "US x Iran effective ceasefire continues through January 2, 2027?",
-      "outcome": "No",
-      "market_price": 0.49,
-      "volume_24h": 233403.08,
-      "liquidity": 15202.34,
-      "spread": 0.02,
-      "end_date": "2027-01-03T04:59:00Z",
-      "market_id": "8165524",
-      "implied_probability_pct": 49.0,
+      "question": "Minnesota Wild vs. Pittsburgh Penguins",
+      "outcome": "Pittsburgh Penguins",
+      "market_price": 0.525,
+      "volume_24h": 794692.17,
+      "liquidity": 80786.68,
+      "spread": 0.01,
+      "end_date": "2027-01-01T23:00:00Z",
+      "market_id": "8090899",
+      "implied_probability_pct": 52.5,
       "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Iran leadership change by January 31, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.101,
-      "volume_24h": 214825.45,
-      "liquidity": 89518.1,
-      "spread": 0.01,
-      "end_date": "2027-02-01T04:59:00Z",
-      "market_id": "8114514",
-      "implied_probability_pct": 10.1,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Iran leadership change by January 31, 2027?",
-      "outcome": "No",
-      "market_price": 0.899,
-      "volume_24h": 214825.45,
-      "liquidity": 89518.1,
-      "spread": 0.01,
-      "end_date": "2027-02-01T04:59:00Z",
-      "market_id": "8114514",
-      "implied_probability_pct": 89.9,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Burnley FC win on 2027-01-01?",
-      "outcome": "Yes",
-      "market_price": 0.2995,
-      "volume_24h": 194938.55,
-      "liquidity": 161874.56,
-      "spread": 0.001,
-      "end_date": "2027-01-01T17:30:00Z",
-      "market_id": "8095459",
-      "implied_probability_pct": 29.95,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will Burnley FC win on 2027-01-01?",
-      "outcome": "No",
-      "market_price": 0.7005,
-      "volume_24h": 194938.55,
-      "liquidity": 161874.56,
-      "spread": 0.001,
-      "end_date": "2027-01-01T17:30:00Z",
-      "market_id": "8095459",
-      "implied_probability_pct": 70.05,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through January 4, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.505,
-      "volume_24h": 163696.03,
-      "liquidity": 37647.85,
-      "spread": 0.01,
-      "end_date": "2027-01-05T04:59:00Z",
-      "market_id": "8139995",
-      "implied_probability_pct": 50.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through January 4, 2027?",
-      "outcome": "No",
-      "market_price": 0.495,
-      "volume_24h": 163696.03,
-      "liquidity": 37647.85,
-      "spread": 0.01,
-      "end_date": "2027-01-05T04:59:00Z",
-      "market_id": "8139995",
-      "implied_probability_pct": 49.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through January 31, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.325,
-      "volume_24h": 153951.58,
-      "liquidity": 98018.01,
-      "spread": 0.01,
-      "end_date": "2027-02-01T04:59:00Z",
-      "market_id": "7669610",
-      "implied_probability_pct": 32.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Israel x Iran ceasefire continues through January 31, 2027?",
-      "outcome": "No",
-      "market_price": 0.675,
-      "volume_24h": 153951.58,
-      "liquidity": 98018.01,
-      "spread": 0.01,
-      "end_date": "2027-02-01T04:59:00Z",
-      "market_id": "7669610",
-      "implied_probability_pct": 67.5,
-      "liquidity_tier": "中",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "outcome": "Yes",
-      "market_price": 0.075,
-      "volume_24h": 140367.85,
-      "liquidity": 1079034.39,
-      "spread": 0.01,
-      "end_date": "2027-01-28T04:59:00Z",
-      "market_id": "3215012",
-      "implied_probability_pct": 7.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "outcome": "No",
-      "market_price": 0.925,
-      "volume_24h": 140367.85,
-      "liquidity": 1079034.39,
-      "spread": 0.01,
-      "end_date": "2027-01-28T04:59:00Z",
-      "market_id": "3215012",
-      "implied_probability_pct": 92.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Russia x Ukraine ceasefire by March 31, 2027?",
-      "outcome": "Yes",
-      "market_price": 0.095,
-      "volume_24h": 139615.31,
-      "liquidity": 238388.91,
-      "spread": 0.01,
-      "end_date": "2027-04-01T03:59:00Z",
-      "market_id": "5998481",
-      "implied_probability_pct": 9.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Russia x Ukraine ceasefire by March 31, 2027?",
-      "outcome": "No",
-      "market_price": 0.905,
-      "volume_24h": 139615.31,
-      "liquidity": 238388.91,
-      "spread": 0.01,
-      "end_date": "2027-04-01T03:59:00Z",
-      "market_id": "5998481",
-      "implied_probability_pct": 90.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
-      "outcome": "Yes",
-      "market_price": 0.3585,
-      "volume_24h": 139555.29,
-      "liquidity": 384225.72,
-      "spread": 0.001,
-      "end_date": "2028-11-08T04:59:00Z",
-      "market_id": "561974",
-      "implied_probability_pct": 35.85,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
-      "outcome": "No",
-      "market_price": 0.6415,
-      "volume_24h": 139555.29,
-      "liquidity": 384225.72,
-      "spread": 0.001,
-      "end_date": "2028-11-08T04:59:00Z",
-      "market_id": "561974",
-      "implied_probability_pct": 64.15,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will the Iranian regime fall before 2028?",
-      "outcome": "Yes",
-      "market_price": 0.205,
-      "volume_24h": 132337.73,
-      "liquidity": 185671.67,
-      "spread": 0.01,
-      "end_date": "2028-01-01T04:59:00Z",
-      "market_id": "5194535",
-      "implied_probability_pct": 20.5,
-      "liquidity_tier": "高",
-      "risk_flags": [
-        "基础流动性条件通过"
-      ],
-      "analysis_status": "观察",
-      "decision": "不自动交易",
-      "independent_probability": null,
-      "estimated_edge": null,
-      "order_authorized": false
-    },
-    {
-      "question": "Will the Iranian regime fall before 2028?",
-      "outcome": "No",
-      "market_price": 0.795,
-      "volume_24h": 132337.73,
-      "liquidity": 185671.67,
-      "spread": 0.01,
-      "end_date": "2028-01-01T04:59:00Z",
-      "market_id": "5194535",
-      "implied_probability_pct": 79.5,
-      "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -927,13 +167,13 @@
     {
       "question": "Spread: Georgia (-17.5)",
       "outcome": "Georgia",
-      "market_price": 0.505,
-      "volume_24h": 129835.46,
-      "liquidity": 390082.79,
+      "market_price": 0.765,
+      "volume_24h": 502798.13,
+      "liquidity": 136648.21,
       "spread": 0.01,
       "end_date": "2027-01-01T21:00:00Z",
       "market_id": "7973133",
-      "implied_probability_pct": 50.5,
+      "implied_probability_pct": 76.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -947,13 +187,13 @@
     {
       "question": "Spread: Georgia (-17.5)",
       "outcome": "BYU",
-      "market_price": 0.495,
-      "volume_24h": 129835.46,
-      "liquidity": 390082.79,
+      "market_price": 0.235,
+      "volume_24h": 502798.13,
+      "liquidity": 136648.21,
       "spread": 0.01,
       "end_date": "2027-01-01T21:00:00Z",
       "market_id": "7973133",
-      "implied_probability_pct": 49.5,
+      "implied_probability_pct": 23.5,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -965,15 +205,15 @@
       "order_authorized": false
     },
     {
-      "question": "Florida Panthers vs. Nashville Predators",
-      "outcome": "Florida Panthers",
-      "market_price": 0.585,
-      "volume_24h": 123534.15,
-      "liquidity": 316065.49,
-      "spread": 0.01,
-      "end_date": "2027-01-01T19:00:00Z",
-      "market_id": "8090879",
-      "implied_probability_pct": 58.5,
+      "question": "Cuban regime falls by January 31, 2027?",
+      "outcome": "Yes",
+      "market_price": 0.022,
+      "volume_24h": 399072.95,
+      "liquidity": 236366.84,
+      "spread": 0.002,
+      "end_date": "2027-02-01T04:59:00Z",
+      "market_id": "8087888",
+      "implied_probability_pct": 2.2,
       "liquidity_tier": "高",
       "risk_flags": [
         "基础流动性条件通过"
@@ -985,16 +225,776 @@
       "order_authorized": false
     },
     {
-      "question": "Florida Panthers vs. Nashville Predators",
-      "outcome": "Nashville Predators",
-      "market_price": 0.415,
-      "volume_24h": 123534.15,
-      "liquidity": 316065.49,
-      "spread": 0.01,
-      "end_date": "2027-01-01T19:00:00Z",
-      "market_id": "8090879",
-      "implied_probability_pct": 41.5,
+      "question": "Cuban regime falls by January 31, 2027?",
+      "outcome": "No",
+      "market_price": 0.978,
+      "volume_24h": 399072.95,
+      "liquidity": 236366.84,
+      "spread": 0.002,
+      "end_date": "2027-02-01T04:59:00Z",
+      "market_id": "8087888",
+      "implied_probability_pct": 97.8,
       "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will the Iranian regime fall by March 31, 2027?",
+      "outcome": "Yes",
+      "market_price": 0.082,
+      "volume_24h": 377176.17,
+      "liquidity": 253498.83,
+      "spread": 0.002,
+      "end_date": "2027-04-01T03:59:00Z",
+      "market_id": "7182826",
+      "implied_probability_pct": 8.2,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will the Iranian regime fall by March 31, 2027?",
+      "outcome": "No",
+      "market_price": 0.918,
+      "volume_24h": 377176.17,
+      "liquidity": 253498.83,
+      "spread": 0.002,
+      "end_date": "2027-04-01T03:59:00Z",
+      "market_id": "7182826",
+      "implied_probability_pct": 91.8,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Iran leadership change by December 31, 2027?",
+      "outcome": "Yes",
+      "market_price": 0.715,
+      "volume_24h": 336046.41,
+      "liquidity": 85831.76,
+      "spread": 0.01,
+      "end_date": "2028-01-01T04:59:00Z",
+      "market_id": "7390030",
+      "implied_probability_pct": 71.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Iran leadership change by December 31, 2027?",
+      "outcome": "No",
+      "market_price": 0.285,
+      "volume_24h": 336046.41,
+      "liquidity": 85831.76,
+      "spread": 0.01,
+      "end_date": "2028-01-01T04:59:00Z",
+      "market_id": "7390030",
+      "implied_probability_pct": 28.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spurs vs. Wizards: O/U 221.5",
+      "outcome": "Over",
+      "market_price": 0.5,
+      "volume_24h": 335700.68,
+      "liquidity": 17193.29,
+      "spread": 0.08,
+      "end_date": "2027-01-01T22:00:00Z",
+      "market_id": "8167834",
+      "implied_probability_pct": 50.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "买卖价差偏大"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spurs vs. Wizards: O/U 221.5",
+      "outcome": "Under",
+      "market_price": 0.5,
+      "volume_24h": 335700.68,
+      "liquidity": 17193.29,
+      "spread": 0.08,
+      "end_date": "2027-01-01T22:00:00Z",
+      "market_id": "8167834",
+      "implied_probability_pct": 50.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "买卖价差偏大"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will CMI declare a Millennium Prize Problem solved by December 31, 2027?",
+      "outcome": "Yes",
+      "market_price": 0.095,
+      "volume_24h": 334250.02,
+      "liquidity": 203176.48,
+      "spread": 0.01,
+      "end_date": "2028-01-01T04:59:00Z",
+      "market_id": "3090817",
+      "implied_probability_pct": 9.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will CMI declare a Millennium Prize Problem solved by December 31, 2027?",
+      "outcome": "No",
+      "market_price": 0.905,
+      "volume_24h": 334250.02,
+      "liquidity": 203176.48,
+      "spread": 0.01,
+      "end_date": "2028-01-01T04:59:00Z",
+      "market_id": "3090817",
+      "implied_probability_pct": 90.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Iran leadership change by June 30, 2027?",
+      "outcome": "Yes",
+      "market_price": 0.71,
+      "volume_24h": 304277.18,
+      "liquidity": 87975.66,
+      "spread": 0.02,
+      "end_date": "2027-07-01T03:59:00Z",
+      "market_id": "2737233",
+      "implied_probability_pct": 71.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Iran leadership change by June 30, 2027?",
+      "outcome": "No",
+      "market_price": 0.29,
+      "volume_24h": 304277.18,
+      "liquidity": 87975.66,
+      "spread": 0.02,
+      "end_date": "2027-07-01T03:59:00Z",
+      "market_id": "2737233",
+      "implied_probability_pct": 29.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will JD Vance win the 2028 US Presidential Election?",
+      "outcome": "Yes",
+      "market_price": 0.1075,
+      "volume_24h": 298255.06,
+      "liquidity": 840199.02,
+      "spread": 0.001,
+      "end_date": "2028-11-08T04:59:00Z",
+      "market_id": "561229",
+      "implied_probability_pct": 10.75,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will JD Vance win the 2028 US Presidential Election?",
+      "outcome": "No",
+      "market_price": 0.8925,
+      "volume_24h": 298255.06,
+      "liquidity": 840199.02,
+      "spread": 0.001,
+      "end_date": "2028-11-08T04:59:00Z",
+      "market_id": "561229",
+      "implied_probability_pct": 89.25,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will the Iranian regime fall before 2028?",
+      "outcome": "Yes",
+      "market_price": 0.23,
+      "volume_24h": 278442.29,
+      "liquidity": 242363.71,
+      "spread": 0.02,
+      "end_date": "2028-01-01T04:59:00Z",
+      "market_id": "5194535",
+      "implied_probability_pct": 23.0,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will the Iranian regime fall before 2028?",
+      "outcome": "No",
+      "market_price": 0.77,
+      "volume_24h": 278442.29,
+      "liquidity": 242363.71,
+      "spread": 0.02,
+      "end_date": "2028-01-01T04:59:00Z",
+      "market_id": "5194535",
+      "implied_probability_pct": 77.0,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "outcome": "Yes",
+      "market_price": 0.915,
+      "volume_24h": 242626.68,
+      "liquidity": 1776514.29,
+      "spread": 0.01,
+      "end_date": "2027-01-28T04:59:00Z",
+      "market_id": "3215013",
+      "implied_probability_pct": 91.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "outcome": "No",
+      "market_price": 0.085,
+      "volume_24h": 242626.68,
+      "liquidity": 1776514.29,
+      "spread": 0.01,
+      "end_date": "2027-01-28T04:59:00Z",
+      "market_id": "3215013",
+      "implied_probability_pct": 8.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Chris Van Hollen win the 2028 Democratic presidential nomination?",
+      "outcome": "Yes",
+      "market_price": 0.0155,
+      "volume_24h": 232325.61,
+      "liquidity": 283967.85,
+      "spread": 0.001,
+      "end_date": "2028-11-08T04:59:00Z",
+      "market_id": "559703",
+      "implied_probability_pct": 1.55,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Chris Van Hollen win the 2028 Democratic presidential nomination?",
+      "outcome": "No",
+      "market_price": 0.9845,
+      "volume_24h": 232325.61,
+      "liquidity": 283967.85,
+      "spread": 0.001,
+      "end_date": "2028-11-08T04:59:00Z",
+      "market_id": "559703",
+      "implied_probability_pct": 98.45,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "76ers vs. Bucks",
+      "outcome": "76ers",
+      "market_price": 0.825,
+      "volume_24h": 224308.32,
+      "liquidity": 324623.01,
+      "spread": 0.01,
+      "end_date": "2027-01-02T01:00:00Z",
+      "market_id": "7908847",
+      "implied_probability_pct": 82.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "76ers vs. Bucks",
+      "outcome": "Bucks",
+      "market_price": 0.175,
+      "volume_24h": 224308.32,
+      "liquidity": 324623.01,
+      "spread": 0.01,
+      "end_date": "2027-01-02T01:00:00Z",
+      "market_id": "7908847",
+      "implied_probability_pct": 17.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will the Iranian regime fall by June 30, 2027?",
+      "outcome": "Yes",
+      "market_price": 0.135,
+      "volume_24h": 223813.89,
+      "liquidity": 145063.22,
+      "spread": 0.01,
+      "end_date": "2027-07-01T03:59:00Z",
+      "market_id": "5194534",
+      "implied_probability_pct": 13.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will the Iranian regime fall by June 30, 2027?",
+      "outcome": "No",
+      "market_price": 0.865,
+      "volume_24h": 223813.89,
+      "liquidity": 145063.22,
+      "spread": 0.01,
+      "end_date": "2027-07-01T03:59:00Z",
+      "market_id": "5194534",
+      "implied_probability_pct": 86.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Celtics vs. Jazz",
+      "outcome": "Celtics",
+      "market_price": 0.745,
+      "volume_24h": 204584.53,
+      "liquidity": 320995.8,
+      "spread": 0.01,
+      "end_date": "2027-01-02T02:30:00Z",
+      "market_id": "7908861",
+      "implied_probability_pct": 74.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Celtics vs. Jazz",
+      "outcome": "Jazz",
+      "market_price": 0.255,
+      "volume_24h": 204584.53,
+      "liquidity": 320995.8,
+      "spread": 0.01,
+      "end_date": "2027-01-02T02:30:00Z",
+      "market_id": "7908861",
+      "implied_probability_pct": 25.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Magic vs. Pistons",
+      "outcome": "Magic",
+      "market_price": 0.305,
+      "volume_24h": 203118.21,
+      "liquidity": 624679.24,
+      "spread": 0.01,
+      "end_date": "2027-01-02T00:30:00Z",
+      "market_id": "7908837",
+      "implied_probability_pct": 30.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Magic vs. Pistons",
+      "outcome": "Pistons",
+      "market_price": 0.695,
+      "volume_24h": 203118.21,
+      "liquidity": 624679.24,
+      "spread": 0.01,
+      "end_date": "2027-01-02T00:30:00Z",
+      "market_id": "7908837",
+      "implied_probability_pct": 69.5,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
+      "outcome": "Yes",
+      "market_price": 0.69,
+      "volume_24h": 201481.11,
+      "liquidity": 19111.14,
+      "spread": 0.02,
+      "end_date": "2027-03-01T04:59:00Z",
+      "market_id": "3074712",
+      "implied_probability_pct": 69.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
+      "outcome": "No",
+      "market_price": 0.31,
+      "volume_24h": 201481.11,
+      "liquidity": 19111.14,
+      "spread": 0.02,
+      "end_date": "2027-03-01T04:59:00Z",
+      "market_id": "3074712",
+      "implied_probability_pct": 31.0,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "US announces end of Iranian blockade by January 31, 2027?",
+      "outcome": "Yes",
+      "market_price": 0.115,
+      "volume_24h": 197299.09,
+      "liquidity": 66656.4,
+      "spread": 0.01,
+      "end_date": "2027-02-01T04:59:00Z",
+      "market_id": "7155713",
+      "implied_probability_pct": 11.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "US announces end of Iranian blockade by January 31, 2027?",
+      "outcome": "No",
+      "market_price": 0.885,
+      "volume_24h": 197299.09,
+      "liquidity": 66656.4,
+      "spread": 0.01,
+      "end_date": "2027-02-01T04:59:00Z",
+      "market_id": "7155713",
+      "implied_probability_pct": 88.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spurs vs. Wizards: O/U 216.5",
+      "outcome": "Over",
+      "market_price": 0.7555,
+      "volume_24h": 178949.31,
+      "liquidity": 1225.45,
+      "spread": 0.469,
+      "end_date": "2027-01-01T22:00:00Z",
+      "market_id": "8176705",
+      "implied_probability_pct": 75.55,
+      "liquidity_tier": "低",
+      "risk_flags": [
+        "买卖价差偏大"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spurs vs. Wizards: O/U 216.5",
+      "outcome": "Under",
+      "market_price": 0.2445,
+      "volume_24h": 178949.31,
+      "liquidity": 1225.45,
+      "spread": 0.469,
+      "end_date": "2027-01-01T22:00:00Z",
+      "market_id": "8176705",
+      "implied_probability_pct": 24.45,
+      "liquidity_tier": "低",
+      "risk_flags": [
+        "买卖价差偏大"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Marine Le Pen win the 2027 French presidential election?",
+      "outcome": "Yes",
+      "market_price": 0.4815,
+      "volume_24h": 161978.86,
+      "liquidity": 715724.19,
+      "spread": 0.001,
+      "end_date": "2027-04-19T03:59:00Z",
+      "market_id": "679018",
+      "implied_probability_pct": 48.15,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Will Marine Le Pen win the 2027 French presidential election?",
+      "outcome": "No",
+      "market_price": 0.5185,
+      "volume_24h": 161978.86,
+      "liquidity": 715724.19,
+      "spread": 0.001,
+      "end_date": "2027-04-19T03:59:00Z",
+      "market_id": "679018",
+      "implied_probability_pct": 51.85,
+      "liquidity_tier": "高",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spurs vs. Wizards: O/U 217.5",
+      "outcome": "Over",
+      "market_price": 0.8,
+      "volume_24h": 157290.8,
+      "liquidity": 8120.11,
+      "spread": 0.12,
+      "end_date": "2027-01-01T22:00:00Z",
+      "market_id": "8167821",
+      "implied_probability_pct": 80.0,
+      "liquidity_tier": "低",
+      "risk_flags": [
+        "买卖价差偏大"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Spurs vs. Wizards: O/U 217.5",
+      "outcome": "Under",
+      "market_price": 0.2,
+      "volume_24h": 157290.8,
+      "liquidity": 8120.11,
+      "spread": 0.12,
+      "end_date": "2027-01-01T22:00:00Z",
+      "market_id": "8167821",
+      "implied_probability_pct": 20.0,
+      "liquidity_tier": "低",
+      "risk_flags": [
+        "买卖价差偏大"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Iran leadership change by March 31, 2027?",
+      "outcome": "Yes",
+      "market_price": 0.655,
+      "volume_24h": 155132.08,
+      "liquidity": 61174.69,
+      "spread": 0.03,
+      "end_date": "2027-04-01T03:59:00Z",
+      "market_id": "7390031",
+      "implied_probability_pct": 65.5,
+      "liquidity_tier": "中",
+      "risk_flags": [
+        "基础流动性条件通过"
+      ],
+      "analysis_status": "观察",
+      "decision": "不自动交易",
+      "independent_probability": null,
+      "estimated_edge": null,
+      "order_authorized": false
+    },
+    {
+      "question": "Iran leadership change by March 31, 2027?",
+      "outcome": "No",
+      "market_price": 0.345,
+      "volume_24h": 155132.08,
+      "liquidity": 61174.69,
+      "spread": 0.03,
+      "end_date": "2027-04-01T03:59:00Z",
+      "market_id": "7390031",
+      "implied_probability_pct": 34.5,
+      "liquidity_tier": "中",
       "risk_flags": [
         "基础流动性条件通过"
       ],
@@ -1007,19 +1007,19 @@
   ],
   "logs": [
     {
-      "timestamp": "2027-01-01T18:52:12.728243+00:00",
-      "message": "公开市场扫描完成：获取 100 个市场，整理 136 个二元结果，展示成交量靠前的 50 项。"
+      "timestamp": "2027-01-02T00:18:39.407245+00:00",
+      "message": "公开市场扫描完成：获取 100 个市场，整理 128 个二元结果，展示成交量靠前的 50 项。"
     },
     {
-      "timestamp": "2027-01-01T18:52:12.728243+00:00",
+      "timestamp": "2027-01-02T00:18:39.407245+00:00",
       "message": "已运行流动性与风险标记；独立概率模型尚未校准，因此所有市场均为观察，不产生自动买卖信号。"
     },
     {
-      "timestamp": "2027-01-01T18:52:12.728243+00:00",
+      "timestamp": "2027-01-02T00:18:39.407245+00:00",
       "message": "模拟风控引擎已加入：单笔上限为初始资金 6%，最多 5 个持仓，模拟手续费按 2% 保守估算；本轮未生成模拟成交。"
     },
     {
-      "timestamp": "2027-01-01T18:52:12.728243+00:00",
+      "timestamp": "2027-01-02T00:18:39.407245+00:00",
       "message": "真实钱包连接、私钥访问和真实订单执行均关闭。"
     }
   ],
