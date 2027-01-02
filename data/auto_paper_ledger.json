@@ -1,92 +1,33 @@
 {
   "mode": "AUTO_PAPER_ONLY",
   "enabled": true,
-  "updated_at": "2027-01-02T06:47:33.776407+00:00",
+  "updated_at": "2027-01-02T14:07:08.006712+00:00",
   "account": {
     "starting_cash": 50.0,
-    "cash": 49.393497,
-    "realized_pnl": -0.405903,
+    "cash": 49.492597,
+    "realized_pnl": -0.407103,
     "peak_equity": 50.0,
     "max_drawdown": 0.43915,
-    "unrealized_pnl": -0.0006,
-    "equity": 49.593497
+    "unrealized_pnl": -0.0003,
+    "equity": 49.592597
   },
   "positions": [
     {
-      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "chain": "bsc",
-      "address": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
-      "symbol": "SKYAI",
-      "question": "SKYAI",
-      "quantity": 5.250626447427,
-      "entry_price": 0.0190453464936566,
-      "current_price": 0.0190453464936566,
+      "id": "x-layer:0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb",
+      "chain": "x-layer",
+      "address": "0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb",
+      "symbol": "量子猫",
+      "question": "量子猫",
+      "quantity": 21.155182797326,
+      "entry_price": 0.00472697404499097,
+      "current_price": 0.00472697404499097,
       "cost_basis": 0.1003,
       "unrealized_pnl": -0.0003,
-      "opened_at": "2027-01-02T06:47:33.776407+00:00",
-      "paper_only": true
-    },
-    {
-      "id": "base:0x696f9436b67233384889472cd7cd58a6fb5df4f1",
-      "chain": "base",
-      "address": "0x696f9436b67233384889472cd7cd58a6fb5df4f1",
-      "symbol": "AVNT",
-      "question": "Avantis",
-      "quantity": 1.762021038773,
-      "entry_price": 0.0567530113429479,
-      "current_price": 0.0567530113429479,
-      "cost_basis": 0.1003,
-      "unrealized_pnl": -0.0003,
-      "opened_at": "2027-01-02T06:47:33.776407+00:00",
+      "opened_at": "2027-01-02T14:07:08.006712+00:00",
       "paper_only": true
     }
   ],
   "trades": [
-    {
-      "timestamp": "2026-12-25T17:51:02.490256+00:00",
-      "id": "bsc:0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
-      "symbol": "FIGHT",
-      "chain": "bsc",
-      "side": "PAPER_SELL",
-      "price": 0.0222420554166802,
-      "quantity": 4.529784975846,
-      "notional": 0.100752,
-      "fee": 0.000302,
-      "realized_pnl": 0.00015,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-25T17:51:02.490256+00:00",
-      "id": "base:0x9cb41fd9dc6891bae8187029461bfaadf6cc0c69",
-      "symbol": "noice",
-      "chain": "base",
-      "side": "PAPER_SELL",
-      "price": 1.37548943439298e-05,
-      "quantity": 8133.279998122198,
-      "notional": 0.111872,
-      "fee": 0.000336,
-      "realized_pnl": 0.011236,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
-    {
-      "timestamp": "2026-12-25T17:51:02.490256+00:00",
-      "id": "eth:0x915ba2df37b30fa5d316321866b19003dc466283",
-      "symbol": "FLOKIMAS",
-      "chain": "eth",
-      "side": "PAPER_SELL",
-      "price": 0.0308157894668706,
-      "quantity": 3.309013190669,
-      "notional": 0.10197,
-      "fee": 0.000306,
-      "realized_pnl": 0.001364,
-      "reason": "净利润为正，自动止盈",
-      "status": "SIMULATED",
-      "paper_only": true
-    },
     {
       "timestamp": "2026-12-25T17:51:02.490256+00:00",
       "id": "eth:0x34f20855911cc65b3f763bfaa6748207966b423e",
@@ -7293,12 +7234,56 @@
       "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
       "status": "SIMULATED",
       "paper_only": true
+    },
+    {
+      "timestamp": "2027-01-02T14:07:08.006712+00:00",
+      "id": "bsc:0x92aa03137385f18539301349dcfc9ebc923ffb10",
+      "symbol": "SKYAI",
+      "chain": "bsc",
+      "side": "PAPER_SELL",
+      "price": 0.0190453464936566,
+      "quantity": 5.250626447427,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2027-01-02T14:07:08.006712+00:00",
+      "id": "base:0x696f9436b67233384889472cd7cd58a6fb5df4f1",
+      "symbol": "AVNT",
+      "chain": "base",
+      "side": "PAPER_SELL",
+      "price": 0.0567530113429479,
+      "quantity": 1.762021038773,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "realized_pnl": -0.0006,
+      "reason": "持仓超时 30 分钟",
+      "status": "SIMULATED",
+      "paper_only": true
+    },
+    {
+      "timestamp": "2027-01-02T14:07:08.006712+00:00",
+      "id": "x-layer:0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb",
+      "symbol": "量子猫",
+      "chain": "x-layer",
+      "side": "PAPER_BUY",
+      "price": 0.00472697404499097,
+      "quantity": 21.155182797326,
+      "notional": 0.1,
+      "fee": 0.0003,
+      "reason": "自动策略：流动性、成交量、上涨动能及买盘过滤通过",
+      "status": "SIMULATED",
+      "paper_only": true
     }
   ],
   "stats": {
-    "cycles": 624,
-    "buys": 1604,
-    "sells": 1602,
+    "cycles": 625,
+    "buys": 1605,
+    "sells": 1604,
     "skipped": 0
   },
   "rules": {
@@ -7311,11 +7296,11 @@
     "min_liquidity_usd": 5000.0,
     "min_volume_1h_usd": 1000.0
   },
-  "source_timestamp": "2027-01-02T06:47:32.630723+00:00",
+  "source_timestamp": "2027-01-02T14:07:06.868524+00:00",
   "logs": [
     {
-      "timestamp": "2027-01-02T06:47:33.776407+00:00",
-      "message": "自动模拟周期完成：持仓 2 个，累计买入 1604 次、卖出 1602 次。真实交易始终关闭。"
+      "timestamp": "2027-01-02T14:07:08.006712+00:00",
+      "message": "自动模拟周期完成：持仓 1 个，累计买入 1605 次、卖出 1604 次。真实交易始终关闭。"
     }
   ]
 }
